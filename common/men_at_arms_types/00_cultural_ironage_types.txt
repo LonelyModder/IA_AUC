@@ -40,12 +40,29 @@ akkadian_infantry = {
 		archers = 1
 	}
 
+	access_through_subject = {
+        scope:subject = {
+            culture = {
+                culture_group = akkadian_group
+            }
+        }
+    }
+
 	can_recruit = {
 		#valid_for_maa_trigger = { PARAMETER = unlock_maa_huscarls }
 		#NOT = {
 		#	culture = { has_cultural_parameter = strength_in_numbers_heavy_maa_ban }
 		#}
-		culture_group = akkadian_group
+		OR = {
+			culture_group = akkadian_group
+			any_realm_county = {
+				OR = {
+					culture = {
+						culture_group = akkadian_group
+					}
+				}
+			}
+		}
 	}
 
 	winter_bonus = {
@@ -53,10 +70,10 @@ akkadian_infantry = {
 		harsh_winter = { toughness = -6 screen = -6 }
 	}
 	
-	buy_cost = { gold = huscarls_recruitment_cost }
-	low_maintenance_cost = { gold = huscarls_low_maint_cost }
-	high_maintenance_cost = { gold = huscarls_high_maint_cost }
-	provision_cost = @provisions_cost_infantry_cheap
+	buy_cost = { gold = 80 }
+	low_maintenance_cost = { gold = 0.4 }
+	high_maintenance_cost = { gold = 0.8 }
+	provision_cost = 5
 	
 	stack = 100
 	ai_quality = { value = @cultural_maa_extra_ai_score }
@@ -80,15 +97,44 @@ eastern_archers = {
 		pikemen = 1
 		archers = 1
 	}
+	
+	access_through_subject = {
+        scope:subject = {
+            culture = {
+                OR = {
+					culture_group = akkadian_group
+					culture_group = aramean_group
+					culture_group = canaanite_group
+				}
+            }
+        }
+    }
 
 	can_recruit = {
 		#valid_for_maa_trigger = { PARAMETER = unlock_maa_huscarls }
 		#NOT = {
 		#	culture = { has_cultural_parameter = strength_in_numbers_heavy_maa_ban }
 		#}
-		culture_group = akkadian_group
-		culture_group = aramean_group
-		culture_group = canaanite_group
+		OR = {
+			OR = {
+				culture_group = akkadian_group
+				culture_group = aramean_group
+				culture_group = canaanite_group
+			}
+			any_realm_county = {
+				OR = {
+					culture = {
+						culture_group = akkadian_group
+					}
+					culture = {
+						culture_group = aramean_group
+					}
+					culture = {
+						culture_group = canaanite_group
+					}
+				}
+			}
+		}
 	}
 
 	winter_bonus = {
@@ -96,12 +142,140 @@ eastern_archers = {
 		harsh_winter = { toughness = -6 screen = -6 }
 	}
 	
-	buy_cost = { gold = huscarls_recruitment_cost }
-	low_maintenance_cost = { gold = huscarls_low_maint_cost }
-	high_maintenance_cost = { gold = huscarls_high_maint_cost }
-	provision_cost = @provisions_cost_infantry_cheap
+	buy_cost = { gold = 60 }
+	low_maintenance_cost = { gold = 0.2 }
+	high_maintenance_cost = { gold = 0.6 }
+	provision_cost = 3
 	
 	stack = 100
 	ai_quality = { value = @cultural_maa_extra_ai_score }
 	icon = eastern_archers
+}
+
+aramean_raiders = {
+	type = scirmishers
+
+	damage = 10
+	toughness = 16
+	pursuit = 10
+	screen = 16
+	
+	terrain_bonus = {
+		desert = { damage = 8 }
+		plains = { damage = 10 }
+	}
+	
+	counters = {
+		pikemen = 1
+		archers = 1
+	}
+	
+	access_through_subject = {
+        scope:subject = {
+            culture = {
+                OR = {
+					culture_group = aramean_group
+				}
+            }
+        }
+    }
+
+	can_recruit = {
+		#valid_for_maa_trigger = { PARAMETER = unlock_maa_huscarls }
+		#NOT = {
+		#	culture = { has_cultural_parameter = strength_in_numbers_heavy_maa_ban }
+		#}
+		OR = {
+			OR = {
+				culture_group = aramean_group
+			}
+			any_realm_county = {
+				OR = {
+					culture = {
+						culture_group = aramean_group
+					}
+				}
+			}
+		}
+	}
+
+	winter_bonus = {
+		normal_winter = { toughness = -4 screen = -4 }
+		harsh_winter = { toughness = -6 screen = -6 }
+	}
+	
+	buy_cost = { gold = 30 }
+	low_maintenance_cost = { gold = 0.1 }
+	high_maintenance_cost = { gold = 0.3 }
+	provision_cost = 3
+	
+	stack = 100
+	ai_quality = { value = @cultural_maa_extra_ai_score }
+	icon = aramean_raiders
+}
+
+aramean_scouts = {
+	type = light_cavalry
+
+	damage = 22
+	toughness = 15
+	pursuit = 30
+	screen = 30
+	
+	terrain_bonus = {
+		plains = { damage = 15 }
+		drylands = { damage = 15 }
+		hills = { damage = -5 }
+		mountains = { damage = -10 pursuit = -20 }
+		desert_mountains = { damage = -15 pursuit = -20 }
+		wetlands = { damage = -15 toughness = -10 pursuit = -30 screen = -30 }
+	}
+	
+	counters = {
+		pikemen = 1
+		archers = 1
+	}
+	
+	access_through_subject = {
+        scope:subject = {
+            culture = {
+                OR = {
+					culture_group = aramean_group
+				}
+            }
+        }
+    }
+
+	can_recruit = {
+		#valid_for_maa_trigger = { PARAMETER = unlock_maa_huscarls }
+		#NOT = {
+		#	culture = { has_cultural_parameter = strength_in_numbers_heavy_maa_ban }
+		#}
+		OR = {
+			OR = {
+				culture_group = aramean_group
+			}
+			any_realm_county = {
+				OR = {
+					culture = {
+						culture_group = aramean_group
+					}
+				}
+			}
+		}
+	}
+
+	winter_bonus = {
+		normal_winter = { toughness = -4 screen = -4 }
+		harsh_winter = { toughness = -6 screen = -6 }
+	}
+	
+	buy_cost = { gold = 80 }
+	low_maintenance_cost = { gold = 0.3 }
+	high_maintenance_cost = { gold = 0.9 }
+	provision_cost = 7
+	
+	stack = 100
+	ai_quality = { value = @cultural_maa_extra_ai_score }
+	icon = aramean_raiders
 }
