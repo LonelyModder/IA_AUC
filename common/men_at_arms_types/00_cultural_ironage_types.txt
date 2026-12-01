@@ -28,7 +28,7 @@ akkadian_infantry = {
 	damage = 35
 	toughness = 30
 	pursuit = 0
-	screen = 0
+	screen = 20
 	
 	terrain_bonus = {
 		desert = { damage = 4 }
@@ -49,10 +49,7 @@ akkadian_infantry = {
     }
 
 	can_recruit = {
-		#valid_for_maa_trigger = { PARAMETER = unlock_maa_huscarls }
-		#NOT = {
-		#	culture = { has_cultural_parameter = strength_in_numbers_heavy_maa_ban }
-		#}
+		
 		OR = {
 			culture_group = akkadian_group
 			any_realm_county = {
@@ -111,10 +108,7 @@ eastern_archers = {
     }
 
 	can_recruit = {
-		#valid_for_maa_trigger = { PARAMETER = unlock_maa_huscarls }
-		#NOT = {
-		#	culture = { has_cultural_parameter = strength_in_numbers_heavy_maa_ban }
-		#}
+		
 		OR = {
 			OR = {
 				culture_group = akkadian_group
@@ -181,10 +175,7 @@ aramean_raiders = {
     }
 
 	can_recruit = {
-		#valid_for_maa_trigger = { PARAMETER = unlock_maa_huscarls }
-		#NOT = {
-		#	culture = { has_cultural_parameter = strength_in_numbers_heavy_maa_ban }
-		#}
+		
 		OR = {
 			OR = {
 				culture_group = aramean_group
@@ -247,10 +238,7 @@ aramean_scouts = {
     }
 
 	can_recruit = {
-		#valid_for_maa_trigger = { PARAMETER = unlock_maa_huscarls }
-		#NOT = {
-		#	culture = { has_cultural_parameter = strength_in_numbers_heavy_maa_ban }
-		#}
+		
 		OR = {
 			OR = {
 				culture_group = aramean_group
@@ -277,5 +265,224 @@ aramean_scouts = {
 	
 	stack = 100
 	ai_quality = { value = @cultural_maa_extra_ai_score }
-	icon = aramean_raiders
+	icon = aramean_scouts
+}
+
+assyrian_engineers = {
+	type = siege_weapon
+	fights_in_main_phase = no
+	
+	damage = 0
+	toughness = 12
+	
+	siege_tier = 2
+	siege_value = 0.3
+	
+	access_through_subject = {
+        scope:subject = {
+            culture = {
+                culture_group = akkadian_group
+            }
+        }
+    }
+
+	can_recruit = {
+		
+		OR = {
+			culture_group = akkadian_group
+			any_realm_county = {
+				OR = {
+					culture = {
+						culture_group = akkadian_group
+					}
+				}
+			}
+		}
+	}
+	
+	buy_cost = { gold = 60 }
+	low_maintenance_cost = { gold = 0.1 }
+	high_maintenance_cost = { gold = 0.3 }
+	provision_cost = 12
+	
+	stack = 10
+	allowed_in_hired_troops = no
+	icon = assyrian_engineers
+}
+
+#Greece
+
+greek_hoplites = {
+	type = pikemen
+
+	damage = 30
+	toughness = 45
+	pursuit = 0
+	screen = 30
+	
+	terrain_bonus = {
+		desert = { damage = -8 }
+		plains = { damage = 8 }
+		drylands = { damage = -8 }
+		hills = { damage = -5 }
+		mountains = { damage = -10 toughness = -20 }
+		desert_mountains = { damage = -15 toughness = -20 }
+		wetlands = { damage = -15 toughness = -10 toughness = -30 screen = -30 }
+	}
+	
+	counters = {
+		pikemen = 1
+		archers = 1
+	}
+
+	access_through_subject = {
+        scope:subject = {
+            culture = {
+                culture_group = greek_group
+            }
+        }
+    }
+
+	can_recruit = {
+		
+		OR = {
+			culture_group = greek_group
+			any_realm_county = {
+				OR = {
+					culture = {
+						culture_group = greek_group
+					}
+				}
+			}
+		}
+	}
+
+	winter_bonus = {
+		
+	}
+	
+	buy_cost = { gold = 80 }
+	low_maintenance_cost = { gold = 0.4 }
+	high_maintenance_cost = { gold = 0.8 }
+	provision_cost = 5
+	
+	stack = 100
+	ai_quality = { value = @cultural_maa_extra_ai_score }
+	icon = greek_hoplites
+}
+
+greek_peltasts = {
+	type = archers
+
+	damage = 30
+	toughness = 10
+	pursuit = 0
+	screen = 0
+	
+	terrain_bonus = {
+		desert = { damage = 8 }
+		plains = { damage = 10 }
+		hills = { damage = 10 }
+		mountains = { damage = 10 }
+	}
+	
+	counters = {
+		pikemen = 1
+		archers = 1
+	}
+	
+	access_through_subject = {
+        scope:subject = {
+            culture = {
+                OR = {
+					culture_group = greek_group
+				}
+            }
+        }
+    }
+
+	can_recruit = {
+		
+		OR = {
+			OR = {
+				culture_group = greek_group
+			}
+			any_realm_county = {
+				OR = {
+					culture = {
+						culture_group = greek_group
+					}
+				}
+			}
+		}
+	}
+
+	winter_bonus = {
+		normal_winter = { toughness = -4 screen = -4 }
+		harsh_winter = { toughness = -6 screen = -6 }
+	}
+	
+	buy_cost = { gold = 40 }
+	low_maintenance_cost = { gold = 0.1 }
+	high_maintenance_cost = { gold = 0.3 }
+	provision_cost = 3
+	
+	stack = 100
+	ai_quality = { value = @cultural_maa_extra_ai_score }
+	icon = greek_peltasts
+}
+
+cretan_archers = {
+	type = archers
+
+	damage = 60
+	toughness = 20
+	pursuit = 0
+	screen = 0
+	
+	terrain_bonus = {
+		desert = { damage = 8 }
+		plains = { damage = 10 }
+	}
+	
+	counters = {
+		pikemen = 1
+		archers = 1
+	}
+	
+	access_through_subject = {
+        scope:subject = {
+            culture = {
+                OR = {
+					culture = cretan
+				}
+            }
+        }
+    }
+
+	can_recruit = {
+		OR = {
+			OR = {
+				culture = cretan
+			}
+			any_realm_county = {
+				OR = {
+					culture = cretan
+				}
+			}
+		}
+	}
+
+	winter_bonus = {
+		
+	}
+	
+	buy_cost = { gold = 80 }
+	low_maintenance_cost = { gold = 0.3 }
+	high_maintenance_cost = { gold = 0.8 }
+	provision_cost = 3
+	
+	stack = 100
+	ai_quality = { value = @cultural_maa_extra_ai_score }
+	icon = cretan_archers
 }

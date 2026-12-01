@@ -30,7 +30,7 @@ eteocypriot = {
 	parents = { agean_group }
 	
 	ethos = ethos_communal
-	heritage = heritage_cypriote
+	heritage = heritage_agean
 	language = language_eteocypriot
 	martial_custom = martial_custom_male_only
 	traditions = {
@@ -58,7 +58,7 @@ eteocretan = {
 	parents = { agean_group }
 	
 	ethos = ethos_communal
-	heritage = heritage_cypriote
+	heritage = heritage_agean
 	language = language_eteocypriot
 	martial_custom = martial_custom_male_only
 	traditions = {
