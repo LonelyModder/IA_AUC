@@ -208,7 +208,7 @@ aramean_raiders = {
 aramean_scouts = {
 	type = light_cavalry
 
-	damage = 22
+	damage = 30
 	toughness = 15
 	pursuit = 30
 	screen = 30
@@ -217,8 +217,8 @@ aramean_scouts = {
 		plains = { damage = 15 }
 		drylands = { damage = 15 }
 		hills = { damage = -5 }
-		mountains = { damage = -10 pursuit = -20 }
-		desert_mountains = { damage = -15 pursuit = -20 }
+		mountains = {  damage = 5 pursuit = 10  }
+		desert_mountains = { damage = 5 pursuit = 10 }
 		wetlands = { damage = -15 toughness = -10 pursuit = -30 screen = -30 }
 	}
 	
@@ -263,7 +263,7 @@ aramean_scouts = {
 	high_maintenance_cost = { gold = 0.9 }
 	provision_cost = 7
 	
-	stack = 100
+	stack = 50
 	ai_quality = { value = @cultural_maa_extra_ai_score }
 	icon = aramean_scouts
 }
@@ -539,7 +539,7 @@ thessalian_cavalry = {
 	high_maintenance_cost = { gold = 1.2 }
 	provision_cost = 7
 	
-	stack = 100
+	stack = 50
 	ai_quality = { value = @cultural_maa_extra_ai_score }
 	icon = thessalian_cavalry
 }
@@ -759,8 +759,8 @@ balearic_slingers = {
 	screen = 0
 	
 	terrain_bonus = {
-		desert = { damage = 8 }
-		plains = { damage = 10 }
+		hills = { damage = 10 }
+		mountains = { damage = 10 }
 	}
 	
 	counters = {
@@ -803,4 +803,344 @@ balearic_slingers = {
 	stack = 100
 	ai_quality = { value = @cultural_maa_extra_ai_score }
 	icon = balearic_slingers
+}
+
+#Egyptian
+
+egyptian_infantry = {
+	type = scirmishers
+
+	damage = 25
+	toughness = 30
+	pursuit = 0
+	screen = 10
+	
+	terrain_bonus = {
+		desert = { damage = 8 }
+		drylands = { damage = 8 }
+		desert_mountains = { damage = 6 pursuit = 6 }
+	}
+	
+	counters = {
+		pikemen = 1
+		archers = 1
+	}
+	
+	access_through_subject = {
+        scope:subject = {
+            culture = {
+                OR = {
+					culture_group = kemetic_group
+				}
+            }
+        }
+    }
+
+	can_recruit = {
+		
+		OR = {
+			OR = {
+				culture_group = kemetic_group
+			}
+			any_realm_county = {
+				culture = {
+					OR = {
+						culture_group = kemetic_group
+					}
+				}
+			}
+		}
+	}
+
+	winter_bonus = {
+		normal_winter = { toughness = -4 screen = -4 }
+		harsh_winter = { toughness = -6 screen = -6 }
+	}
+	
+	buy_cost = { gold = 40 }
+	low_maintenance_cost = { gold = 0.2 }
+	high_maintenance_cost = { gold = 0.5 }
+	provision_cost = 3
+	
+	stack = 100
+	ai_quality = { value = @cultural_maa_extra_ai_score }
+	icon = egyptian_infantry
+}
+
+#Nubian
+
+nubian_archers = {
+	type = archers
+
+	damage = 100
+	toughness = 10
+	pursuit = 0
+	screen = 0
+	
+	terrain_bonus = {
+		desert = { damage = 8 }
+		drylands = { damage = 8 }
+		desert_mountains = { damage = 8 }
+		plains = { damage = 10 }
+	}
+	
+	counters = {
+		pikemen = 1
+		archers = 1
+	}
+	
+	access_through_subject = {
+        scope:subject = {
+            culture = {
+                OR = {
+					culture_group = nubian_group
+				}
+            }
+        }
+    }
+
+	can_recruit = {
+		OR = {
+			OR = {
+				culture_group = nubian_group
+			}
+			any_realm_county = {
+				culture = {
+					OR = {
+						culture_group = nubian_group
+					}
+				}
+			}
+		}
+	}
+
+	winter_bonus = {
+		normal_winter = { toughness = -6 screen = -6 }
+		harsh_winter = { toughness = -8 screen = -8 }
+	}
+	
+	buy_cost = { gold = 80 }
+	low_maintenance_cost = { gold = 0.3 }
+	high_maintenance_cost = { gold = 0.8 }
+	provision_cost = 3
+	
+	stack = 100
+	ai_quality = { value = @cultural_maa_extra_ai_score }
+	icon = nubian_archers
+}
+
+medjay = {
+	type = scirmishers
+
+	damage = 50
+	toughness = 10
+	pursuit = 10
+	screen = 0
+	
+	terrain_bonus = {
+		desert = { damage = 8 }
+		drylands = { damage = 8 }
+		desert_mountains = { damage = 8 }
+		plains = { damage = 10 }
+	}
+	
+	counters = {
+		pikemen = 1
+		archers = 1
+	}
+	
+	access_through_subject = {
+        scope:subject = {
+            culture = {
+                OR = {
+					culture_group = nubian_group
+					culture_group = kemetic_group
+				}
+            }
+        }
+    }
+
+	can_recruit = {
+		
+		OR = {
+			OR = {
+				culture_group = nubian_group
+				culture_group = kemetic_group
+			}
+			any_realm_county = {
+				culture = {
+					OR = {
+						culture_group = nubian_group
+						culture_group = kemetic_group
+					}
+				}
+			}
+		}
+	}
+
+	winter_bonus = {
+		normal_winter = { toughness = -4 screen = -4 }
+		harsh_winter = { toughness = -6 screen = -6 }
+	}
+	
+	buy_cost = { gold = 30 }
+	low_maintenance_cost = { gold = 0.1 }
+	high_maintenance_cost = { gold = 0.3 }
+	provision_cost = 3
+	
+	stack = 100
+	ai_quality = { value = @cultural_maa_extra_ai_score }
+	icon = medjay
+}
+
+#Chariots
+
+light_chariot = {
+	type = light_cavalry
+
+	damage = 25
+	toughness = 10
+	pursuit = 20
+	screen = 10
+	
+	terrain_bonus = {
+		plains = { damage = 10 }
+		drylands = { damage = 10 }
+		hills = { damage = -8 }
+		mountains = { damage = -10 pursuit = -20 }
+		desert_mountains = { damage = -15 pursuit = -20 }
+		wetlands = { damage = -15 toughness = -10 pursuit = -30 screen = -30 }
+	}
+	
+	counters = {
+		pikemen = 1
+		archers = 1
+	}
+	
+	can_recruit = {
+		
+	}
+
+	winter_bonus = {
+		normal_winter = { toughness = -10 screen = -10 }
+		harsh_winter = { toughness = -15 screen = -15 }
+	}
+	
+	buy_cost = { gold = 80 }
+	low_maintenance_cost = { gold = 0.2 }
+	high_maintenance_cost = { gold = 0.7 }
+	provision_cost = 7
+	
+	stack = 50
+	ai_quality = { value = @cultural_maa_extra_ai_score }
+	icon = light_chariot
+}
+
+heavy_chariot = {
+	type = light_cavalry
+
+	damage = 25
+	toughness = 25
+	pursuit = 10
+	screen = 10
+	
+	terrain_bonus = {
+		plains = { damage = 6 }
+		drylands = { damage = 6 }
+		hills = { damage = -8 }
+		mountains = { damage = -10 pursuit = -20 }
+		desert_mountains = { damage = -15 pursuit = -20 }
+		wetlands = { damage = -15 toughness = -10 pursuit = -30 screen = -30 }
+	}
+	
+	counters = {
+		pikemen = 1
+		archers = 1
+	}
+	
+	can_recruit = {
+		
+	}
+
+	winter_bonus = {
+		normal_winter = { toughness = -10 screen = -10 }
+		harsh_winter = { toughness = -15 screen = -15 }
+	}
+	
+	buy_cost = { gold = 100 }
+	low_maintenance_cost = { gold = 0.3 }
+	high_maintenance_cost = { gold = 0.9 }
+	provision_cost = 7
+	
+	stack = 50
+	ai_quality = { value = @cultural_maa_extra_ai_score }
+	icon = heavy_chariot
+}
+
+#Camels
+
+camel_riders = {
+	type = camel_cavalry
+
+	damage = 40
+	toughness = 20
+	pursuit = 10
+	screen = 20
+	
+	terrain_bonus = {
+		plains = { damage = 8 }
+		drylands = { damage = 8 }
+		hills = { damage = 5 }
+		mountains = {  damage = 5 pursuit = 10  }
+		desert_mountains = { damage = 5 pursuit = 10 }
+		wetlands = { damage = -15 toughness = -10 pursuit = -30 screen = -30 }
+	}
+	
+	counters = {
+		pikemen = 1
+		archers = 1
+	}
+	
+	access_through_subject = {
+        scope:subject = {
+            culture = {
+                OR = {
+					culture_group = libyan_group
+					culture_group = arabic_group
+				}
+            }
+        }
+    }
+
+	can_recruit = {
+		
+		OR = {
+			OR = {
+				culture_group = libyan_group
+				culture_group = arabic_group
+			}
+			any_realm_county = {
+				OR = {
+					culture = {
+						culture_group = libyan_group
+						culture_group = arabic_group
+					}
+				}
+			}
+		}
+	}
+
+	winter_bonus = {
+		normal_winter = { toughness = 4 screen = 4 }
+		harsh_winter = { toughness = -4 screen = -4 }
+	}
+	
+	buy_cost = { gold = 80 }
+	low_maintenance_cost = { gold = 0.3 }
+	high_maintenance_cost = { gold = 0.9 }
+	provision_cost = 7
+	
+	stack = 50
+	ai_quality = { value = @cultural_maa_extra_ai_score }
+	icon = camel_riders
 }
