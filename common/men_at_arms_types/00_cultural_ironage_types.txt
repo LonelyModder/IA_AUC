@@ -1473,3 +1473,68 @@ etruscan_hoplites = {
 	ai_quality = { value = @cultural_maa_extra_ai_score }
 	icon = etruscan_hoplites
 }
+
+#Italic
+
+latin_infantry = {
+	type = pikemen
+
+	damage = 25
+	toughness = 20
+	pursuit = 0
+	screen = 20
+	
+	terrain_bonus = {
+		desert = { damage = -8 }
+		plains = { damage = 8 }
+		drylands = { damage = -8 }
+		hills = { damage = 7 }
+		mountains = { damage = 5 toughness = 5 }
+		desert_mountains = { damage = -15 toughness = -20 }
+		wetlands = { damage = -15 toughness = -10 toughness = -30 screen = -30 }
+	}
+	
+	counters = {
+		pikemen = 1
+		archers = 1
+	}
+
+	access_through_subject = {
+        scope:subject = {
+            culture = {
+                OR = {
+					culture_group = italic_group
+				}
+            }
+        }
+    }
+
+	can_recruit = {
+		
+		OR = {
+			OR = {
+				culture_group = italic_group
+			}
+			any_realm_county = {
+				OR = {
+					culture = {
+						culture_group = italic_group
+					}
+				}
+			}
+		}
+	}
+
+	winter_bonus = {
+		
+	}
+	
+	buy_cost = { gold = 50 }
+	low_maintenance_cost = { gold = 0.2 }
+	high_maintenance_cost = { gold = 0.6 }
+	provision_cost = 4
+	
+	stack = 100
+	ai_quality = { value = @cultural_maa_extra_ai_score }
+	icon = latin_infantry
+}
