@@ -214,11 +214,11 @@ aramean_scouts = {
 	screen = 30
 	
 	terrain_bonus = {
-		plains = { damage = 15 }
-		drylands = { damage = 15 }
+		plains = { damage = 10 }
+		drylands = { damage = 10 }
 		hills = { damage = -5 }
-		mountains = {  damage = 5 pursuit = 10  }
-		desert_mountains = { damage = 5 pursuit = 10 }
+		mountains = {  damage = -5 pursuit = -10  }
+		desert_mountains = { damage = -5 pursuit = -10 }
 		wetlands = { damage = -15 toughness = -10 pursuit = -30 screen = -30 }
 	}
 	
@@ -339,18 +339,20 @@ greek_hoplites = {
         scope:subject = {
             culture = {
                 culture_group = greek_group
+				culture_group = agean_group
             }
         }
     }
 
 	can_recruit = {
-		
 		OR = {
 			culture_group = greek_group
+			culture_group = agean_group
 			any_realm_county = {
-				OR = {
-					culture = {
+				culture = {
+					OR = {
 						culture_group = greek_group
+						culture_group = agean_group
 					}
 				}
 			}
@@ -396,6 +398,7 @@ greek_peltasts = {
             culture = {
                 OR = {
 					culture_group = greek_group
+					culture_group = agean_group
 				}
             }
         }
@@ -406,11 +409,13 @@ greek_peltasts = {
 		OR = {
 			OR = {
 				culture_group = greek_group
+				culture_group = agean_group
 			}
 			any_realm_county = {
-				OR = {
-					culture = {
+				culture = {
+					OR = {
 						culture_group = greek_group
+						culture_group = agean_group
 					}
 				}
 			}
@@ -1131,8 +1136,8 @@ camel_riders = {
 	}
 
 	winter_bonus = {
-		normal_winter = { toughness = 4 screen = 4 }
-		harsh_winter = { toughness = -4 screen = -4 }
+		normal_winter = { toughness = -6 screen = -6 }
+		harsh_winter = { toughness = -8 screen = -8 }
 	}
 	
 	buy_cost = { gold = 80 }
@@ -1143,4 +1148,328 @@ camel_riders = {
 	stack = 50
 	ai_quality = { value = @cultural_maa_extra_ai_score }
 	icon = camel_riders
+}
+
+#Elephants
+
+forest_elephant = {
+	type = elephant_cavalry
+	
+	damage = 150
+	toughness = 40
+	pursuit = 0
+	screen = 0
+	
+	siege_value = 0.1
+	
+	terrain_bonus = {
+		jungle = { damage = 100 }
+		mountains = { damage = -100 }
+		desert_mountains = { damage = -100 }
+		wetlands = { damage = -150 toughness = -20 }
+	}
+	
+	counters = {
+		skirmishers = 2
+		heavy_infantry = 2
+	}
+
+	winter_bonus = {
+		normal_winter = { damage = -30 toughness = -5 }
+		harsh_winter = { damage = -60 toughness = -10 }
+	}
+
+	buy_cost = { gold = 300 }
+	low_maintenance_cost = { gold = 0.8 }
+	high_maintenance_cost = { gold = 1.2 }
+	provision_cost = 14
+	
+	access_through_subject = {
+        scope:subject = {
+            culture = {
+                OR = {
+					culture_group = nubian_group
+				}
+            }
+        }
+    }
+
+	can_recruit = {
+		
+		OR = {
+			OR = {
+				culture_group = nubian_group
+			}
+			any_realm_county = {
+				OR = {
+					culture = {
+						culture_group = nubian_group
+					}
+				}
+			}
+		}
+	}
+	
+	stack = 25
+	hired_stack_size = 10
+	ai_quality = { value = culture_ai_weight_elephants }
+	icon = forest_elephant
+}
+
+african_elephant = {
+	type = elephant_cavalry
+	
+	damage = 250
+	toughness = 60
+	pursuit = 0
+	screen = 0
+	
+	siege_value = 0.1
+	
+	terrain_bonus = {
+		jungle = { damage = 50 }
+		mountains = { damage = -100 }
+		desert_mountains = { damage = -100 }
+		wetlands = { damage = -150 toughness = -20 }
+	}
+	
+	counters = {
+		skirmishers = 2
+		heavy_infantry = 2
+	}
+
+	winter_bonus = {
+		normal_winter = { damage = -30 toughness = -5 }
+		harsh_winter = { damage = -60 toughness = -10 }
+	}
+
+	buy_cost = { gold = 400 }
+	low_maintenance_cost = { gold = 1 }
+	high_maintenance_cost = { gold = 1.5 }
+	provision_cost = 14
+	
+	access_through_subject = {
+        scope:subject = {
+            culture = {
+                OR = {
+					culture = punic
+				}
+            }
+        }
+    }
+
+	can_recruit = {
+		
+		OR = {
+			OR = {
+				culture = punic
+			}
+			any_realm_county = {
+				OR = {
+					culture = punic
+				}
+			}
+		}
+	}
+	
+	stack = 25
+	hired_stack_size = 10
+	ai_quality = { value = culture_ai_weight_elephants }
+	icon = african_elephant
+}
+
+#Libyan
+
+libyan_warband = {
+	type = scirmishers
+
+	damage = 25
+	toughness = 10
+	pursuit = 10
+	screen = 20
+	
+	terrain_bonus = {
+		desert = { damage = 15 }
+		plains = { damage = 10 }
+	}
+	
+	counters = {
+		pikemen = 1
+		archers = 1
+	}
+	
+	access_through_subject = {
+        scope:subject = {
+            culture = {
+                OR = {
+					culture_group = libyan_group
+				}
+            }
+        }
+    }
+
+	can_recruit = {
+		
+		OR = {
+			OR = {
+				culture_group = libyan_group
+			}
+			any_realm_county = {
+				OR = {
+					culture = {
+						culture_group = libyan_group
+					}
+				}
+			}
+		}
+	}
+
+	winter_bonus = {
+		normal_winter = { toughness = -4 screen = -4 }
+		harsh_winter = { toughness = -6 screen = -6 }
+	}
+	
+	buy_cost = { gold = 30 }
+	low_maintenance_cost = { gold = 0.1 }
+	high_maintenance_cost = { gold = 0.3 }
+	provision_cost = 3
+	
+	stack = 100
+	ai_quality = { value = @cultural_maa_extra_ai_score }
+	icon = libyan_warband
+}
+
+libyan_cavalry = {
+	type = light_cavalry
+
+	damage = 40
+	toughness = 10
+	pursuit = 30
+	screen = 30
+	
+	terrain_bonus = {
+		plains = { damage = 15 }
+		drylands = { damage = 15 }
+		hills = { damage = -5 }
+		mountains = {  damage = -5 pursuit = -10  }
+		desert_mountains = { damage = 5 pursuit = 10 }
+		wetlands = { damage = -15 toughness = -10 pursuit = -30 screen = -30 }
+	}
+	
+	counters = {
+		pikemen = 1
+		archers = 1
+	}
+	
+	access_through_subject = {
+        scope:subject = {
+            culture = {
+                OR = {
+					culture = massylian
+					culture = massaesylian
+					culture = maurian
+					culture = gaetulian
+					culture = abannean
+					culture = gyzantian
+					culture = punic
+				}
+            }
+        }
+    }
+
+	can_recruit = {
+		
+		OR = {
+			OR = {
+				culture = massylian
+				culture = massaesylian
+				culture = maurian
+				culture = gaetulian
+				culture = abannean
+				culture = gyzantian
+				culture = punic
+			}
+			any_realm_county = {
+				OR = {
+					culture = massylian
+					culture = massaesylian
+					culture = maurian
+					culture = gaetulian
+					culture = abannean
+					culture = gyzantian
+					culture = punic
+				}
+			}
+		}
+	}
+
+	winter_bonus = {
+		normal_winter = { toughness = -4 screen = -4 }
+		harsh_winter = { toughness = -6 screen = -6 }
+	}
+	
+	buy_cost = { gold = 80 }
+	low_maintenance_cost = { gold = 0.3 }
+	high_maintenance_cost = { gold = 0.9 }
+	provision_cost = 7
+	
+	stack = 50
+	ai_quality = { value = @cultural_maa_extra_ai_score }
+	icon = libyan_cavalry
+}
+
+#Etruscan
+
+etruscan_hoplites = {
+	type = pikemen
+
+	damage = 25
+	toughness = 35
+	pursuit = 0
+	screen = 20
+	
+	terrain_bonus = {
+		desert = { damage = -8 }
+		plains = { damage = 8 }
+		drylands = { damage = -8 }
+		hills = { damage = 7 }
+		mountains = { damage = 5 toughness = 5 }
+		desert_mountains = { damage = -15 toughness = -20 }
+		wetlands = { damage = -15 toughness = -10 toughness = -30 screen = -30 }
+	}
+	
+	counters = {
+		pikemen = 1
+		archers = 1
+	}
+
+	access_through_subject = {
+        scope:subject = {
+            culture = {
+                culture = etruscan
+            }
+        }
+    }
+
+	can_recruit = {
+		OR = {
+			culture = etruscan
+			any_realm_county = {
+				culture = etruscan
+			}
+		}
+	}
+
+	winter_bonus = {
+		
+	}
+	
+	buy_cost = { gold = 60 }
+	low_maintenance_cost = { gold = 0.3 }
+	high_maintenance_cost = { gold = 0.7 }
+	provision_cost = 4
+	
+	stack = 100
+	ai_quality = { value = @cultural_maa_extra_ai_score }
+	icon = etruscan_hoplites
 }
