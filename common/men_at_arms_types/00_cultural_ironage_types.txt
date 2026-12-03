@@ -268,52 +268,10 @@ aramean_scouts = {
 	icon = aramean_scouts
 }
 
-assyrian_engineers = {
-	type = siege_weapon
-	fights_in_main_phase = no
-	
-	damage = 0
-	toughness = 12
-	
-	siege_tier = 2
-	siege_value = 0.3
-	
-	access_through_subject = {
-        scope:subject = {
-            culture = {
-                culture_group = akkadian_group
-            }
-        }
-    }
-
-	can_recruit = {
-		
-		OR = {
-			culture_group = akkadian_group
-			any_realm_county = {
-				OR = {
-					culture = {
-						culture_group = akkadian_group
-					}
-				}
-			}
-		}
-	}
-	
-	buy_cost = { gold = 60 }
-	low_maintenance_cost = { gold = 0.1 }
-	high_maintenance_cost = { gold = 0.3 }
-	provision_cost = 12
-	
-	stack = 10
-	allowed_in_hired_troops = no
-	icon = assyrian_engineers
-}
-
 #Greece
 
 greek_hoplites = {
-	type = pikemen
+	type = heavy_infantry
 
 	damage = 30
 	toughness = 45
@@ -1421,7 +1379,7 @@ libyan_cavalry = {
 #Etruscan
 
 etruscan_hoplites = {
-	type = pikemen
+	type = heavy_infantry
 
 	damage = 25
 	toughness = 35
@@ -1537,4 +1495,104 @@ latin_infantry = {
 	stack = 100
 	ai_quality = { value = @cultural_maa_extra_ai_score }
 	icon = latin_infantry
+}
+
+#Siege Units
+
+assyrian_engineers = {
+	type = siege_weapon
+	fights_in_main_phase = no
+	
+	damage = 0
+	toughness = 12
+	
+	siege_tier = 2
+	siege_value = 0.3
+	
+	access_through_subject = {
+        scope:subject = {
+            culture = {
+                culture_group = akkadian_group
+            }
+        }
+    }
+
+	can_recruit = {
+		
+		OR = {
+			culture_group = akkadian_group
+			any_realm_county = {
+				OR = {
+					culture = {
+						culture_group = akkadian_group
+					}
+				}
+			}
+		}
+	}
+	
+	buy_cost = { gold = 60 }
+	low_maintenance_cost = { gold = 0.1 }
+	high_maintenance_cost = { gold = 0.3 }
+	provision_cost = 12
+	
+	stack = 10
+	#allowed_in_hired_troops = no
+	icon = assyrian_engineers
+}
+
+scorpio = {
+	type = siege_weapon
+	fights_in_main_phase = yes
+	
+	damage = 70
+	toughness = 0
+	pursuit = 20
+	screen = 0
+	
+	siege_tier = 1
+	siege_value = 0.2
+	
+	can_recruit = {
+		NOT = {
+			government = tribal_government
+		}
+	}
+	
+	buy_cost = { gold = 60 }
+	low_maintenance_cost = { gold = 0.1 }
+	high_maintenance_cost = { gold = 0.3 }
+	provision_cost = 12
+	
+	stack = 10
+	allowed_in_hired_troops = no
+	icon = scorpio
+}
+
+lithobolos = {
+	type = siege_weapon
+	fights_in_main_phase = yes
+	
+	damage = 200
+	toughness = 0
+	pursuit = 30
+	screen = 0
+	
+	siege_tier = 4
+	siege_value = 0.2
+	
+	can_recruit = {
+		NOT = {
+			government = tribal_government
+		}
+	}
+	
+	buy_cost = { gold = 100 }
+	low_maintenance_cost = { gold = 0.8 }
+	high_maintenance_cost = { gold = 1.5 }
+	provision_cost = 12
+	
+	stack = 10
+	allowed_in_hired_troops = no
+	icon = lithobolos
 }
