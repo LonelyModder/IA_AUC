@@ -224,7 +224,7 @@
 			holy_site = modded_ramman_damascus
 			holy_site = modded_sawla_guzana
 
-			doctrine = unreformed_faith_doctrine
+			#doctrine = unreformed_faith_doctrine #Temples donated by rulers
 
 			doctrine = tenet_ritual_celebrations
 			doctrine = tenet_sanctity_of_nature

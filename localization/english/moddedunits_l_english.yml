@@ -11,6 +11,8 @@
  assyrian_engineers_flavor:0 "During the Bronze Age Crisis the enemy warbands took many fortresses especially in former Hanigalbat. Usually the assyrian forced relied on their infamous reputation but some oponents were really stuborn and that required new approach. That's why the empire founded first real engineer core."
  greek_hoplites:0 "Greek Hoplites"
  greek_hoplites_flavor:0 "Greek hoplites and their equipment changed across time. From boar tusk helmets and large leather shields of bronze age to the corynthian helmet and iron round shields of antiquity. The core idea stayed the same thou. Hoplites worked in formation where one mans shield protected him and his comrade."
+ macedonian_phalangites:0 "Phalangites"
+ macedonian_phalangites_flavor:0 "Macedonian Phalangites carried a pike 5m long. Their tight formations were able to literally push the enemies out of the battlefield. The only downside is their poor maneuverability."
  greek_peltasts:0 "Greek Peltasts"
  greek_peltasts_flavor:0 "They were named after their small shields called pelte. Lightly armoured versatile unit that was usually tasked with herassing the enemy with throwing spears pefore the phalanxes will clash. Peltasts also protected the flanks of the formation from encirclement."
  cretan_archers:0 "Cretan Archers"
@@ -53,4 +55,7 @@
  scorpio_flavor:0 "Machine working like a giant crossbow using spear sized bolts. Great against light defenses like wooden forts and living targets. It had efective distance of 100m but it could potentially hit targets as far as 400m."
  lithobolos:0 "Lithobolos"
  lithobolos_flavor:0 "A version of ballistae but instead of giant bolts it shoots rocks. The most famous use of that kind of artillery was during the Alexanders the Greats Illyrian Campaign when it was used near the Eordaicus River, during the withdrawal from the siege of Pelium."
- 
+ roman_infantry:0 "Roman Infantry"
+ roman_infantry_flavor:0 "Roman soldiers underwent a lot of changes over the years. From looking like etruscan hoplite throu adopting various solutions from Greeks, Iberians(swords), Celts(helmets,armour). But their largest advantage was discipline. Throu rigorous training they were able to utilize complicated formations to even replace soldiers on frontline during combat."
+ roman_equites:0 "Roman Equites"
+ roman_equites_flavor:0 "Starting from the periods of kings when cavalry served as the kingsguard on the battlefield the unit consisted from the richer members of society(like the Brutii family). At the time the soldiers actually paid for their own equipment so they had to afford horses and wepons which was expensive. Roman cavalry was typically light to mid one."

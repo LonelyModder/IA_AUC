@@ -224,7 +224,7 @@
 			holy_site = modded_caere
 			holy_site = modded_sanzeno
 
-			doctrine = unreformed_faith_doctrine
+			#doctrine = unreformed_faith_doctrine #Temples donated by rulers / Etruscan area question?
 
 			doctrine = tenet_esotericism
 			doctrine = tenet_astrology

@@ -245,7 +245,7 @@
 			holy_site = modded_sin_harran
 			holy_site = modded_enlil_nippur
 
-			doctrine = unreformed_faith_doctrine
+			#doctrine = unreformed_faith_doctrine #Temples donated by rulers
 
 			doctrine = tenet_ritual_celebrations
 			doctrine = tenet_astrology

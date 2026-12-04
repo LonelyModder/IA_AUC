@@ -224,7 +224,7 @@
 			holy_site = modded_mount_nebo_jerash
 			holy_site = modded_beersheba
 
-			doctrine = unreformed_faith_doctrine
+			#doctrine = unreformed_faith_doctrine #Jerusalem Temple
 
 			doctrine = tenet_warmonger
 			doctrine = tenet_communal_identity

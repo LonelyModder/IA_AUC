@@ -221,7 +221,7 @@
 			holy_site = modded_inanna_uruk
 			holy_site = modded_istaran_deru
 
-			doctrine = unreformed_faith_doctrine
+			#doctrine = unreformed_faith_doctrine #Temples donated by rulers
 
 			doctrine = tenet_ritual_celebrations
 			doctrine = tenet_ancestor_worship

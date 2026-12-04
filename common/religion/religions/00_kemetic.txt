@@ -224,7 +224,7 @@
 			holy_site = modded_atum_helioupolis
 			holy_site = modded_neith_sais
 
-			doctrine = unreformed_faith_doctrine
+			#doctrine = unreformed_faith_doctrine   #Under the organized temple system
 
 			doctrine = tenet_sun_worship
 			doctrine = tenet_ritual_celebrations

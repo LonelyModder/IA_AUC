@@ -331,6 +331,58 @@ greek_hoplites = {
 	icon = greek_hoplites
 }
 
+macedonian_phalangites = {
+	type = pikemen
+
+	damage = 60
+	toughness = 20
+	pursuit = 0
+	screen = 0
+	
+	terrain_bonus = {
+		desert = { damage = -8 }
+		plains = { damage = 8 }
+		drylands = { damage = -8 }
+		hills = { damage = -10 }
+		mountains = { damage = -20 toughness = -10 }
+		desert_mountains = { damage = -25 toughness = -20 }
+		wetlands = { damage = -15 toughness = -10 toughness = -30 screen = -30 }
+	}
+	
+	counters = {
+		pikemen = 1
+		archers = 1
+	}
+
+	access_through_subject = {
+        scope:subject = {
+            culture = macedonian
+        }
+    }
+
+	can_recruit = {
+		OR = {
+			culture_group = macedonian
+			any_realm_county = {
+				culture = macedonian
+			}
+		}
+	}
+
+	winter_bonus = {
+		
+	}
+	
+	buy_cost = { gold = 80 }
+	low_maintenance_cost = { gold = 0.4 }
+	high_maintenance_cost = { gold = 0.8 }
+	provision_cost = 5
+	
+	stack = 100
+	ai_quality = { value = @cultural_maa_extra_ai_score }
+	icon = macedonian_phalangites
+}
+
 greek_peltasts = {
 	type = archers
 
@@ -1595,4 +1647,113 @@ lithobolos = {
 	stack = 10
 	allowed_in_hired_troops = no
 	icon = lithobolos
+}
+
+#Roman
+
+roman_infantry = {
+	type = heavy_infantry
+
+	damage = 70
+	toughness = 45
+	pursuit = 0
+	screen = 35
+	
+	terrain_bonus = {
+		desert = { damage = -8 }
+		plains = { damage = 8 }
+		hills = { damage = 8 }
+	}
+	
+	counters = {
+		pikemen = 1
+		archers = 1
+	}
+
+	access_through_subject = {
+        scope:subject = {
+            culture = rlatin
+        }
+    }
+
+	can_recruit = {
+		
+		OR = {
+			culture = rlatin
+			any_realm_county = {
+				OR = {
+					culture = rlatin
+				}
+			}
+		}
+	}
+
+	winter_bonus = {
+		normal_winter = { toughness = -4 screen = -4 }
+		harsh_winter = { toughness = -6 screen = -6 }
+	}
+	
+	buy_cost = { gold = 80 }
+	low_maintenance_cost = { gold = 0.4 }
+	high_maintenance_cost = { gold = 0.8 }
+	provision_cost = 5
+	
+	stack = 100
+	ai_quality = { value = @cultural_maa_extra_ai_score }
+	icon = roman_infantry
+}
+
+roman_equites = {
+	type = light_cavalry
+
+	damage = 30
+	toughness = 25
+	pursuit = 30
+	screen = 30
+	
+	terrain_bonus = {
+		plains = { damage = 10 }
+		drylands = { damage = -8 }
+		hills = { damage = -5 }
+		mountains = {  damage = -5 pursuit = -10  }
+		desert_mountains = { damage = -5 pursuit = -10 }
+		wetlands = { damage = -15 toughness = -10 pursuit = -30 screen = -30 }
+	}
+	
+	counters = {
+		pikemen = 1
+		archers = 1
+	}
+	
+	access_through_subject = {
+        scope:subject = {
+            culture = rlatin
+        }
+    }
+
+	can_recruit = {
+		
+		OR = {
+			culture = rlatin
+			any_realm_county = {
+				OR = {
+					culture = rlatin
+				}
+			}
+		}
+	}
+
+	winter_bonus = {
+		normal_winter = { toughness = -4 screen = -4 }
+		harsh_winter = { toughness = -6 screen = -6 }
+	}
+	
+	buy_cost = { gold = 80 }
+	low_maintenance_cost = { gold = 0.3 }
+	high_maintenance_cost = { gold = 0.9 }
+	provision_cost = 7
+	
+	stack = 50
+	ai_quality = { value = @cultural_maa_extra_ai_score }
+	icon = roman_equites
 }
