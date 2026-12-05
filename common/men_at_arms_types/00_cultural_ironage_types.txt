@@ -387,7 +387,7 @@ greek_peltasts = {
 	type = archers
 
 	damage = 30
-	toughness = 10
+	toughness = 15
 	pursuit = 0
 	screen = 0
 	
@@ -583,35 +583,43 @@ barbarian_warband = {
 	access_through_subject = {
         scope:subject = {
             culture = {
-                OR = {
-					culture_group = celtic_group
-					culture_group = thracian_group
-					culture_group = paleobalkan_group
-					culture_group = illyrian_group
-					culture_group = liburnian_group
-				}
-            }
-        }
-    }
-
-	can_recruit = {
-		
-		OR = {
-			OR = {
-				culture_group = celtic_group
-				culture_group = thracian_group
-				culture_group = paleobalkan_group
-				culture_group = illyrian_group
-				culture_group = liburnian_group
-			}
-			any_realm_county = {
-				culture = {
+				AND = {
+					NOT = {culture = etruscan}
 					OR = {
 						culture_group = celtic_group
 						culture_group = thracian_group
 						culture_group = paleobalkan_group
 						culture_group = illyrian_group
 						culture_group = liburnian_group
+						culture_group = villanovan_group
+					}
+				}
+            }
+        }
+    }
+
+	can_recruit = {
+		AND = {
+			NOT = {culture = etruscan}
+			OR = {
+				OR = {
+					culture_group = celtic_group
+					culture_group = thracian_group
+					culture_group = paleobalkan_group
+					culture_group = illyrian_group
+					culture_group = liburnian_group
+					culture_group = villanovan_group
+				}
+				any_realm_county = {
+					culture = {
+						OR = {
+							culture_group = celtic_group
+							culture_group = thracian_group
+							culture_group = paleobalkan_group
+							culture_group = illyrian_group
+							culture_group = liburnian_group
+							culture_group = villanovan_group
+						}
 					}
 				}
 			}
@@ -655,35 +663,43 @@ barbarian_archers = {
 	access_through_subject = {
         scope:subject = {
             culture = {
-                OR = {
-					culture_group = celtic_group
-					culture_group = thracian_group
-					culture_group = paleobalkan_group
-					culture_group = illyrian_group
-					culture_group = liburnian_group
-				}
-            }
-        }
-    }
-
-	can_recruit = {
-		
-		OR = {
-			OR = {
-				culture_group = celtic_group
-				culture_group = thracian_group
-				culture_group = paleobalkan_group
-				culture_group = illyrian_group
-				culture_group = liburnian_group
-			}
-			any_realm_county = {
-				culture = {
+				AND = {
+					NOT = {culture = etruscan}
 					OR = {
 						culture_group = celtic_group
 						culture_group = thracian_group
 						culture_group = paleobalkan_group
 						culture_group = illyrian_group
 						culture_group = liburnian_group
+						culture_group = villanovan_group
+					}
+				}
+            }
+        }
+    }
+
+	can_recruit = {
+		AND = {
+			NOT = {culture = etruscan}
+			OR = {
+				OR = {
+					culture_group = celtic_group
+					culture_group = thracian_group
+					culture_group = paleobalkan_group
+					culture_group = illyrian_group
+					culture_group = liburnian_group
+					culture_group = villanovan_group
+				}
+				any_realm_county = {
+					culture = {
+						OR = {
+							culture_group = celtic_group
+							culture_group = thracian_group
+							culture_group = paleobalkan_group
+							culture_group = illyrian_group
+							culture_group = liburnian_group
+							culture_group = villanovan_group
+						}
 					}
 				}
 			}
@@ -702,6 +718,67 @@ barbarian_archers = {
 	stack = 100
 	ai_quality = { value = @cultural_maa_extra_ai_score }
 	icon = barbarian_archers
+}
+
+#Thracian
+
+thracian_flaxmen = {
+	type = scirmishers
+
+	damage = 35
+	toughness = 10
+	pursuit = 10
+	screen = 0
+	
+	terrain_bonus = {
+		hills = { damage = 10 }
+		mountains = { damage = 10 }
+		forest = { damage = 10 }
+	}
+	
+	counters = {
+		pikemen = 1
+		archers = 1
+	}
+	
+	access_through_subject = {
+        scope:subject = {
+            culture = {
+				OR = {
+					culture_group = thracian_group
+				}
+            }
+        }
+    }
+
+	can_recruit = {
+		OR = {
+			OR = {
+				culture_group = thracian_group
+			}
+			any_realm_county = {
+				culture = {
+					OR = {
+						culture_group = thracian_group
+					}
+				}
+			}
+		}
+	}
+
+	winter_bonus = {
+		normal_winter = { toughness = 4 screen = 4 }
+		harsh_winter = { toughness = 6 screen = 6 }
+	}
+	
+	buy_cost = { gold = 20 }
+	low_maintenance_cost = { gold = 0.1 }
+	high_maintenance_cost = { gold = 0.3 }
+	provision_cost = 3
+	
+	stack = 100
+	ai_quality = { value = @cultural_maa_extra_ai_score }
+	icon = thracian_flaxmen
 }
 
 #Nuragian
@@ -1484,6 +1561,56 @@ etruscan_hoplites = {
 	icon = etruscan_hoplites
 }
 
+etruscan_leves = {
+	type = archers
+
+	damage = 30
+	toughness = 0
+	pursuit = 0
+	screen = 10
+	
+	terrain_bonus = {
+		desert = { damage = 8 }
+		plains = { damage = 10 }
+	}
+	
+	counters = {
+		pikemen = 1
+		archers = 1
+	}
+	
+	access_through_subject = {
+        scope:subject = {
+            culture = {
+                culture = etruscan
+            }
+        }
+    }
+
+	can_recruit = {
+		OR = {
+			culture = etruscan
+			any_realm_county = {
+				culture = etruscan
+			}
+		}
+	}
+
+	winter_bonus = {
+		normal_winter = { toughness = -4 screen = -4 }
+		harsh_winter = { toughness = -6 screen = -6 }
+	}
+	
+	buy_cost = { gold = 40 }
+	low_maintenance_cost = { gold = 0.1 }
+	high_maintenance_cost = { gold = 0.3 }
+	provision_cost = 3
+	
+	stack = 100
+	ai_quality = { value = @cultural_maa_extra_ai_score }
+	icon = etruscan_leves
+}
+
 #Italic
 
 latin_infantry = {
@@ -1595,7 +1722,7 @@ assyrian_engineers = {
 
 scorpio = {
 	type = siege_weapon
-	fights_in_main_phase = yes
+	fights_in_main_phase = no
 	
 	damage = 70
 	toughness = 0
@@ -1623,7 +1750,7 @@ scorpio = {
 
 lithobolos = {
 	type = siege_weapon
-	fights_in_main_phase = yes
+	fights_in_main_phase = no
 	
 	damage = 200
 	toughness = 0
@@ -1677,12 +1804,16 @@ roman_infantry = {
     }
 
 	can_recruit = {
-		
-		OR = {
-			culture = rlatin
-			any_realm_county = {
-				OR = {
-					culture = rlatin
+		AND = {
+			capital_county = {
+				title = title:c_roma
+			}
+			OR = {
+				culture = rlatin
+				any_realm_county = {
+					OR = {
+						culture = rlatin
+					}
 				}
 			}
 		}
@@ -1732,12 +1863,16 @@ roman_equites = {
     }
 
 	can_recruit = {
-		
-		OR = {
-			culture = rlatin
-			any_realm_county = {
-				OR = {
-					culture = rlatin
+		AND = {
+			capital_county = {
+				title = title:c_roma
+			}
+			OR = {
+				culture = rlatin
+				any_realm_county = {
+					OR = {
+						culture = rlatin
+					}
 				}
 			}
 		}
@@ -1756,4 +1891,61 @@ roman_equites = {
 	stack = 50
 	ai_quality = { value = @cultural_maa_extra_ai_score }
 	icon = roman_equites
+}
+
+roman_scirmishers = {
+	type = archers
+
+	damage = 30
+	toughness = 0
+	pursuit = 0
+	screen = 10
+	
+	terrain_bonus = {
+		desert = { damage = 8 }
+		plains = { damage = 10 }
+		hills = { damage = 15 }
+		mountains = { damage = 15 }
+	}
+	
+	counters = {
+		pikemen = 1
+		archers = 1
+	}
+	
+	access_through_subject = {
+        scope:subject = {
+            culture = rlatin
+        }
+    }
+
+	can_recruit = {
+		AND = {
+			capital_county = {
+				title = title:c_roma
+			}
+			OR = {
+				culture = rlatin
+				any_realm_county = {
+					OR = {
+						culture = rlatin
+					}
+				}
+			}
+		}
+	}
+
+	winter_bonus = {
+		normal_winter = { toughness = -4 screen = -4 }
+		harsh_winter = { toughness = -6 screen = -6 }
+	}
+	
+	buy_cost = { gold = 40 }
+	low_maintenance_cost = { gold = 0.1 }
+	high_maintenance_cost = { gold = 0.3 }
+	provision_cost = 3
+	
+	stack = 100
+	ai_quality = { value = @cultural_maa_extra_ai_score }
+	icon = roman_scirmishers
 }
