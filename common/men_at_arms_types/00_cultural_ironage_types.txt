@@ -592,6 +592,7 @@ barbarian_warband = {
 						culture_group = illyrian_group
 						culture_group = liburnian_group
 						culture_group = villanovan_group
+						culture_group = caucasian_group
 					}
 				}
             }
@@ -609,6 +610,7 @@ barbarian_warband = {
 					culture_group = illyrian_group
 					culture_group = liburnian_group
 					culture_group = villanovan_group
+					culture_group = caucasian_group
 				}
 				any_realm_county = {
 					culture = {
@@ -619,6 +621,7 @@ barbarian_warband = {
 							culture_group = illyrian_group
 							culture_group = liburnian_group
 							culture_group = villanovan_group
+							culture_group = caucasian_group
 						}
 					}
 				}
@@ -672,6 +675,7 @@ barbarian_archers = {
 						culture_group = illyrian_group
 						culture_group = liburnian_group
 						culture_group = villanovan_group
+						culture_group = caucasian_group
 					}
 				}
             }
@@ -689,6 +693,7 @@ barbarian_archers = {
 					culture_group = illyrian_group
 					culture_group = liburnian_group
 					culture_group = villanovan_group
+					culture_group = caucasian_group
 				}
 				any_realm_county = {
 					culture = {
@@ -699,6 +704,7 @@ barbarian_archers = {
 							culture_group = illyrian_group
 							culture_group = liburnian_group
 							culture_group = villanovan_group
+							culture_group = caucasian_group
 						}
 					}
 				}
@@ -2121,4 +2127,187 @@ steppe_spearmen = {
 	stack = 100
 	ai_quality = { value = @cultural_maa_extra_ai_score }
 	icon = steppe_spearmen
+}
+
+#Luwian
+
+lydian_cavalry = {
+	type = light_cavalry
+
+	damage = 45
+	toughness = 25
+	pursuit = 20
+	screen = 20
+	
+	terrain_bonus = {
+		plains = { damage = 10 }
+		drylands = { damage = 10 }
+		hills = { damage = -5 }
+		mountains = {  damage = -5 pursuit = -10  }
+		desert_mountains = { damage = -5 pursuit = -10 }
+		wetlands = { damage = -15 toughness = -10 pursuit = -30 screen = -30 }
+	}
+	
+	counters = {
+		pikemen = 1
+		archers = 1
+	}
+	
+	access_through_subject = {
+        scope:subject = {
+            culture = lydian
+        }
+    }
+
+	can_recruit = {
+		
+		OR = {
+			OR = {
+				culture = lydian
+			}
+			any_realm_county = {
+				OR = {
+					culture = lydian
+				}
+			}
+		}
+	}
+
+	winter_bonus = {
+		normal_winter = { toughness = -4 screen = -4 }
+		harsh_winter = { toughness = -6 screen = -6 }
+	}
+	
+	buy_cost = { gold = 80 }
+	low_maintenance_cost = { gold = 0.3 }
+	high_maintenance_cost = { gold = 0.9 }
+	provision_cost = 7
+	
+	stack = 50
+	ai_quality = { value = @cultural_maa_extra_ai_score }
+	icon = lydian_cavalry
+}
+
+#Neo-Hittite
+
+cylician_chariot = {
+	type = light_cavalry
+
+	damage = 25
+	toughness = 35
+	pursuit = 15
+	screen = 15
+	
+	terrain_bonus = {
+		plains = { damage = 6 }
+		drylands = { damage = 6 }
+		hills = { damage = -8 }
+		mountains = { damage = -10 pursuit = -20 }
+		desert_mountains = { damage = -15 pursuit = -20 }
+		wetlands = { damage = -15 toughness = -10 pursuit = -30 screen = -30 }
+	}
+	
+	counters = {
+		pikemen = 1
+		archers = 1
+	}
+	
+	access_through_subject = {
+        scope:subject = {
+            culture = {
+                culture_group = luwian_group
+				culture_group = hattian_group
+            }
+        }
+    }
+
+	can_recruit = {
+		
+		OR = {
+			culture_group = luwian_group
+			culture_group = hattian_group
+			any_realm_county = {
+				OR = {
+					culture = {
+						culture_group = luwian_group
+						culture_group = hattian_group
+					}
+				}
+			}
+		}
+	}
+
+	winter_bonus = {
+		normal_winter = { toughness = -10 screen = -10 }
+		harsh_winter = { toughness = -15 screen = -15 }
+	}
+	
+	buy_cost = { gold = 100 }
+	low_maintenance_cost = { gold = 0.3 }
+	high_maintenance_cost = { gold = 0.9 }
+	provision_cost = 7
+	
+	stack = 50
+	ai_quality = { value = @cultural_maa_extra_ai_score }
+	icon = cylician_chariot
+}
+
+anatolian_shieldbearers = {
+	type = heavy_infantry
+
+	damage = 35
+	toughness = 40
+	pursuit = 0
+	screen = 20
+	
+	terrain_bonus = {
+		desert = { damage = 4 }
+		plains = { damage = 8 }
+		hills = { damage = 6 }
+		mountains = { damage = 6 pursuit = 6 }
+	}
+	
+	counters = {
+		pikemen = 1
+		archers = 1
+	}
+
+	access_through_subject = {
+        scope:subject = {
+            culture = {
+                culture_group = luwian_group
+				culture_group = hattian_group
+            }
+        }
+    }
+
+	can_recruit = {
+		
+		OR = {
+			culture_group = luwian_group
+			culture_group = hattian_group
+			any_realm_county = {
+				OR = {
+					culture = {
+						culture_group = luwian_group
+						culture_group = hattian_group
+					}
+				}
+			}
+		}
+	}
+
+	winter_bonus = {
+		normal_winter = { toughness = -4 screen = -4 }
+		harsh_winter = { toughness = -6 screen = -6 }
+	}
+	
+	buy_cost = { gold = 80 }
+	low_maintenance_cost = { gold = 0.4 }
+	high_maintenance_cost = { gold = 0.8 }
+	provision_cost = 5
+	
+	stack = 100
+	ai_quality = { value = @cultural_maa_extra_ai_score }
+	icon = anatolian_shieldbearers
 }
