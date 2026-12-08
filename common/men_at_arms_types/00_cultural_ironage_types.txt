@@ -42,20 +42,30 @@ akkadian_infantry = {
 
 	access_through_subject = {
         scope:subject = {
-            culture = {
-                culture_group = akkadian_group
-            }
+			OR = {
+				culture = kardunite
+				culture = {
+					culture_group = akkadian_group
+					culture_group = aramean_group
+					#culture_group = shasu_group
+				}
+			}
         }
     }
 
 	can_recruit = {
-		
 		OR = {
+			culture = kardunite
 			culture_group = akkadian_group
+			culture_group = aramean_group
+			#culture_group = shasu_group
 			any_realm_county = {
 				OR = {
+					culture = kardunite
 					culture = {
 						culture_group = akkadian_group
+						culture_group = aramean_group
+						#culture_group = shasu_group
 					}
 				}
 			}
@@ -169,6 +179,7 @@ aramean_raiders = {
             culture = {
                 OR = {
 					culture_group = aramean_group
+					culture_group = shasu_group
 				}
             }
         }
@@ -179,11 +190,13 @@ aramean_raiders = {
 		OR = {
 			OR = {
 				culture_group = aramean_group
+				culture_group = shasu_group
 			}
 			any_realm_county = {
 				OR = {
 					culture = {
 						culture_group = aramean_group
+						culture_group = shasu_group
 					}
 				}
 			}
@@ -450,14 +463,15 @@ greek_peltasts = {
 cretan_archers = {
 	type = archers
 
-	damage = 60
-	toughness = 20
+	damage = 70
+	toughness = 30
 	pursuit = 0
 	screen = 0
 	
 	terrain_bonus = {
-		desert = { damage = 8 }
-		plains = { damage = 10 }
+		desert = { damage = 6 }
+		plains = { damage = 6 }
+		hills = { damage = 8 }
 	}
 	
 	counters = {
@@ -2131,6 +2145,67 @@ steppe_spearmen = {
 
 #Luwian
 
+luwian_archers = {
+	type = archers
+
+	damage = 45
+	toughness = 10
+	pursuit = 0
+	screen = 15
+	
+	terrain_bonus = {
+		desert = { damage = 8 }
+		plains = { damage = 10 }
+		hills = { damage = 10 }
+		mountains = { damage = 10 }
+	}
+	
+	counters = {
+		pikemen = 1
+		archers = 1
+	}
+	
+	access_through_subject = {
+        scope:subject = {
+            culture = {
+                OR = {
+					culture_group = luwian_group
+				}
+            }
+        }
+    }
+
+	can_recruit = {
+		
+		OR = {
+			OR = {
+				culture_group = luwian_group
+			}
+			any_realm_county = {
+				OR = {
+					culture = {
+						culture_group = luwian_group
+					}
+				}
+			}
+		}
+	}
+
+	winter_bonus = {
+		normal_winter = { toughness = -4 screen = -4 }
+		harsh_winter = { toughness = -6 screen = -6 }
+	}
+	
+	buy_cost = { gold = 60 }
+	low_maintenance_cost = { gold = 0.2 }
+	high_maintenance_cost = { gold = 0.6 }
+	provision_cost = 3
+	
+	stack = 100
+	ai_quality = { value = @cultural_maa_extra_ai_score }
+	icon = luwian_archers
+}
+
 lydian_cavalry = {
 	type = light_cavalry
 
@@ -2310,4 +2385,359 @@ anatolian_shieldbearers = {
 	stack = 100
 	ai_quality = { value = @cultural_maa_extra_ai_score }
 	icon = anatolian_shieldbearers
+}
+
+#Shasu
+
+synaic_slingers = {
+	type = archers
+
+	damage = 50
+	toughness = 0
+	pursuit = 0
+	screen = 0
+	
+	terrain_bonus = {
+		plains = { damage = 5 }
+		desert = { damage = 5 }
+		drylands = { damage = 5 }
+		hills = { damage = 10 }
+		mountains = { damage = 10 }
+	}
+	
+	counters = {
+		pikemen = 1
+		archers = 1
+	}
+	
+	access_through_subject = {
+        scope:subject = {
+            culture = {
+                OR = {
+					culture = talayotan
+				}
+            }
+        }
+    }
+
+	can_recruit = {
+		OR = {
+			OR = {
+				culture = talayotan
+			}
+			any_realm_county = {
+				OR = {
+					culture = talayotan
+				}
+			}
+		}
+	}
+
+	winter_bonus = {
+		
+	}
+	
+	buy_cost = { gold = 40 }
+	low_maintenance_cost = { gold = 0.1 }
+	high_maintenance_cost = { gold = 0.5 }
+	provision_cost = 3
+	
+	stack = 100
+	ai_quality = { value = @cultural_maa_extra_ai_score }
+	icon = synaic_slingers
+}
+
+#Kassite/Elamite
+
+elamite_archers = {
+	type = archers
+
+	damage = 60
+	toughness = 20
+	pursuit = 0
+	screen = 0
+	
+	terrain_bonus = {
+		desert = { damage = 8 }
+		plains = { damage = 10 }
+		hills = { damage = 10 }
+		mountains = { damage = 10 }
+	}
+	
+	counters = {
+		pikemen = 1
+		archers = 1
+	}
+	
+	access_through_subject = {
+        scope:subject = {
+            culture = {
+                culture_group = elamite_group
+            }
+        }
+    }
+
+	can_recruit = {
+		
+		OR = {
+			culture_group = elamite_group
+			any_realm_county = {
+				OR = {
+					culture = {
+						culture_group = elamite_group
+					}
+				}
+			}
+		}
+	}
+
+	winter_bonus = {
+		
+	}
+	
+	buy_cost = { gold = 60 }
+	low_maintenance_cost = { gold = 0.2 }
+	high_maintenance_cost = { gold = 0.6 }
+	provision_cost = 3
+	
+	stack = 100
+	ai_quality = { value = @cultural_maa_extra_ai_score }
+	icon = elamite_archers
+}
+
+elamite_infantry = {
+	type = scirmishers
+
+	damage = 20
+	toughness = 10
+	pursuit = 10
+	screen = 20
+	
+	terrain_bonus = {
+		desert = { damage = 8 }
+		plains = { damage = 10 }
+		hills = { damage = 10 }
+		mountains = { damage = 10 }
+	}
+	
+	counters = {
+		pikemen = 1
+		archers = 1
+	}
+	
+	access_through_subject = {
+        scope:subject = {
+            culture = {
+                OR = {
+					culture_group = elamite_group
+				}
+            }
+        }
+    }
+
+	can_recruit = {
+		
+		OR = {
+			OR = {
+				culture_group = elamite_group
+			}
+			any_realm_county = {
+				OR = {
+					culture = {
+						culture_group = elamite_group
+					}
+				}
+			}
+		}
+	}
+
+	winter_bonus = {
+		normal_winter = { toughness = -4 screen = -4 }
+		harsh_winter = { toughness = -6 screen = -6 }
+	}
+	
+	buy_cost = { gold = 30 }
+	low_maintenance_cost = { gold = 0.1 }
+	high_maintenance_cost = { gold = 0.3 }
+	provision_cost = 3
+	
+	stack = 100
+	ai_quality = { value = @cultural_maa_extra_ai_score }
+	icon = elamite_infantry
+}
+
+kassite_chariot = {
+	type = light_cavalry
+
+	damage = 35
+	toughness = 25
+	pursuit = 10
+	screen = 10
+	
+	terrain_bonus = {
+		plains = { damage = 10 }
+		drylands = { damage = 10 }
+		hills = { damage = -8 }
+		mountains = { damage = -6 pursuit = -15 }
+		desert_mountains = { damage = -10 pursuit = -15 }
+		wetlands = { damage = -15 toughness = -10 pursuit = -30 screen = -30 }
+	}
+	
+	counters = {
+		pikemen = 1
+		archers = 1
+	}
+	
+	access_through_subject = {
+        scope:subject = {
+            culture = {
+                culture_group = kasiste_group
+            }
+        }
+    }
+
+	can_recruit = {
+		
+		OR = {
+			culture_group = kassite_group
+			any_realm_county = {
+				OR = {
+					culture = {
+						culture_group = kassite_group
+					}
+				}
+			}
+		}
+	}
+
+	winter_bonus = {
+		normal_winter = { toughness = -10 screen = -10 }
+		harsh_winter = { toughness = -15 screen = -15 }
+	}
+	
+	buy_cost = { gold = 100 }
+	low_maintenance_cost = { gold = 0.3 }
+	high_maintenance_cost = { gold = 0.9 }
+	provision_cost = 7
+	
+	stack = 50
+	ai_quality = { value = @cultural_maa_extra_ai_score }
+	icon = kassite_chariot
+}
+
+#Hurrian
+
+hurrian_chariot = {
+	type = light_cavalry
+
+	damage = 25
+	toughness = 15
+	pursuit = 20
+	screen = 10
+	
+	terrain_bonus = {
+		plains = { damage = 10 }
+		drylands = { damage = 10 }
+		hills = { damage = -4 }
+		mountains = { damage = -6 pursuit = -10 }
+		desert_mountains = { damage = -10 pursuit = -10 }
+		wetlands = { damage = -15 toughness = -10 pursuit = -30 screen = -30 }
+	}
+	
+	counters = {
+		pikemen = 1
+		archers = 1
+	}
+	
+	access_through_subject = {
+        scope:subject = {
+            culture = {
+                culture_group = hurrian_group
+            }
+        }
+    }
+
+	can_recruit = {
+		
+		OR = {
+			culture_group = hurrian_group
+			any_realm_county = {
+				OR = {
+					culture = {
+						culture_group = hurrian_group
+					}
+				}
+			}
+		}
+	}
+
+	winter_bonus = {
+		normal_winter = { toughness = -6 screen = -6 }
+		harsh_winter = { toughness = -10 screen = -10 }
+	}
+	
+	buy_cost = { gold = 70 }
+	low_maintenance_cost = { gold = 0.2 }
+	high_maintenance_cost = { gold = 0.6 }
+	provision_cost = 7
+	
+	stack = 50
+	ai_quality = { value = @cultural_maa_extra_ai_score }
+	icon = hurrian_chariot
+}
+
+hurrian_infantry = {
+	type = heavy_infantry
+
+	damage = 35
+	toughness = 30
+	pursuit = 0
+	screen = 20
+	
+	terrain_bonus = {
+		desert = { damage = 4 }
+		plains = { damage = 8 }
+		hills = { damage = 8 }
+		mountains = { damage = 10 }
+	}
+	
+	counters = {
+		pikemen = 1
+		archers = 1
+	}
+
+	access_through_subject = {
+        scope:subject = {
+            culture = {
+                culture_group = hurrian_group
+            }
+        }
+    }
+
+	can_recruit = {
+		
+		OR = {
+			culture_group = hurrian_group
+			any_realm_county = {
+				OR = {
+					culture = {
+						culture_group = hurrian_group
+					}
+				}
+			}
+		}
+	}
+
+	winter_bonus = {
+		
+	}
+	
+	buy_cost = { gold = 70 }
+	low_maintenance_cost = { gold = 0.3 }
+	high_maintenance_cost = { gold = 0.7 }
+	provision_cost = 5
+	
+	stack = 100
+	ai_quality = { value = @cultural_maa_extra_ai_score }
+	icon = hurrian_infantry
 }
