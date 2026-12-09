@@ -740,6 +740,67 @@ barbarian_archers = {
 	icon = barbarian_archers
 }
 
+#Illyrian
+
+illyrian_infantry = {
+	type = scirmishers
+
+	damage = 35
+	toughness = 10
+	pursuit = 10
+	screen = 15
+	
+	terrain_bonus = {
+		hills = { damage = 10 }
+		mountains = { damage = 10 }
+		forest = { damage = 10 }
+	}
+	
+	counters = {
+		pikemen = 1
+		archers = 1
+	}
+	
+	access_through_subject = {
+        scope:subject = {
+            culture = {
+				OR = {
+					culture_group = illyrian_group
+				}
+            }
+        }
+    }
+
+	can_recruit = {
+		OR = {
+			OR = {
+				culture_group = illyrian_group
+			}
+			any_realm_county = {
+				culture = {
+					OR = {
+						culture_group = illyrian_group
+					}
+				}
+			}
+		}
+	}
+
+	winter_bonus = {
+		normal_winter = { toughness = 4 screen = 4 }
+		harsh_winter = { toughness = 6 screen = 6 }
+	}
+	
+	buy_cost = { gold = 20 }
+	low_maintenance_cost = { gold = 0.1 }
+	high_maintenance_cost = { gold = 0.3 }
+	provision_cost = 3
+	
+	stack = 100
+	ai_quality = { value = @cultural_maa_extra_ai_score }
+	icon = illyrian_infantry
+}
+
 #Thracian
 
 thracian_flaxmen = {
@@ -1634,7 +1695,7 @@ etruscan_leves = {
 #Italic
 
 latin_infantry = {
-	type = pikemen
+	type = scirmishers
 
 	damage = 25
 	toughness = 20
@@ -1696,6 +1757,118 @@ latin_infantry = {
 	icon = latin_infantry
 }
 
+latin_leves = {
+	type = archers
+
+	damage = 25
+	toughness = 0
+	pursuit = 0
+	screen = 10
+	
+	terrain_bonus = {
+		plains = { damage = 8 }
+		hills = { damage = 10 }
+		mountains = { damage = 10 }
+	}
+	
+	counters = {
+		pikemen = 1
+		archers = 1
+	}
+	
+	access_through_subject = {
+        scope:subject = {
+            culture = {
+                OR = {
+					culture_group = italic_group
+				}
+            }
+        }
+    }
+
+	can_recruit = {
+		
+		OR = {
+			OR = {
+				culture_group = italic_group
+			}
+			any_realm_county = {
+				OR = {
+					culture = {
+						culture_group = italic_group
+					}
+				}
+			}
+		}
+	}
+
+	winter_bonus = {
+		normal_winter = { toughness = -4 screen = -4 }
+		harsh_winter = { toughness = -6 screen = -6 }
+	}
+	
+	buy_cost = { gold = 40 }
+	low_maintenance_cost = { gold = 0.1 }
+	high_maintenance_cost = { gold = 0.3 }
+	provision_cost = 3
+	
+	stack = 100
+	ai_quality = { value = @cultural_maa_extra_ai_score }
+	icon = latin_leves
+}
+
+#Assyrian
+
+assyrian_shieldbarers = {
+	type = heavy_infantry
+
+	damage = 45
+	toughness = 40
+	pursuit = 0
+	screen = 30
+	
+	terrain_bonus = {
+		desert = { damage = 4 }
+		plains = { damage = 8 }
+	}
+	
+	counters = {
+		pikemen = 1
+		archers = 1
+	}
+
+	access_through_subject = {
+        scope:subject = {
+            culture = ashurian
+        }
+    }
+
+	can_recruit = {
+		OR = {
+			culture = ashurian
+			any_realm_county = {
+				OR = {
+					culture = ashurian
+				}
+			}
+		}
+	}
+
+	winter_bonus = {
+		normal_winter = { toughness = -4 screen = -4 }
+		harsh_winter = { toughness = -6 screen = -6 }
+	}
+	
+	buy_cost = { gold = 80 }
+	low_maintenance_cost = { gold = 0.4 }
+	high_maintenance_cost = { gold = 0.8 }
+	provision_cost = 5
+	
+	stack = 100
+	ai_quality = { value = @cultural_maa_extra_ai_score }
+	icon = assyrian_shieldbarers
+}
+
 #Siege Units
 
 assyrian_engineers = {
@@ -1710,21 +1883,16 @@ assyrian_engineers = {
 	
 	access_through_subject = {
         scope:subject = {
-            culture = {
-                culture_group = akkadian_group
-            }
+            culture = ashurian
         }
     }
 
 	can_recruit = {
-		
 		OR = {
-			culture_group = akkadian_group
+			culture = ashurian
 			any_realm_county = {
 				OR = {
-					culture = {
-						culture_group = akkadian_group
-					}
+					culture = ashurian
 				}
 			}
 		}
@@ -1917,7 +2085,7 @@ roman_scirmishers = {
 	type = archers
 
 	damage = 30
-	toughness = 0
+	toughness = 10
 	pursuit = 0
 	screen = 10
 	
@@ -2096,9 +2264,9 @@ steppe_spearmen = {
 	screen = 16
 	
 	terrain_bonus = {
-		steppe = { damage = 25 }
-		desert = { damage = 15 }
-		plains = { damage = 20 }
+		steppe = { damage = 15 }
+		desert = { damage = 10 }
+		plains = { damage = 10 }
 	}
 	
 	counters = {
@@ -2261,6 +2429,59 @@ lydian_cavalry = {
 	stack = 50
 	ai_quality = { value = @cultural_maa_extra_ai_score }
 	icon = lydian_cavalry
+}
+
+lukkan_raiders = {
+	type = scirmishers
+
+	damage = 25
+	toughness = 10
+	pursuit = 10
+	screen = 20
+	
+	terrain_bonus = {
+		hills = { damage = 10 }
+		mountains = { damage = 10 }
+	}
+	
+	counters = {
+		pikemen = 1
+		archers = 1
+	}
+	
+	access_through_subject = {
+        scope:subject = {
+            culture = lycian
+        }
+    }
+
+	can_recruit = {
+		
+		OR = {
+			OR = {
+				culture = lycian
+			}
+			any_realm_county = {
+				OR = {
+					culture = lycian
+				}
+			}
+		}
+	}
+
+	winter_bonus = {
+		normal_winter = { toughness = -4 screen = -4 }
+		harsh_winter = { toughness = -6 screen = -6 }
+	}
+	
+	buy_cost = { gold = 30 }
+	low_maintenance_cost = { gold = 0.1 }
+	high_maintenance_cost = { gold = 0.3 }
+	provision_cost = 3
+	
+	stack = 100
+	ai_quality = { value = @cultural_maa_extra_ai_score }
+	icon = lukkan_raiders
 }
 
 #Neo-Hittite
