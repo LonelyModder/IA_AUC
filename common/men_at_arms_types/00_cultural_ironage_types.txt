@@ -36,8 +36,7 @@ akkadian_infantry = {
 	}
 	
 	counters = {
-		pikemen = 1
-		archers = 1
+		
 	}
 
 	access_through_subject = {
@@ -101,8 +100,7 @@ eastern_archers = {
 	}
 	
 	counters = {
-		pikemen = 1
-		archers = 1
+		
 	}
 	
 	access_through_subject = {
@@ -170,8 +168,7 @@ aramean_raiders = {
 	}
 	
 	counters = {
-		pikemen = 1
-		archers = 1
+		
 	}
 	
 	access_through_subject = {
@@ -236,8 +233,7 @@ aramean_scouts = {
 	}
 	
 	counters = {
-		pikemen = 1
-		archers = 1
+		
 	}
 	
 	access_through_subject = {
@@ -302,8 +298,7 @@ greek_hoplites = {
 	}
 	
 	counters = {
-		pikemen = 1
-		archers = 1
+		
 	}
 
 	access_through_subject = {
@@ -363,8 +358,7 @@ macedonian_phalangites = {
 	}
 	
 	counters = {
-		pikemen = 1
-		archers = 1
+		
 	}
 
 	access_through_subject = {
@@ -412,8 +406,7 @@ greek_peltasts = {
 	}
 	
 	counters = {
-		pikemen = 1
-		archers = 1
+		
 	}
 	
 	access_through_subject = {
@@ -475,8 +468,7 @@ cretan_archers = {
 	}
 	
 	counters = {
-		pikemen = 1
-		archers = 1
+		
 	}
 	
 	access_through_subject = {
@@ -534,8 +526,7 @@ thessalian_cavalry = {
 	}
 	
 	counters = {
-		pikemen = 1
-		archers = 1
+		
 	}
 	
 	access_through_subject = {
@@ -590,8 +581,7 @@ barbarian_warband = {
 	}
 	
 	counters = {
-		pikemen = 1
-		archers = 1
+		
 	}
 	
 	access_through_subject = {
@@ -673,8 +663,7 @@ barbarian_archers = {
 	}
 	
 	counters = {
-		pikemen = 1
-		archers = 1
+		
 	}
 	
 	access_through_subject = {
@@ -757,8 +746,7 @@ illyrian_infantry = {
 	}
 	
 	counters = {
-		pikemen = 1
-		archers = 1
+		
 	}
 	
 	access_through_subject = {
@@ -818,8 +806,7 @@ thracian_flaxmen = {
 	}
 	
 	counters = {
-		pikemen = 1
-		archers = 1
+		
 	}
 	
 	access_through_subject = {
@@ -878,8 +865,7 @@ nuragian_warband = {
 	}
 	
 	counters = {
-		pikemen = 1
-		archers = 1
+		
 	}
 	
 	access_through_subject = {
@@ -937,8 +923,7 @@ balearic_slingers = {
 	}
 	
 	counters = {
-		pikemen = 1
-		archers = 1
+		
 	}
 	
 	access_through_subject = {
@@ -995,8 +980,7 @@ egyptian_infantry = {
 	}
 	
 	counters = {
-		pikemen = 1
-		archers = 1
+		
 	}
 	
 	access_through_subject = {
@@ -1058,8 +1042,7 @@ nubian_archers = {
 	}
 	
 	counters = {
-		pikemen = 1
-		archers = 1
+		
 	}
 	
 	access_through_subject = {
@@ -1118,8 +1101,7 @@ medjay = {
 	}
 	
 	counters = {
-		pikemen = 1
-		archers = 1
+		
 	}
 	
 	access_through_subject = {
@@ -1186,8 +1168,7 @@ light_chariot = {
 	}
 	
 	counters = {
-		pikemen = 1
-		archers = 1
+		
 	}
 	
 	can_recruit = {
@@ -1227,8 +1208,7 @@ heavy_chariot = {
 	}
 	
 	counters = {
-		pikemen = 1
-		archers = 1
+		
 	}
 	
 	can_recruit = {
@@ -1270,8 +1250,7 @@ camel_riders = {
 	}
 	
 	counters = {
-		pikemen = 1
-		archers = 1
+		
 	}
 	
 	access_through_subject = {
@@ -1338,8 +1317,7 @@ forest_elephant = {
 	}
 	
 	counters = {
-		skirmishers = 2
-		heavy_infantry = 2
+		
 	}
 
 	winter_bonus = {
@@ -1402,8 +1380,7 @@ african_elephant = {
 	}
 	
 	counters = {
-		skirmishers = 2
-		heavy_infantry = 2
+		
 	}
 
 	winter_bonus = {
@@ -1462,8 +1439,7 @@ libyan_warband = {
 	}
 	
 	counters = {
-		pikemen = 1
-		archers = 1
+		
 	}
 	
 	access_through_subject = {
@@ -1525,8 +1501,7 @@ libyan_cavalry = {
 	}
 	
 	counters = {
-		pikemen = 1
-		archers = 1
+		
 	}
 	
 	access_through_subject = {
@@ -1607,8 +1582,7 @@ etruscan_hoplites = {
 	}
 	
 	counters = {
-		pikemen = 1
-		archers = 1
+		
 	}
 
 	access_through_subject = {
@@ -1656,8 +1630,7 @@ etruscan_leves = {
 	}
 	
 	counters = {
-		pikemen = 1
-		archers = 1
+		
 	}
 	
 	access_through_subject = {
@@ -1713,8 +1686,7 @@ latin_infantry = {
 	}
 	
 	counters = {
-		pikemen = 1
-		archers = 1
+		
 	}
 
 	access_through_subject = {
@@ -1772,8 +1744,7 @@ latin_leves = {
 	}
 	
 	counters = {
-		pikemen = 1
-		archers = 1
+		
 	}
 	
 	access_through_subject = {
@@ -1833,8 +1804,7 @@ assyrian_shieldbarers = {
 	}
 	
 	counters = {
-		pikemen = 1
-		archers = 1
+		
 	}
 
 	access_through_subject = {
@@ -1981,8 +1951,7 @@ roman_infantry = {
 	}
 	
 	counters = {
-		pikemen = 1
-		archers = 1
+		macedonian_phalangites = 1
 	}
 
 	access_through_subject = {
@@ -2040,8 +2009,7 @@ roman_equites = {
 	}
 	
 	counters = {
-		pikemen = 1
-		archers = 1
+		
 	}
 	
 	access_through_subject = {
@@ -2097,8 +2065,7 @@ roman_scirmishers = {
 	}
 	
 	counters = {
-		pikemen = 1
-		archers = 1
+		
 	}
 	
 	access_through_subject = {
@@ -2159,8 +2126,7 @@ nomadic_lancers = {
 	}
 	
 	counters = {
-		pikemen = 1
-		archers = 1
+		
 	}
 	
 	access_through_subject = {
@@ -2270,8 +2236,7 @@ steppe_spearmen = {
 	}
 	
 	counters = {
-		pikemen = 1
-		archers = 1
+		
 	}
 	
 	access_through_subject = {
@@ -2329,8 +2294,7 @@ luwian_archers = {
 	}
 	
 	counters = {
-		pikemen = 1
-		archers = 1
+		
 	}
 	
 	access_through_subject = {
@@ -2392,8 +2356,7 @@ lydian_cavalry = {
 	}
 	
 	counters = {
-		pikemen = 1
-		archers = 1
+		
 	}
 	
 	access_through_subject = {
@@ -2445,8 +2408,7 @@ lukkan_raiders = {
 	}
 	
 	counters = {
-		pikemen = 1
-		archers = 1
+		
 	}
 	
 	access_through_subject = {
@@ -2504,8 +2466,7 @@ cylician_chariot = {
 	}
 	
 	counters = {
-		pikemen = 1
-		archers = 1
+		
 	}
 	
 	access_through_subject = {
@@ -2564,8 +2525,7 @@ anatolian_shieldbearers = {
 	}
 	
 	counters = {
-		pikemen = 1
-		archers = 1
+		
 	}
 
 	access_through_subject = {
@@ -2627,8 +2587,7 @@ synaic_slingers = {
 	}
 	
 	counters = {
-		pikemen = 1
-		archers = 1
+		
 	}
 	
 	access_through_subject = {
@@ -2686,8 +2645,7 @@ elamite_archers = {
 	}
 	
 	counters = {
-		pikemen = 1
-		archers = 1
+		
 	}
 	
 	access_through_subject = {
@@ -2742,8 +2700,7 @@ elamite_infantry = {
 	}
 	
 	counters = {
-		pikemen = 1
-		archers = 1
+		
 	}
 	
 	access_through_subject = {
@@ -2805,8 +2762,7 @@ kassite_chariot = {
 	}
 	
 	counters = {
-		pikemen = 1
-		archers = 1
+		
 	}
 	
 	access_through_subject = {
@@ -2866,8 +2822,7 @@ hurrian_chariot = {
 	}
 	
 	counters = {
-		pikemen = 1
-		archers = 1
+		
 	}
 	
 	access_through_subject = {
@@ -2923,8 +2878,7 @@ hurrian_infantry = {
 	}
 	
 	counters = {
-		pikemen = 1
-		archers = 1
+		
 	}
 
 	access_through_subject = {
@@ -2961,4 +2915,63 @@ hurrian_infantry = {
 	stack = 100
 	ai_quality = { value = @cultural_maa_extra_ai_score }
 	icon = hurrian_infantry
+}
+
+#Canaanite
+
+punic_infantry = {
+	type = heavy_infantry
+
+	damage = 30
+	toughness = 35
+	pursuit = 0
+	screen = 20
+	
+	terrain_bonus = {
+		desert = { damage = 5 }
+		plains = { damage = 8 }
+		drylands = { damage = 5 }
+		hills = { damage = 5 }
+		mountains = { damage = 8 toughness = 10 }
+		desert_mountains = { damage = -15 toughness = -20 }
+		wetlands = { damage = -15 toughness = -10 toughness = -30 screen = -30 }
+	}
+	
+	counters = {
+		
+	}
+
+	access_through_subject = {
+        scope:subject = {
+            culture = {
+                culture_group = canaanite_group
+            }
+        }
+    }
+
+	can_recruit = {
+		OR = {
+			culture_group = canaanite_group
+			any_realm_county = {
+				culture = {
+					OR = {
+						culture_group = canaanite_group
+					}
+				}
+			}
+		}
+	}
+
+	winter_bonus = {
+		
+	}
+	
+	buy_cost = { gold = 70 }
+	low_maintenance_cost = { gold = 0.3 }
+	high_maintenance_cost = { gold = 0.7 }
+	provision_cost = 5
+	
+	stack = 100
+	ai_quality = { value = @cultural_maa_extra_ai_score }
+	icon = punic_infantry
 }
