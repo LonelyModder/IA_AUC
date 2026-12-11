@@ -1343,14 +1343,10 @@ forest_elephant = {
 	can_recruit = {
 		
 		OR = {
-			OR = {
-				culture_group = nubian_group
-			}
+			culture_group = nubian_group
 			any_realm_county = {
-				OR = {
-					culture = {
-						culture_group = nubian_group
-					}
+				culture = {
+					culture_group = nubian_group
 				}
 			}
 		}
