@@ -15,7 +15,7 @@
 	name_list = name_list_canaanite
 	
 	coa_gfx = { byzantine_group_coa_gfx }
-	building_gfx = { byzantine_building_gfx }
+	building_gfx = { mena_building_gfx }
 	clothing_gfx = { byzantine_clothing_gfx }
 	unit_gfx = { eastern_unit_gfx }
 	
@@ -43,7 +43,7 @@ punic = {
 	name_list = name_list_canaanite
 
 	coa_gfx = { byzantine_group_coa_gfx }
-	building_gfx = { byzantine_building_gfx }
+	building_gfx = { mena_building_gfx }
 	clothing_gfx = { byzantine_clothing_gfx }
 	unit_gfx = { eastern_unit_gfx }
 	
@@ -71,7 +71,7 @@ phoenician = {
 	name_list = name_list_canaanite
 
 	coa_gfx = { byzantine_group_coa_gfx }
-	building_gfx = { byzantine_building_gfx }
+	building_gfx = { mena_building_gfx }
 	clothing_gfx = { byzantine_clothing_gfx }
 	unit_gfx = { eastern_unit_gfx }
 	
@@ -99,7 +99,7 @@ philistine = {
 	name_list = name_list_canaanite
 
 	coa_gfx = { byzantine_group_coa_gfx }
-	building_gfx = { byzantine_building_gfx }
+	building_gfx = { mena_building_gfx }
 	clothing_gfx = { byzantine_clothing_gfx }
 	unit_gfx = { eastern_unit_gfx }
 	
@@ -127,7 +127,7 @@ tjeker = {
 	name_list = name_list_canaanite
 
 	coa_gfx = { byzantine_group_coa_gfx }
-	building_gfx = { byzantine_building_gfx }
+	building_gfx = { mena_building_gfx }
 	clothing_gfx = { byzantine_clothing_gfx }
 	unit_gfx = { eastern_unit_gfx }
 	
@@ -155,7 +155,7 @@ grecopunic = {
 	name_list = name_list_canaanite
 
 	coa_gfx = { byzantine_group_coa_gfx }
-	building_gfx = { byzantine_building_gfx }
+	building_gfx = { mena_building_gfx }
 	clothing_gfx = { byzantine_clothing_gfx }
 	unit_gfx = { eastern_unit_gfx }
 	

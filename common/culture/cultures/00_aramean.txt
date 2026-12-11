@@ -15,8 +15,7 @@
 	name_list = name_list_aramean
 	
 	coa_gfx = { byzantine_group_coa_gfx }
-	building_gfx = { mena_building_gfx } 
-	clothing_gfx = { byzantine_clothing_gfx } 
+	building_gfx = { mena_building_gfx }  
 	clothing_gfx = { mena_clothing_gfx } 
 	unit_gfx = { mena_unit_gfx } 		
 
@@ -45,7 +44,6 @@ damascan = {
 
 	coa_gfx = { byzantine_group_coa_gfx }
 	building_gfx = { mena_building_gfx } 
-	clothing_gfx = { byzantine_clothing_gfx } 
 	clothing_gfx = { mena_clothing_gfx } 
 	unit_gfx = { mena_unit_gfx } 		
 
@@ -73,8 +71,7 @@ gusian = {
 	name_list = name_list_aramean
 
 	coa_gfx = { byzantine_group_coa_gfx }
-	building_gfx = { mena_building_gfx } 
-	clothing_gfx = { byzantine_clothing_gfx } 
+	building_gfx = { mena_building_gfx }  
 	clothing_gfx = { mena_clothing_gfx } 
 	unit_gfx = { mena_unit_gfx } 		
 
@@ -103,7 +100,6 @@ sutean = {
 
 	coa_gfx = { byzantine_group_coa_gfx }
 	building_gfx = { mena_building_gfx } 
-	clothing_gfx = { byzantine_clothing_gfx } 
 	clothing_gfx = { mena_clothing_gfx } 
 	unit_gfx = { mena_unit_gfx } 		
 
@@ -132,7 +128,6 @@ chaldean = {
 
 	coa_gfx = { byzantine_group_coa_gfx }
 	building_gfx = { mena_building_gfx } 
-	clothing_gfx = { byzantine_clothing_gfx } 
 	clothing_gfx = { mena_clothing_gfx } 
 	unit_gfx = { mena_unit_gfx } 		
 
@@ -161,7 +156,6 @@ itu = {
 
 	coa_gfx = { byzantine_group_coa_gfx }
 	building_gfx = { mena_building_gfx } 
-	clothing_gfx = { byzantine_clothing_gfx } 
 	clothing_gfx = { mena_clothing_gfx } 
 	unit_gfx = { mena_unit_gfx } 		
 
@@ -190,7 +184,6 @@ naharimi = {
 
 	coa_gfx = { byzantine_group_coa_gfx }
 	building_gfx = { mena_building_gfx } 
-	clothing_gfx = { byzantine_clothing_gfx } 
 	clothing_gfx = { mena_clothing_gfx } 
 	unit_gfx = { mena_unit_gfx } 		
 
@@ -219,7 +212,6 @@ akhlamite = {
 
 	coa_gfx = { byzantine_group_coa_gfx }
 	building_gfx = { mena_building_gfx } 
-	clothing_gfx = { byzantine_clothing_gfx } 
 	clothing_gfx = { mena_clothing_gfx } 
 	unit_gfx = { mena_unit_gfx } 		
 
