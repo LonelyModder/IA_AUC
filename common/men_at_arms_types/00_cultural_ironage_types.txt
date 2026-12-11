@@ -39,37 +39,27 @@ akkadian_infantry = {
 		
 	}
 
-	access_through_subject = {
-        scope:subject = {
-			OR = {
-				culture = kardunite
-				culture = {
-					culture_group = akkadian_group
-					culture_group = aramean_group
-					#culture_group = shasu_group
+	can_recruit = {
+        OR = {
+            culture = culture:kardunite
+            culture = {has_cultural_pillar = heritage_akkadian}
+			culture = {has_cultural_pillar = heritage_aramean}
+            any_realm_county = {
+                OR = {
+                    culture = culture:kardunite
+                    culture = {has_cultural_pillar = heritage_akkadian}
+					culture = {has_cultural_pillar = heritage_aramean}
+                }
+            }
+			any_subject = {
+				OR = {
+					culture = culture:kardunite
+					culture = {has_cultural_pillar = heritage_akkadian}
+					culture = {has_cultural_pillar = heritage_aramean}
 				}
 			}
         }
     }
-
-	can_recruit = {
-		OR = {
-			culture = kardunite
-			culture_group = akkadian_group
-			culture_group = aramean_group
-			#culture_group = shasu_group
-			any_realm_county = {
-				OR = {
-					culture = kardunite
-					culture = {
-						culture_group = akkadian_group
-						culture_group = aramean_group
-						#culture_group = shasu_group
-					}
-				}
-			}
-		}
-	}
 
 	winter_bonus = {
 		normal_winter = { toughness = -4 screen = -4 }
@@ -103,41 +93,27 @@ eastern_archers = {
 		
 	}
 	
-	access_through_subject = {
-        scope:subject = {
-            culture = {
+	can_recruit = {
+        OR = {
+            culture = {has_cultural_pillar = heritage_akkadian}
+			culture = {has_cultural_pillar = heritage_aramean}
+			culture = {has_cultural_pillar = heritage_canaanite}
+            any_realm_county = {
                 OR = {
-					culture_group = akkadian_group
-					culture_group = aramean_group
-					culture_group = canaanite_group
-				}
+                    culture = {has_cultural_pillar = heritage_akkadian}
+					culture = {has_cultural_pillar = heritage_aramean}
+					culture = {has_cultural_pillar = heritage_canaanite}
+                }
             }
+			any_subject = {
+				OR = {
+					culture = {has_cultural_pillar = heritage_akkadian}
+					culture = {has_cultural_pillar = heritage_aramean}
+					culture = {has_cultural_pillar = heritage_canaanite}
+				}
+			}
         }
     }
-
-	can_recruit = {
-		
-		OR = {
-			OR = {
-				culture_group = akkadian_group
-				culture_group = aramean_group
-				culture_group = canaanite_group
-			}
-			any_realm_county = {
-				OR = {
-					culture = {
-						culture_group = akkadian_group
-					}
-					culture = {
-						culture_group = aramean_group
-					}
-					culture = {
-						culture_group = canaanite_group
-					}
-				}
-			}
-		}
-	}
 
 	winter_bonus = {
 		normal_winter = { toughness = -4 screen = -4 }
@@ -171,34 +147,27 @@ aramean_raiders = {
 		
 	}
 	
-	access_through_subject = {
-        scope:subject = {
-            culture = {
+	can_recruit = {
+        OR = {
+			culture = {has_cultural_pillar = heritage_aramean}
+			culture = {has_cultural_pillar = heritage_canaanite}
+			culture = {has_cultural_pillar = heritage_shasu}
+            any_realm_county = {
                 OR = {
-					culture_group = aramean_group
-					culture_group = shasu_group
-				}
+					culture = {has_cultural_pillar = heritage_aramean}
+					culture = {has_cultural_pillar = heritage_canaanite}
+					culture = {has_cultural_pillar = heritage_shasu}
+                }
             }
+			any_subject = {
+				OR = {
+					culture = {has_cultural_pillar = heritage_aramean}
+					culture = {has_cultural_pillar = heritage_canaanite}
+					culture = {has_cultural_pillar = heritage_shasu}
+				}
+			}
         }
     }
-
-	can_recruit = {
-		
-		OR = {
-			OR = {
-				culture_group = aramean_group
-				culture_group = shasu_group
-			}
-			any_realm_county = {
-				OR = {
-					culture = {
-						culture_group = aramean_group
-						culture_group = shasu_group
-					}
-				}
-			}
-		}
-	}
 
 	winter_bonus = {
 		normal_winter = { toughness = -4 screen = -4 }
@@ -236,31 +205,27 @@ aramean_scouts = {
 		
 	}
 	
-	access_through_subject = {
-        scope:subject = {
-            culture = {
+	can_recruit = {
+        OR = {
+            culture = culture:kardunite
+            culture = {has_cultural_pillar = heritage_akkadian}
+			culture = {has_cultural_pillar = heritage_aramean}
+            any_realm_county = {
                 OR = {
-					culture_group = aramean_group
-				}
+                    culture = culture:kardunite
+                    culture = {has_cultural_pillar = heritage_akkadian}
+					culture = {has_cultural_pillar = heritage_aramean}
+                }
             }
+			any_subject = {
+				OR = {
+					culture = culture:kardunite
+					culture = {has_cultural_pillar = heritage_akkadian}
+					culture = {has_cultural_pillar = heritage_aramean}
+				}
+			}
         }
     }
-
-	can_recruit = {
-		
-		OR = {
-			OR = {
-				culture_group = aramean_group
-			}
-			any_realm_county = {
-				OR = {
-					culture = {
-						culture_group = aramean_group
-					}
-				}
-			}
-		}
-	}
 
 	winter_bonus = {
 		normal_winter = { toughness = -4 screen = -4 }
@@ -301,29 +266,24 @@ greek_hoplites = {
 		
 	}
 
-	access_through_subject = {
-        scope:subject = {
-            culture = {
-                culture_group = greek_group
-				culture_group = agean_group
-            }
-        }
-    }
-
 	can_recruit = {
-		OR = {
-			culture_group = greek_group
-			culture_group = agean_group
-			any_realm_county = {
-				culture = {
-					OR = {
-						culture_group = greek_group
-						culture_group = agean_group
-					}
+        OR = {
+            culture = {has_cultural_pillar = heritage_agean}
+			culture = {has_cultural_pillar = heritage_greek}
+            any_realm_county = {
+                OR = {
+                    culture = {has_cultural_pillar = heritage_agean}
+					culture = {has_cultural_pillar = heritage_greek}
+                }
+            }
+			any_subject = {
+				OR = {
+					culture = {has_cultural_pillar = heritage_agean}
+					culture = {has_cultural_pillar = heritage_greek}
 				}
 			}
-		}
-	}
+        }
+    }
 
 	winter_bonus = {
 		
@@ -361,20 +321,17 @@ macedonian_phalangites = {
 		
 	}
 
-	access_through_subject = {
-        scope:subject = {
-            culture = macedonian
+	can_recruit = {
+        OR = {
+            culture = culture:macedonian
+            any_realm_county = {
+                culture = culture:macedonian
+            }
+			any_subject = {
+				culture = culture:macedonian
+			}
         }
     }
-
-	can_recruit = {
-		OR = {
-			culture_group = macedonian
-			any_realm_county = {
-				culture = macedonian
-			}
-		}
-	}
 
 	winter_bonus = {
 		
@@ -409,34 +366,24 @@ greek_peltasts = {
 		
 	}
 	
-	access_through_subject = {
-        scope:subject = {
-            culture = {
+	can_recruit = {
+        OR = {
+            culture = {has_cultural_pillar = heritage_agean}
+			culture = {has_cultural_pillar = heritage_greek}
+            any_realm_county = {
                 OR = {
-					culture_group = greek_group
-					culture_group = agean_group
-				}
+                    culture = {has_cultural_pillar = heritage_agean}
+					culture = {has_cultural_pillar = heritage_greek}
+                }
             }
+			any_subject = {
+				OR = {
+					culture = {has_cultural_pillar = heritage_agean}
+					culture = {has_cultural_pillar = heritage_greek}
+				}
+			}
         }
     }
-
-	can_recruit = {
-		
-		OR = {
-			OR = {
-				culture_group = greek_group
-				culture_group = agean_group
-			}
-			any_realm_county = {
-				culture = {
-					OR = {
-						culture_group = greek_group
-						culture_group = agean_group
-					}
-				}
-			}
-		}
-	}
 
 	winter_bonus = {
 		normal_winter = { toughness = -4 screen = -4 }
@@ -471,28 +418,24 @@ cretan_archers = {
 		
 	}
 	
-	access_through_subject = {
-        scope:subject = {
-            culture = {
+	can_recruit = {
+        OR = {
+            culture = culture:cretan
+			culture = culture:eteocretan
+            any_realm_county = {
                 OR = {
-					culture = cretan
+					culture = culture:cretan
+					culture = culture:eteocretan
 				}
             }
-        }
-    }
-
-	can_recruit = {
-		OR = {
-			OR = {
-				culture = cretan
-			}
-			any_realm_county = {
+			any_subject = {
 				OR = {
-					culture = cretan
+					culture = culture:cretan
+					culture = culture:eteocretan
 				}
 			}
-		}
-	}
+        }
+    }
 
 	winter_bonus = {
 		
@@ -529,25 +472,17 @@ thessalian_cavalry = {
 		
 	}
 	
-	access_through_subject = {
-        scope:subject = {
-            culture = thessalian
+	can_recruit = {
+        OR = {
+            culture = culture:thessalian
+            any_realm_county = {
+                culture = culture:thessalian
+            }
+			any_subject = {
+				culture = culture:thessalian
+			}
         }
     }
-
-	can_recruit = {
-		
-		OR = {
-			OR = {
-				culture = thessalian
-			}
-			any_realm_county = {
-				OR = {
-					culture = thessalian
-				}
-			}
-		}
-	}
 
 	winter_bonus = {
 		normal_winter = { toughness = -4 screen = -4 }
@@ -584,54 +519,31 @@ barbarian_warband = {
 		
 	}
 	
-	access_through_subject = {
-        scope:subject = {
-            culture = {
-				AND = {
-					NOT = {culture = etruscan}
-					OR = {
-						culture_group = celtic_group
-						culture_group = thracian_group
-						culture_group = paleobalkan_group
-						culture_group = illyrian_group
-						culture_group = liburnian_group
-						culture_group = villanovan_group
-						culture_group = caucasian_group
-					}
-				}
-            }
-        }
-    }
-
 	can_recruit = {
-		AND = {
-			NOT = {culture = etruscan}
-			OR = {
+        OR = {
+			NOT = {culture = culture:etruscan}
+			culture = {has_cultural_pillar = heritage_celtic}
+            culture = {has_cultural_pillar = heritage_thracian}
+			culture = {has_cultural_pillar = heritage_etruscan}
+			culture = {has_cultural_pillar = heritage_caucasian}
+            any_realm_county = {
+                OR = {
+                    culture = {has_cultural_pillar = heritage_celtic}
+					culture = {has_cultural_pillar = heritage_thracian}
+					culture = {has_cultural_pillar = heritage_etruscan}
+					culture = {has_cultural_pillar = heritage_caucasian}
+                }
+            }
+			any_subject = {
 				OR = {
-					culture_group = celtic_group
-					culture_group = thracian_group
-					culture_group = paleobalkan_group
-					culture_group = illyrian_group
-					culture_group = liburnian_group
-					culture_group = villanovan_group
-					culture_group = caucasian_group
-				}
-				any_realm_county = {
-					culture = {
-						OR = {
-							culture_group = celtic_group
-							culture_group = thracian_group
-							culture_group = paleobalkan_group
-							culture_group = illyrian_group
-							culture_group = liburnian_group
-							culture_group = villanovan_group
-							culture_group = caucasian_group
-						}
-					}
+					culture = {has_cultural_pillar = heritage_celtic}
+					culture = {has_cultural_pillar = heritage_thracian}
+					culture = {has_cultural_pillar = heritage_etruscan}
+					culture = {has_cultural_pillar = heritage_caucasian}	
 				}
 			}
-		}
-	}
+        }
+    }
 
 	winter_bonus = {
 		normal_winter = { toughness = 4 screen = 4 }
@@ -666,54 +578,40 @@ barbarian_archers = {
 		
 	}
 	
-	access_through_subject = {
-        scope:subject = {
-            culture = {
-				AND = {
-					NOT = {culture = etruscan}
-					OR = {
-						culture_group = celtic_group
-						culture_group = thracian_group
-						culture_group = paleobalkan_group
-						culture_group = illyrian_group
-						culture_group = liburnian_group
-						culture_group = villanovan_group
-						culture_group = caucasian_group
-					}
-				}
-            }
-        }
-    }
-
 	can_recruit = {
-		AND = {
-			NOT = {culture = etruscan}
-			OR = {
+        OR = {
+			NOT = {culture = culture:etruscan}
+			culture = {has_cultural_pillar = heritage_celtic}
+            culture = {has_cultural_pillar = heritage_thracian}
+			culture = {has_cultural_pillar = heritage_illyrian}
+			culture = {has_cultural_pillar = heritage_liburnian}
+			culture = {has_cultural_pillar = heritage_paleobalkan}
+			culture = {has_cultural_pillar = heritage_etruscan}
+			culture = {has_cultural_pillar = heritage_caucasian}
+            any_realm_county = {
+                OR = {
+                    culture = {has_cultural_pillar = heritage_celtic}
+					culture = {has_cultural_pillar = heritage_thracian}
+					culture = {has_cultural_pillar = heritage_illyrian}
+					culture = {has_cultural_pillar = heritage_liburnian}
+					culture = {has_cultural_pillar = heritage_paleobalkan}
+					culture = {has_cultural_pillar = heritage_etruscan}
+					culture = {has_cultural_pillar = heritage_caucasian}
+                }
+            }
+			any_subject = {
 				OR = {
-					culture_group = celtic_group
-					culture_group = thracian_group
-					culture_group = paleobalkan_group
-					culture_group = illyrian_group
-					culture_group = liburnian_group
-					culture_group = villanovan_group
-					culture_group = caucasian_group
-				}
-				any_realm_county = {
-					culture = {
-						OR = {
-							culture_group = celtic_group
-							culture_group = thracian_group
-							culture_group = paleobalkan_group
-							culture_group = illyrian_group
-							culture_group = liburnian_group
-							culture_group = villanovan_group
-							culture_group = caucasian_group
-						}
-					}
+					culture = {has_cultural_pillar = heritage_celtic}
+					culture = {has_cultural_pillar = heritage_thracian}
+					culture = {has_cultural_pillar = heritage_illyrian}
+					culture = {has_cultural_pillar = heritage_liburnian}
+					culture = {has_cultural_pillar = heritage_paleobalkan}
+					culture = {has_cultural_pillar = heritage_etruscan}
+					culture = {has_cultural_pillar = heritage_caucasian}	
 				}
 			}
-		}
-	}
+        }
+    }
 
 	winter_bonus = {
 		
@@ -749,30 +647,27 @@ illyrian_infantry = {
 		
 	}
 	
-	access_through_subject = {
-        scope:subject = {
-            culture = {
-				OR = {
-					culture_group = illyrian_group
-				}
+	can_recruit = {
+        OR = {
+			culture = {has_cultural_pillar = heritage_illyrian}
+			culture = {has_cultural_pillar = heritage_liburnian}
+			culture = {has_cultural_pillar = heritage_paleobalkan}
+            any_realm_county = {
+                OR = {
+					culture = {has_cultural_pillar = heritage_illyrian}
+					culture = {has_cultural_pillar = heritage_liburnian}
+					culture = {has_cultural_pillar = heritage_paleobalkan}
+                }
             }
+			any_subject = {
+				OR = {
+					culture = {has_cultural_pillar = heritage_illyrian}
+					culture = {has_cultural_pillar = heritage_liburnian}
+					culture = {has_cultural_pillar = heritage_paleobalkan}
+				}
+			}
         }
     }
-
-	can_recruit = {
-		OR = {
-			OR = {
-				culture_group = illyrian_group
-			}
-			any_realm_county = {
-				culture = {
-					OR = {
-						culture_group = illyrian_group
-					}
-				}
-			}
-		}
-	}
 
 	winter_bonus = {
 		normal_winter = { toughness = 4 screen = 4 }
@@ -809,30 +704,17 @@ thracian_flaxmen = {
 		
 	}
 	
-	access_through_subject = {
-        scope:subject = {
-            culture = {
-				OR = {
-					culture_group = thracian_group
-				}
+	can_recruit = {
+        OR = {
+            culture = {has_cultural_pillar = heritage_thracian}
+            any_realm_county = {
+				culture = {has_cultural_pillar = heritage_thracian}
             }
+			any_subject = {
+				culture = {has_cultural_pillar = heritage_thracian}
+			}
         }
     }
-
-	can_recruit = {
-		OR = {
-			OR = {
-				culture_group = thracian_group
-			}
-			any_realm_county = {
-				culture = {
-					OR = {
-						culture_group = thracian_group
-					}
-				}
-			}
-		}
-	}
 
 	winter_bonus = {
 		normal_winter = { toughness = 4 screen = 4 }
@@ -868,31 +750,17 @@ nuragian_warband = {
 		
 	}
 	
-	access_through_subject = {
-        scope:subject = {
-            culture = {
-                OR = {
-					culture_group = nuragian_group
-				}
+	can_recruit = {
+        OR = {
+            culture = {has_cultural_pillar = heritage_nuragian}
+            any_realm_county = {
+				culture = {has_cultural_pillar = heritage_nuragian}
             }
+			any_subject = {
+				culture = {has_cultural_pillar = heritage_nuragian}
+			}
         }
     }
-
-	can_recruit = {
-		
-		OR = {
-			OR = {
-				culture_group = nuragian_group
-			}
-			any_realm_county = {
-				culture = {
-					OR = {
-						culture_group = nuragian_group
-					}
-				}
-			}
-		}
-	}
 
 	winter_bonus = {
 		normal_winter = { toughness = 4 screen = 4 }
@@ -926,28 +794,17 @@ balearic_slingers = {
 		
 	}
 	
-	access_through_subject = {
-        scope:subject = {
-            culture = {
-                OR = {
-					culture = talayotan
-				}
+	can_recruit = {
+        OR = {
+            culture = culture:talayotan
+            any_realm_county = {
+                culture = culture:talayotan
             }
+			any_subject = {
+				culture = culture:talayotan
+			}
         }
     }
-
-	can_recruit = {
-		OR = {
-			OR = {
-				culture = talayotan
-			}
-			any_realm_county = {
-				OR = {
-					culture = talayotan
-				}
-			}
-		}
-	}
 
 	winter_bonus = {
 		
@@ -983,31 +840,17 @@ egyptian_infantry = {
 		
 	}
 	
-	access_through_subject = {
-        scope:subject = {
-            culture = {
-                OR = {
-					culture_group = kemetic_group
-				}
+	can_recruit = {
+        OR = {
+            culture = {has_cultural_pillar = heritage_kemetic}
+            any_realm_county = {
+				culture = {has_cultural_pillar = heritage_kemetic}
             }
+			any_subject = {
+				culture = {has_cultural_pillar = heritage_kemetic}
+			}
         }
     }
-
-	can_recruit = {
-		
-		OR = {
-			OR = {
-				culture_group = kemetic_group
-			}
-			any_realm_county = {
-				culture = {
-					OR = {
-						culture_group = kemetic_group
-					}
-				}
-			}
-		}
-	}
 
 	winter_bonus = {
 		normal_winter = { toughness = -4 screen = -4 }
@@ -1045,30 +888,17 @@ nubian_archers = {
 		
 	}
 	
-	access_through_subject = {
-        scope:subject = {
-            culture = {
-                OR = {
-					culture_group = nubian_group
-				}
+	can_recruit = {
+        OR = {
+            culture = {has_cultural_pillar = heritage_nubian}
+            any_realm_county = {
+				culture = {has_cultural_pillar = heritage_nubian}
             }
+			any_subject = {
+				culture = {has_cultural_pillar = heritage_nubian}
+			}
         }
     }
-
-	can_recruit = {
-		OR = {
-			OR = {
-				culture_group = nubian_group
-			}
-			any_realm_county = {
-				culture = {
-					OR = {
-						culture_group = nubian_group
-					}
-				}
-			}
-		}
-	}
 
 	winter_bonus = {
 		normal_winter = { toughness = -6 screen = -6 }
@@ -1104,34 +934,24 @@ medjay = {
 		
 	}
 	
-	access_through_subject = {
-        scope:subject = {
-            culture = {
+	can_recruit = {
+        OR = {
+			culture = {has_cultural_pillar = heritage_kemetic}
+			culture = {has_cultural_pillar = heritage_nubian}
+            any_realm_county = {
                 OR = {
-					culture_group = nubian_group
-					culture_group = kemetic_group
-				}
+					culture = {has_cultural_pillar = heritage_kemetic}
+					culture = {has_cultural_pillar = heritage_nubian}
+                }
             }
+			any_subject = {
+				OR = {
+					culture = {has_cultural_pillar = heritage_kemetic}
+					culture = {has_cultural_pillar = heritage_nubian}
+				}
+			}
         }
     }
-
-	can_recruit = {
-		
-		OR = {
-			OR = {
-				culture_group = nubian_group
-				culture_group = kemetic_group
-			}
-			any_realm_county = {
-				culture = {
-					OR = {
-						culture_group = nubian_group
-						culture_group = kemetic_group
-					}
-				}
-			}
-		}
-	}
 
 	winter_bonus = {
 		normal_winter = { toughness = -4 screen = -4 }
@@ -1253,34 +1073,24 @@ camel_riders = {
 		
 	}
 	
-	access_through_subject = {
-        scope:subject = {
-            culture = {
+	can_recruit = {
+        OR = {
+			culture = {has_cultural_pillar = heritage_arab}
+			culture = {has_cultural_pillar = heritage_libyan}
+            any_realm_county = {
                 OR = {
-					culture_group = libyan_group
-					culture_group = arabic_group
-				}
+					culture = {has_cultural_pillar = heritage_arab}
+					culture = {has_cultural_pillar = heritage_libyan}
+                }
             }
+			any_subject = {
+				OR = {
+					culture = {has_cultural_pillar = heritage_arab}
+					culture = {has_cultural_pillar = heritage_libyan}
+				}
+			}
         }
     }
-
-	can_recruit = {
-		
-		OR = {
-			OR = {
-				culture_group = libyan_group
-				culture_group = arabic_group
-			}
-			any_realm_county = {
-				OR = {
-					culture = {
-						culture_group = libyan_group
-						culture_group = arabic_group
-					}
-				}
-			}
-		}
-	}
 
 	winter_bonus = {
 		normal_winter = { toughness = -6 screen = -6 }
@@ -1330,27 +1140,17 @@ forest_elephant = {
 	high_maintenance_cost = { gold = 1.2 }
 	provision_cost = 14
 	
-	access_through_subject = {
-        scope:subject = {
-            culture = {
-                OR = {
-					culture_group = nubian_group
-				}
+	can_recruit = {
+        OR = {
+            culture = {has_cultural_pillar = heritage_nubian}
+            any_realm_county = {
+				culture = {has_cultural_pillar = heritage_nubian}
             }
+			any_subject = {
+				culture = {has_cultural_pillar = heritage_nubian}
+			}
         }
     }
-
-	can_recruit = {
-		
-		OR = {
-			culture_group = nubian_group
-			any_realm_county = {
-				culture = {
-					culture_group = nubian_group
-				}
-			}
-		}
-	}
 	
 	stack = 25
 	hired_stack_size = 10
@@ -1389,29 +1189,17 @@ african_elephant = {
 	high_maintenance_cost = { gold = 1.5 }
 	provision_cost = 14
 	
-	access_through_subject = {
-        scope:subject = {
-            culture = {
-                OR = {
-					culture = punic
-				}
+	can_recruit = {
+        OR = {
+            culture = culture:punic
+            any_realm_county = {
+                culture = culture:punic
             }
+			any_subject = {
+				culture = culture:punic
+			}
         }
     }
-
-	can_recruit = {
-		
-		OR = {
-			OR = {
-				culture = punic
-			}
-			any_realm_county = {
-				OR = {
-					culture = punic
-				}
-			}
-		}
-	}
 	
 	stack = 25
 	hired_stack_size = 10
@@ -1438,31 +1226,17 @@ libyan_warband = {
 		
 	}
 	
-	access_through_subject = {
-        scope:subject = {
-            culture = {
-                OR = {
-					culture_group = libyan_group
-				}
+	can_recruit = {
+        OR = {
+            culture = {has_cultural_pillar = heritage_libyan}
+            any_realm_county = {
+				culture = {has_cultural_pillar = heritage_libyan}
             }
+			any_subject = {
+				culture = {has_cultural_pillar = heritage_libyan}
+			}
         }
     }
-
-	can_recruit = {
-		
-		OR = {
-			OR = {
-				culture_group = libyan_group
-			}
-			any_realm_county = {
-				OR = {
-					culture = {
-						culture_group = libyan_group
-					}
-				}
-			}
-		}
-	}
 
 	winter_bonus = {
 		normal_winter = { toughness = -4 screen = -4 }
@@ -1500,47 +1274,39 @@ libyan_cavalry = {
 		
 	}
 	
-	access_through_subject = {
-        scope:subject = {
-            culture = {
-                OR = {
-					culture = massylian
-					culture = massaesylian
-					culture = maurian
-					culture = gaetulian
-					culture = abannean
-					culture = gyzantian
-					culture = punic
+	can_recruit = {
+        OR = {
+            culture = culture:punic
+			culture = culture:massylian
+			culture = culture:massaesylian
+			culture = culture:maurian
+			culture = culture:gaetulian
+			culture = culture:abannean
+			culture = culture:gyzantian
+            any_realm_county = {
+				OR = {
+					culture = culture:punic
+					culture = culture:massylian
+					culture = culture:massaesylian
+					culture = culture:maurian
+					culture = culture:gaetulian
+					culture = culture:abannean
+					culture = culture:gyzantian
 				}
             }
-        }
-    }
-
-	can_recruit = {
-		
-		OR = {
-			OR = {
-				culture = massylian
-				culture = massaesylian
-				culture = maurian
-				culture = gaetulian
-				culture = abannean
-				culture = gyzantian
-				culture = punic
-			}
-			any_realm_county = {
+			any_subject = {
 				OR = {
-					culture = massylian
-					culture = massaesylian
-					culture = maurian
-					culture = gaetulian
-					culture = abannean
-					culture = gyzantian
-					culture = punic
+					culture = culture:punic
+					culture = culture:massylian
+					culture = culture:massaesylian
+					culture = culture:maurian
+					culture = culture:gaetulian
+					culture = culture:abannean
+					culture = culture:gyzantian
 				}
 			}
-		}
-	}
+        }
+    }
 
 	winter_bonus = {
 		normal_winter = { toughness = -4 screen = -4 }
@@ -1581,22 +1347,17 @@ etruscan_hoplites = {
 		
 	}
 
-	access_through_subject = {
-        scope:subject = {
-            culture = {
-                culture = etruscan
+	can_recruit = {
+        OR = {
+            culture = culture:etruscan
+            any_realm_county = {
+                culture = culture:etruscan
             }
+			any_subject = {
+				culture = culture:etruscan
+			}
         }
     }
-
-	can_recruit = {
-		OR = {
-			culture = etruscan
-			any_realm_county = {
-				culture = etruscan
-			}
-		}
-	}
 
 	winter_bonus = {
 		
@@ -1629,22 +1390,17 @@ etruscan_leves = {
 		
 	}
 	
-	access_through_subject = {
-        scope:subject = {
-            culture = {
-                culture = etruscan
+	can_recruit = {
+        OR = {
+            culture = culture:etruscan
+            any_realm_county = {
+                culture = culture:etruscan
             }
+			any_subject = {
+				culture = culture:etruscan
+			}
         }
     }
-
-	can_recruit = {
-		OR = {
-			culture = etruscan
-			any_realm_county = {
-				culture = etruscan
-			}
-		}
-	}
 
 	winter_bonus = {
 		normal_winter = { toughness = -4 screen = -4 }
@@ -1685,31 +1441,17 @@ latin_infantry = {
 		
 	}
 
-	access_through_subject = {
-        scope:subject = {
-            culture = {
-                OR = {
-					culture_group = italic_group
-				}
+	can_recruit = {
+        OR = {
+            culture = {has_cultural_pillar = heritage_italic}
+            any_realm_county = {
+				culture = {has_cultural_pillar = heritage_italic}
             }
+			any_subject = {
+				culture = {has_cultural_pillar = heritage_italic}
+			}
         }
     }
-
-	can_recruit = {
-		
-		OR = {
-			OR = {
-				culture_group = italic_group
-			}
-			any_realm_county = {
-				OR = {
-					culture = {
-						culture_group = italic_group
-					}
-				}
-			}
-		}
-	}
 
 	winter_bonus = {
 		
@@ -1743,31 +1485,17 @@ latin_leves = {
 		
 	}
 	
-	access_through_subject = {
-        scope:subject = {
-            culture = {
-                OR = {
-					culture_group = italic_group
-				}
+	can_recruit = {
+        OR = {
+            culture = {has_cultural_pillar = heritage_italic}
+            any_realm_county = {
+				culture = {has_cultural_pillar = heritage_italic}
             }
+			any_subject = {
+				culture = {has_cultural_pillar = heritage_italic}
+			}
         }
     }
-
-	can_recruit = {
-		
-		OR = {
-			OR = {
-				culture_group = italic_group
-			}
-			any_realm_county = {
-				OR = {
-					culture = {
-						culture_group = italic_group
-					}
-				}
-			}
-		}
-	}
 
 	winter_bonus = {
 		normal_winter = { toughness = -4 screen = -4 }
@@ -1803,22 +1531,17 @@ assyrian_shieldbarers = {
 		
 	}
 
-	access_through_subject = {
-        scope:subject = {
-            culture = ashurian
+	can_recruit = {
+        OR = {
+            culture = culture:ashurian
+            any_realm_county = {
+                culture = culture:ashurian
+            }
+			any_subject = {
+				culture = culture:ashurian
+			}
         }
     }
-
-	can_recruit = {
-		OR = {
-			culture = ashurian
-			any_realm_county = {
-				OR = {
-					culture = ashurian
-				}
-			}
-		}
-	}
 
 	winter_bonus = {
 		normal_winter = { toughness = -4 screen = -4 }
@@ -1847,22 +1570,17 @@ assyrian_engineers = {
 	siege_tier = 2
 	siege_value = 0.3
 	
-	access_through_subject = {
-        scope:subject = {
-            culture = ashurian
+	can_recruit = {
+        OR = {
+            culture = culture:ashurian
+            any_realm_county = {
+                culture = culture:ashurian
+            }
+			any_subject = {
+				culture = culture:ashurian
+			}
         }
     }
-
-	can_recruit = {
-		OR = {
-			culture = ashurian
-			any_realm_county = {
-				OR = {
-					culture = ashurian
-				}
-			}
-		}
-	}
 	
 	buy_cost = { gold = 60 }
 	low_maintenance_cost = { gold = 0.1 }
@@ -1950,28 +1668,23 @@ roman_infantry = {
 		macedonian_phalangites = 1
 	}
 
-	access_through_subject = {
-        scope:subject = {
-            culture = rlatin
-        }
-    }
-
 	can_recruit = {
 		AND = {
 			capital_county = {
 				title = title:c_roma
 			}
 			OR = {
-				culture = rlatin
+				culture = culture:rlatin
 				any_realm_county = {
-					OR = {
-						culture = rlatin
-					}
+					culture = culture:rlatin
+				}
+				any_subject = {
+					culture = culture:rlatin
 				}
 			}
 		}
-	}
-
+    }
+	
 	winter_bonus = {
 		normal_winter = { toughness = -4 screen = -4 }
 		harsh_winter = { toughness = -6 screen = -6 }
@@ -2008,27 +1721,22 @@ roman_equites = {
 		
 	}
 	
-	access_through_subject = {
-        scope:subject = {
-            culture = rlatin
-        }
-    }
-
 	can_recruit = {
 		AND = {
 			capital_county = {
 				title = title:c_roma
 			}
 			OR = {
-				culture = rlatin
+				culture = culture:rlatin
 				any_realm_county = {
-					OR = {
-						culture = rlatin
-					}
+					culture = culture:rlatin
+				}
+				any_subject = {
+					culture = culture:rlatin
 				}
 			}
 		}
-	}
+    }
 
 	winter_bonus = {
 		normal_winter = { toughness = -4 screen = -4 }
@@ -2064,27 +1772,22 @@ roman_scirmishers = {
 		
 	}
 	
-	access_through_subject = {
-        scope:subject = {
-            culture = rlatin
-        }
-    }
-
 	can_recruit = {
 		AND = {
 			capital_county = {
 				title = title:c_roma
 			}
 			OR = {
-				culture = rlatin
+				culture = culture:rlatin
 				any_realm_county = {
-					OR = {
-						culture = rlatin
-					}
+					culture = culture:rlatin
+				}
+				any_subject = {
+					culture = culture:rlatin
 				}
 			}
 		}
-	}
+    }
 
 	winter_bonus = {
 		normal_winter = { toughness = -4 screen = -4 }
@@ -2125,27 +1828,17 @@ nomadic_lancers = {
 		
 	}
 	
-	access_through_subject = {
-        scope:subject = {
-            culture = {
-                culture_group = northiranian_group
+	can_recruit = {
+        OR = {
+            culture = {has_cultural_pillar = heritage_northiranian}
+            any_realm_county = {
+				culture = {has_cultural_pillar = heritage_northiranian}
             }
+			any_subject = {
+				culture = {has_cultural_pillar = heritage_northiranian}
+			}
         }
     }
-
-	can_recruit = {
-		
-		OR = {
-			culture_group = northiranian_group
-			any_realm_county = {
-				OR = {
-					culture = {
-						culture_group = northiranian_group
-					}
-				}
-			}
-		}
-	}
 
 	winter_bonus = {
 		normal_winter = { toughness = -4 screen = -4 }
@@ -2181,31 +1874,20 @@ nomadic_horse_archers = {
 	}
 
 	counters = {
-		skirmishers = 1
-		heavy_infantry = 1
+		
 	}
-
-	access_through_subject = {
-        scope:subject = {
-            culture = {
-                culture_group = northiranian_group
-            }
-        }
-    }
 
 	can_recruit = {
-		
-		OR = {
-			culture_group = northiranian_group
-			any_realm_county = {
-				OR = {
-					culture = {
-						culture_group = northiranian_group
-					}
-				}
+        OR = {
+            culture = {has_cultural_pillar = heritage_northiranian}
+            any_realm_county = {
+				culture = {has_cultural_pillar = heritage_northiranian}
+            }
+			any_subject = {
+				culture = {has_cultural_pillar = heritage_northiranian}
 			}
-		}
-	}
+        }
+    }
 
 	buy_cost = { gold = 60 }
 	low_maintenance_cost = { gold = 0.2 }
@@ -2235,27 +1917,17 @@ steppe_spearmen = {
 		
 	}
 	
-	access_through_subject = {
-        scope:subject = {
-            culture = {
-                culture_group = northiranian_group
+	can_recruit = {
+        OR = {
+            culture = {has_cultural_pillar = heritage_northiranian}
+            any_realm_county = {
+				culture = {has_cultural_pillar = heritage_northiranian}
             }
+			any_subject = {
+				culture = {has_cultural_pillar = heritage_northiranian}
+			}
         }
     }
-
-	can_recruit = {
-		
-		OR = {
-			culture_group = northiranian_group
-			any_realm_county = {
-				OR = {
-					culture = {
-						culture_group = northiranian_group
-					}
-				}
-			}
-		}
-	}
 
 	winter_bonus = {
 		normal_winter = { toughness = -4 screen = -4 }
@@ -2293,31 +1965,17 @@ luwian_archers = {
 		
 	}
 	
-	access_through_subject = {
-        scope:subject = {
-            culture = {
-                OR = {
-					culture_group = luwian_group
-				}
+	can_recruit = {
+        OR = {
+            culture = {has_cultural_pillar = heritage_luwian}
+            any_realm_county = {
+				culture = {has_cultural_pillar = heritage_luwian}
             }
+			any_subject = {
+				culture = {has_cultural_pillar = heritage_luwian}
+			}
         }
     }
-
-	can_recruit = {
-		
-		OR = {
-			OR = {
-				culture_group = luwian_group
-			}
-			any_realm_county = {
-				OR = {
-					culture = {
-						culture_group = luwian_group
-					}
-				}
-			}
-		}
-	}
 
 	winter_bonus = {
 		normal_winter = { toughness = -4 screen = -4 }
@@ -2355,25 +2013,17 @@ lydian_cavalry = {
 		
 	}
 	
-	access_through_subject = {
-        scope:subject = {
-            culture = lydian
-        }
-    }
-
 	can_recruit = {
-		
 		OR = {
-			OR = {
-				culture = lydian
-			}
+			culture = culture:lydian
 			any_realm_county = {
-				OR = {
-					culture = lydian
-				}
+				culture = culture:lydian
+			}
+			any_subject = {
+				culture = culture:lydian
 			}
 		}
-	}
+    }
 
 	winter_bonus = {
 		normal_winter = { toughness = -4 screen = -4 }
@@ -2407,25 +2057,17 @@ lukkan_raiders = {
 		
 	}
 	
-	access_through_subject = {
-        scope:subject = {
-            culture = lycian
-        }
-    }
-
 	can_recruit = {
-		
 		OR = {
-			OR = {
-				culture = lycian
-			}
+			culture = culture:lycian
 			any_realm_county = {
-				OR = {
-					culture = lycian
-				}
+				culture = culture:lycian
+			}
+			any_subject = {
+				culture = culture:lycian
 			}
 		}
-	}
+    }
 
 	winter_bonus = {
 		normal_winter = { toughness = -4 screen = -4 }
@@ -2465,30 +2107,24 @@ cylician_chariot = {
 		
 	}
 	
-	access_through_subject = {
-        scope:subject = {
-            culture = {
-                culture_group = luwian_group
-				culture_group = hattian_group
-            }
-        }
-    }
-
 	can_recruit = {
-		
-		OR = {
-			culture_group = luwian_group
-			culture_group = hattian_group
-			any_realm_county = {
+        OR = {
+			culture = {has_cultural_pillar = heritage_luwian}
+			culture = {has_cultural_pillar = heritage_hattian}
+            any_realm_county = {
+                OR = {
+					culture = {has_cultural_pillar = heritage_luwian}
+					culture = {has_cultural_pillar = heritage_hattian}
+                }
+            }
+			any_subject = {
 				OR = {
-					culture = {
-						culture_group = luwian_group
-						culture_group = hattian_group
-					}
+					culture = {has_cultural_pillar = heritage_luwian}
+					culture = {has_cultural_pillar = heritage_hattian}
 				}
 			}
-		}
-	}
+        }
+    }
 
 	winter_bonus = {
 		normal_winter = { toughness = -10 screen = -10 }
@@ -2524,30 +2160,24 @@ anatolian_shieldbearers = {
 		
 	}
 
-	access_through_subject = {
-        scope:subject = {
-            culture = {
-                culture_group = luwian_group
-				culture_group = hattian_group
-            }
-        }
-    }
-
 	can_recruit = {
-		
-		OR = {
-			culture_group = luwian_group
-			culture_group = hattian_group
-			any_realm_county = {
+        OR = {
+			culture = {has_cultural_pillar = heritage_luwian}
+			culture = {has_cultural_pillar = heritage_hattian}
+            any_realm_county = {
+                OR = {
+					culture = {has_cultural_pillar = heritage_luwian}
+					culture = {has_cultural_pillar = heritage_hattian}
+                }
+            }
+			any_subject = {
 				OR = {
-					culture = {
-						culture_group = luwian_group
-						culture_group = hattian_group
-					}
+					culture = {has_cultural_pillar = heritage_luwian}
+					culture = {has_cultural_pillar = heritage_hattian}
 				}
 			}
-		}
-	}
+        }
+    }
 
 	winter_bonus = {
 		normal_winter = { toughness = -4 screen = -4 }
@@ -2586,28 +2216,17 @@ synaic_slingers = {
 		
 	}
 	
-	access_through_subject = {
-        scope:subject = {
-            culture = {
-                OR = {
-					culture = talayotan
-				}
+	can_recruit = {
+        OR = {
+            culture = {has_cultural_pillar = heritage_shasu}
+            any_realm_county = {
+				culture = {has_cultural_pillar = heritage_shasu}
             }
+			any_subject = {
+				culture = {has_cultural_pillar = heritage_shasu}
+			}
         }
     }
-
-	can_recruit = {
-		OR = {
-			OR = {
-				culture = talayotan
-			}
-			any_realm_county = {
-				OR = {
-					culture = talayotan
-				}
-			}
-		}
-	}
 
 	winter_bonus = {
 		
@@ -2644,27 +2263,17 @@ elamite_archers = {
 		
 	}
 	
-	access_through_subject = {
-        scope:subject = {
-            culture = {
-                culture_group = elamite_group
+	can_recruit = {
+        OR = {
+            culture = {has_cultural_pillar = heritage_elamite}
+            any_realm_county = {
+				culture = {has_cultural_pillar = heritage_elamite}
             }
+			any_subject = {
+				culture = {has_cultural_pillar = heritage_elamite}
+			}
         }
     }
-
-	can_recruit = {
-		
-		OR = {
-			culture_group = elamite_group
-			any_realm_county = {
-				OR = {
-					culture = {
-						culture_group = elamite_group
-					}
-				}
-			}
-		}
-	}
 
 	winter_bonus = {
 		
@@ -2699,31 +2308,17 @@ elamite_infantry = {
 		
 	}
 	
-	access_through_subject = {
-        scope:subject = {
-            culture = {
-                OR = {
-					culture_group = elamite_group
-				}
+	can_recruit = {
+        OR = {
+            culture = {has_cultural_pillar = heritage_elamite}
+            any_realm_county = {
+				culture = {has_cultural_pillar = heritage_elamite}
             }
+			any_subject = {
+				culture = {has_cultural_pillar = heritage_elamite}
+			}
         }
     }
-
-	can_recruit = {
-		
-		OR = {
-			OR = {
-				culture_group = elamite_group
-			}
-			any_realm_county = {
-				OR = {
-					culture = {
-						culture_group = elamite_group
-					}
-				}
-			}
-		}
-	}
 
 	winter_bonus = {
 		normal_winter = { toughness = -4 screen = -4 }
@@ -2761,27 +2356,17 @@ kassite_chariot = {
 		
 	}
 	
-	access_through_subject = {
-        scope:subject = {
-            culture = {
-                culture_group = kasiste_group
+	can_recruit = {
+        OR = {
+            culture = {has_cultural_pillar = heritage_kassite}
+            any_realm_county = {
+				culture = {has_cultural_pillar = heritage_kassite}
             }
+			any_subject = {
+				culture = {has_cultural_pillar = heritage_kassite}
+			}
         }
     }
-
-	can_recruit = {
-		
-		OR = {
-			culture_group = kassite_group
-			any_realm_county = {
-				OR = {
-					culture = {
-						culture_group = kassite_group
-					}
-				}
-			}
-		}
-	}
 
 	winter_bonus = {
 		normal_winter = { toughness = -10 screen = -10 }
@@ -2821,27 +2406,17 @@ hurrian_chariot = {
 		
 	}
 	
-	access_through_subject = {
-        scope:subject = {
-            culture = {
-                culture_group = hurrian_group
+	can_recruit = {
+        OR = {
+            culture = {has_cultural_pillar = heritage_hurrian}
+            any_realm_county = {
+				culture = {has_cultural_pillar = heritage_hurrian}
             }
+			any_subject = {
+				culture = {has_cultural_pillar = heritage_hurrian}
+			}
         }
     }
-
-	can_recruit = {
-		
-		OR = {
-			culture_group = hurrian_group
-			any_realm_county = {
-				OR = {
-					culture = {
-						culture_group = hurrian_group
-					}
-				}
-			}
-		}
-	}
 
 	winter_bonus = {
 		normal_winter = { toughness = -6 screen = -6 }
@@ -2877,27 +2452,17 @@ hurrian_infantry = {
 		
 	}
 
-	access_through_subject = {
-        scope:subject = {
-            culture = {
-                culture_group = hurrian_group
+	can_recruit = {
+        OR = {
+            culture = {has_cultural_pillar = heritage_hurrian}
+            any_realm_county = {
+				culture = {has_cultural_pillar = heritage_hurrian}
             }
+			any_subject = {
+				culture = {has_cultural_pillar = heritage_hurrian}
+			}
         }
     }
-
-	can_recruit = {
-		
-		OR = {
-			culture_group = hurrian_group
-			any_realm_county = {
-				OR = {
-					culture = {
-						culture_group = hurrian_group
-					}
-				}
-			}
-		}
-	}
 
 	winter_bonus = {
 		
@@ -2937,25 +2502,17 @@ punic_infantry = {
 		
 	}
 
-	access_through_subject = {
-        scope:subject = {
-            culture = {
-                culture_group = canaanite_group
-            }
-        }
-    }
-
 	can_recruit = {
-		OR = {
-			culture_group = canaanite_group
-			any_realm_county = {
-				culture = {
-					OR = {
-						culture_group = canaanite_group
-					}
-				}
+        OR = {
+            culture = {has_cultural_pillar = heritage_canaanite}
+            any_realm_county = {
+				culture = {has_cultural_pillar = heritage_canaanite}
+            }
+			any_subject = {
+				culture = {has_cultural_pillar = heritage_canaanite}
 			}
-		}
+        }
+    }	}
 	}
 
 	winter_bonus = {

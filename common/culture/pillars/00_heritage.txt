@@ -516,11 +516,11 @@ heritage_akkadian = {
 	audio_parameter = mena
 }
 
-heritage_latin = {
+heritage_italic = {
 	type = heritage
 	is_shown = {
 		heritage_is_shown_trigger = {
-			HERITAGE = heritage_latin
+			HERITAGE = heritage_italic
 		}
 	}
 	audio_parameter = european

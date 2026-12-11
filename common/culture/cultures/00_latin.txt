@@ -2,7 +2,7 @@
 	color = { 1.0 0.03 0.0 }
 
 	ethos = ethos_bellicose
-	heritage = heritage_latin
+	heritage = heritage_italic
 	language = language_italian
 	martial_custom = martial_custom_male_only
 	traditions = {
@@ -30,7 +30,7 @@ rlatin = {
 	parents = { italic_group }
 	
 	ethos = ethos_bellicose
-	heritage = heritage_latin
+	heritage = heritage_italic
 	language = language_mlatin
 	martial_custom = martial_custom_male_only
 	traditions = {
@@ -60,7 +60,7 @@ oscan = {
 	created = 100.1.1
 	
 	ethos = ethos_bellicose
-	heritage = heritage_latin
+	heritage = heritage_italic
 	language = language_oscan
 	martial_custom = martial_custom_male_only
 	traditions = {
@@ -90,7 +90,7 @@ umbrian = {
 	created = 950.1.1
 	
 	ethos = ethos_courtly
-	heritage = heritage_latin
+	heritage = heritage_italic
 	language = language_umbrian
 	martial_custom = martial_custom_male_only
 	traditions = {
@@ -120,7 +120,7 @@ picenian = {
 	parents = { italic_group }
 	
 	ethos = ethos_stoic
-	heritage = heritage_latin
+	heritage = heritage_italic
 	language = language_umbrian
 	martial_custom = martial_custom_male_only
 	traditions = {
@@ -150,7 +150,7 @@ elymian = {
 	created = 950.1.1
 	
 	ethos = ethos_courtly
-	heritage = heritage_latin
+	heritage = heritage_italic
 	language = language_oscan
 	martial_custom = martial_custom_male_only
 	traditions = {
