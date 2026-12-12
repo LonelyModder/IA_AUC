@@ -520,29 +520,32 @@ barbarian_warband = {
 	}
 	
 	can_recruit = {
-        OR = {
+		AND = {
 			NOT = {culture = culture:etruscan}
-			culture = {has_cultural_pillar = heritage_celtic}
-            culture = {has_cultural_pillar = heritage_thracian}
-			culture = {has_cultural_pillar = heritage_etruscan}
-			culture = {has_cultural_pillar = heritage_caucasian}
-            any_realm_county = {
-                OR = {
-                    culture = {has_cultural_pillar = heritage_celtic}
-					culture = {has_cultural_pillar = heritage_thracian}
-					culture = {has_cultural_pillar = heritage_etruscan}
-					culture = {has_cultural_pillar = heritage_caucasian}
-                }
-            }
-			any_subject = {
-				OR = {
-					culture = {has_cultural_pillar = heritage_celtic}
-					culture = {has_cultural_pillar = heritage_thracian}
-					culture = {has_cultural_pillar = heritage_etruscan}
-					culture = {has_cultural_pillar = heritage_caucasian}	
+			OR = {
+				
+				culture = {has_cultural_pillar = heritage_celtic}
+				culture = {has_cultural_pillar = heritage_thracian}
+				culture = {has_cultural_pillar = heritage_etruscan}
+				culture = {has_cultural_pillar = heritage_caucasian}
+				any_realm_county = {
+					OR = {
+						culture = {has_cultural_pillar = heritage_celtic}
+						culture = {has_cultural_pillar = heritage_thracian}
+						culture = {has_cultural_pillar = heritage_etruscan}
+						culture = {has_cultural_pillar = heritage_caucasian}
+					}
+				}
+				any_subject = {
+					OR = {
+						culture = {has_cultural_pillar = heritage_celtic}
+						culture = {has_cultural_pillar = heritage_thracian}
+						culture = {has_cultural_pillar = heritage_etruscan}
+						culture = {has_cultural_pillar = heritage_caucasian}	
+					}
 				}
 			}
-        }
+		}
     }
 
 	winter_bonus = {
@@ -579,38 +582,40 @@ barbarian_archers = {
 	}
 	
 	can_recruit = {
-        OR = {
+		AND = {
 			NOT = {culture = culture:etruscan}
-			culture = {has_cultural_pillar = heritage_celtic}
-            culture = {has_cultural_pillar = heritage_thracian}
-			culture = {has_cultural_pillar = heritage_illyrian}
-			culture = {has_cultural_pillar = heritage_liburnian}
-			culture = {has_cultural_pillar = heritage_paleobalkan}
-			culture = {has_cultural_pillar = heritage_etruscan}
-			culture = {has_cultural_pillar = heritage_caucasian}
-            any_realm_county = {
-                OR = {
-                    culture = {has_cultural_pillar = heritage_celtic}
-					culture = {has_cultural_pillar = heritage_thracian}
-					culture = {has_cultural_pillar = heritage_illyrian}
-					culture = {has_cultural_pillar = heritage_liburnian}
-					culture = {has_cultural_pillar = heritage_paleobalkan}
-					culture = {has_cultural_pillar = heritage_etruscan}
-					culture = {has_cultural_pillar = heritage_caucasian}
-                }
-            }
-			any_subject = {
-				OR = {
-					culture = {has_cultural_pillar = heritage_celtic}
-					culture = {has_cultural_pillar = heritage_thracian}
-					culture = {has_cultural_pillar = heritage_illyrian}
-					culture = {has_cultural_pillar = heritage_liburnian}
-					culture = {has_cultural_pillar = heritage_paleobalkan}
-					culture = {has_cultural_pillar = heritage_etruscan}
-					culture = {has_cultural_pillar = heritage_caucasian}	
+			OR = {
+				culture = {has_cultural_pillar = heritage_celtic}
+				culture = {has_cultural_pillar = heritage_thracian}
+				culture = {has_cultural_pillar = heritage_illyrian}
+				culture = {has_cultural_pillar = heritage_liburnian}
+				culture = {has_cultural_pillar = heritage_paleobalkan}
+				culture = {has_cultural_pillar = heritage_etruscan}
+				culture = {has_cultural_pillar = heritage_caucasian}
+				any_realm_county = {
+					OR = {
+						culture = {has_cultural_pillar = heritage_celtic}
+						culture = {has_cultural_pillar = heritage_thracian}
+						culture = {has_cultural_pillar = heritage_illyrian}
+						culture = {has_cultural_pillar = heritage_liburnian}
+						culture = {has_cultural_pillar = heritage_paleobalkan}
+						culture = {has_cultural_pillar = heritage_etruscan}
+						culture = {has_cultural_pillar = heritage_caucasian}
+					}
+				}
+				any_subject = {
+					OR = {
+						culture = {has_cultural_pillar = heritage_celtic}
+						culture = {has_cultural_pillar = heritage_thracian}
+						culture = {has_cultural_pillar = heritage_illyrian}
+						culture = {has_cultural_pillar = heritage_liburnian}
+						culture = {has_cultural_pillar = heritage_paleobalkan}
+						culture = {has_cultural_pillar = heritage_etruscan}
+						culture = {has_cultural_pillar = heritage_caucasian}	
+					}
 				}
 			}
-        }
+		}
     }
 
 	winter_bonus = {
@@ -1670,9 +1675,7 @@ roman_infantry = {
 
 	can_recruit = {
 		AND = {
-			capital_county = {
-				title = title:c_roma
-			}
+			capital_county = title:c_roma
 			OR = {
 				culture = culture:rlatin
 				any_realm_county = {
@@ -1723,9 +1726,7 @@ roman_equites = {
 	
 	can_recruit = {
 		AND = {
-			capital_county = {
-				title = title:c_roma
-			}
+			capital_county = title:c_roma
 			OR = {
 				culture = culture:rlatin
 				any_realm_county = {
@@ -1774,9 +1775,7 @@ roman_scirmishers = {
 	
 	can_recruit = {
 		AND = {
-			capital_county = {
-				title = title:c_roma
-			}
+			capital_county = title:c_roma
 			OR = {
 				culture = culture:rlatin
 				any_realm_county = {
@@ -2512,7 +2511,6 @@ punic_infantry = {
 				culture = {has_cultural_pillar = heritage_canaanite}
 			}
         }
-    }	}
 	}
 
 	winter_bonus = {
