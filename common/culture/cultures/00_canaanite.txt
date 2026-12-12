@@ -58,8 +58,8 @@ phoenician = {
 	parents = { canaanite_group }
 	
 	ethos = ethos_spiritual
-	heritage = heritage_punic
-	language = language_punic
+	heritage = heritage_canaanite
+	language = language_canaanite
 	martial_custom = martial_custom_male_only
 	traditions = {
 		tradition_fervent_temple_builders
@@ -142,8 +142,8 @@ grecopunic = {
 	parents = { canaanite_group }
 	
 	ethos = ethos_spiritual
-	heritage = heritage_philistine
-	language = language_philistine
+	heritage = heritage_punic
+	language = language_punic
 	martial_custom = martial_custom_male_only
 	traditions = {
 		tradition_fervent_temple_builders

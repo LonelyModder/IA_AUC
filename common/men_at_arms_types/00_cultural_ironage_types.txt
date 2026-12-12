@@ -98,11 +98,13 @@ eastern_archers = {
             culture = {has_cultural_pillar = heritage_akkadian}
 			culture = {has_cultural_pillar = heritage_aramean}
 			culture = {has_cultural_pillar = heritage_canaanite}
+			culture = {has_cultural_pillar = heritage_philistine}
             any_realm_county = {
                 OR = {
                     culture = {has_cultural_pillar = heritage_akkadian}
 					culture = {has_cultural_pillar = heritage_aramean}
 					culture = {has_cultural_pillar = heritage_canaanite}
+					culture = {has_cultural_pillar = heritage_philistine}
                 }
             }
 			any_subject = {
@@ -110,6 +112,7 @@ eastern_archers = {
 					culture = {has_cultural_pillar = heritage_akkadian}
 					culture = {has_cultural_pillar = heritage_aramean}
 					culture = {has_cultural_pillar = heritage_canaanite}
+					culture = {has_cultural_pillar = heritage_philistine}
 				}
 			}
         }
@@ -151,11 +154,13 @@ aramean_raiders = {
         OR = {
 			culture = {has_cultural_pillar = heritage_aramean}
 			culture = {has_cultural_pillar = heritage_canaanite}
+			culture = {has_cultural_pillar = heritage_philistine}
 			culture = {has_cultural_pillar = heritage_shasu}
             any_realm_county = {
                 OR = {
 					culture = {has_cultural_pillar = heritage_aramean}
 					culture = {has_cultural_pillar = heritage_canaanite}
+					culture = {has_cultural_pillar = heritage_philistine}
 					culture = {has_cultural_pillar = heritage_shasu}
                 }
             }
@@ -163,6 +168,7 @@ aramean_raiders = {
 				OR = {
 					culture = {has_cultural_pillar = heritage_aramean}
 					culture = {has_cultural_pillar = heritage_canaanite}
+					culture = {has_cultural_pillar = heritage_philistine}
 					culture = {has_cultural_pillar = heritage_shasu}
 				}
 			}
@@ -2503,12 +2509,12 @@ punic_infantry = {
 
 	can_recruit = {
         OR = {
-            culture = {has_cultural_pillar = heritage_canaanite}
+            culture = {has_cultural_pillar = heritage_punic}
             any_realm_county = {
-				culture = {has_cultural_pillar = heritage_canaanite}
+				culture = {has_cultural_pillar = heritage_punic}
             }
 			any_subject = {
-				culture = {has_cultural_pillar = heritage_canaanite}
+				culture = {has_cultural_pillar = heritage_punic}
 			}
         }
 	}
@@ -2525,4 +2531,52 @@ punic_infantry = {
 	stack = 100
 	ai_quality = { value = @cultural_maa_extra_ai_score }
 	icon = punic_infantry
+}
+
+peleset_infantry = {
+	type = heavy_infantry
+
+	damage = 30
+	toughness = 30
+	pursuit = 0
+	screen = 20
+	
+	terrain_bonus = {
+		desert = { damage = -5 }
+		plains = { damage = 8 }
+		drylands = { damage = -5 }
+		hills = { damage = 5 }
+		mountains = { damage = 8 toughness = 10 }
+		desert_mountains = { damage = -15 toughness = -20 }
+		wetlands = { damage = -15 toughness = -10 toughness = -30 screen = -30 }
+	}
+	
+	counters = {
+		
+	}
+
+	can_recruit = {
+        OR = {
+            culture = {has_cultural_pillar = heritage_philistine}
+            any_realm_county = {
+				culture = {has_cultural_pillar = heritage_philistine}
+            }
+			any_subject = {
+				culture = {has_cultural_pillar = heritage_philistine}
+			}
+        }
+	}
+
+	winter_bonus = {
+		
+	}
+	
+	buy_cost = { gold = 70 }
+	low_maintenance_cost = { gold = 0.3 }
+	high_maintenance_cost = { gold = 0.7 }
+	provision_cost = 5
+	
+	stack = 100
+	ai_quality = { value = @cultural_maa_extra_ai_score }
+	icon = peleset_infantry
 }
