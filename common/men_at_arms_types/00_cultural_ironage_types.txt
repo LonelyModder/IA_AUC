@@ -2580,3 +2580,54 @@ peleset_infantry = {
 	ai_quality = { value = @cultural_maa_extra_ai_score }
 	icon = peleset_infantry
 }
+
+punic_marines = {
+	type = scirmishers
+
+	damage = 20
+	toughness = 10
+	pursuit = 10
+	screen = 20
+	
+	terrain_bonus = {
+		desert = { damage = 8 }
+		plains = { damage = 10 }
+	}
+	
+	counters = {
+		
+	}
+	
+	can_recruit = {
+        OR = {
+			culture = {has_cultural_pillar = heritage_canaanite}
+			culture = {has_cultural_pillar = heritage_punic}
+            any_realm_county = {
+                OR = {
+					culture = {has_cultural_pillar = heritage_canaanite
+					culture = {has_cultural_pillar = heritage_punic}
+                }
+            }
+			any_subject = {
+				OR = {
+					culture = {has_cultural_pillar = heritage_canaanite}
+					culture = {has_cultural_pillar = heritage_punic}
+				}
+			}
+        }
+    }
+
+	winter_bonus = {
+		normal_winter = { toughness = -4 screen = -4 }
+		harsh_winter = { toughness = -6 screen = -6 }
+	}
+	
+	buy_cost = { gold = 30 }
+	low_maintenance_cost = { gold = 0.1 }
+	high_maintenance_cost = { gold = 0.3 }
+	provision_cost = 3
+	
+	stack = 100
+	ai_quality = { value = @cultural_maa_extra_ai_score }
+	icon = punic_marines
+}
