@@ -16,8 +16,231 @@
 	258.4.4 = {
 		add_character_flag = do_not_generate_starting_family
 	}
+	279.1.1 = {
+		death = "279.1.1"
+	}
+}
+
+2000956 = {
+	name = "Adad-Nirari"
+	dynasty = assyrian_adaside
+	religion = "ashurism_pagan"
+	culture = ashurian
+	father = 2000294
+	240.1.1 = {
+		birth = "240.1.1"
+	}
+	279.4.4 = {
+		add_pressed_claim = title:k_assyria
+		add_pressed_claim = title:c_ashur
+		add_pressed_claim = title:c_kalhu
+		set_realm_capital = title:c_ashur
+	}
+	258.4.4 = {
+		add_character_flag = do_not_generate_starting_family
+	}
+	300.1.1 = {
+		death = "300.1.1"
+	}
+}
+
+2000948 = {
+	name = "Mut-Ashkur"
+	dynasty = assyrian_erishumid
+	religion = "ashurism_pagan"
+	culture = ashurian
+	#father = 32974
+	221.1.1 = {
+		birth = "221.1.1"
+	}
+	258.4.4 = {
+		add_pressed_claim = title:c_arrapha
+	}
+	258.4.4 = {
+		add_character_flag = do_not_generate_starting_family
+	}
 	268.1.1 = {
 		death = "268.1.1"
+	}
+}
+
+2000949 = {
+	name = "Lullaya"
+	dynasty = assyrian_hayanid
+	religion = "ashurism_pagan"
+	culture = ashurian
+	#father = 32974
+	405.1.1 = {
+		birth = "405.1.1"
+	}
+	437.4.21 = {
+		add_pressed_claim = title:c_arrapha
+	}
+	437.4.21 = {
+		add_character_flag = do_not_generate_starting_family
+	}
+	469.1.1 = {
+		death = "469.1.1"
+	}
+}
+
+2000950 = {
+	name = "Hale"
+	dynasty = assyrian_arbalid
+	religion = "ashurism_pagan"
+	culture = ashurian
+	#father = 32974
+	221.1.1 = {
+		birth = "221.1.1"
+	}
+	258.4.4 = {
+		add_pressed_claim = title:c_arbail
+	}
+	258.4.4 = {
+		add_character_flag = do_not_generate_starting_family
+	}
+	268.1.1 = {
+		death = "268.1.1"
+	}
+}
+
+2000951 = {
+	name = "Nur-ili"
+	dynasty = assyrian_arbalid
+	religion = "ashurism_pagan"
+	culture = ashurian
+	#father = 32974
+	405.1.1 = {
+		birth = "405.1.1"
+	}
+	437.4.21 = {
+		add_pressed_claim = title:c_arbail
+	}
+	437.4.21 = {
+		add_character_flag = do_not_generate_starting_family
+	}
+	469.1.1 = {
+		death = "469.1.1"
+	}
+}
+
+2000952 = {
+	name = "Babum"
+	dynasty = assyrian_durid
+	religion = "ashurism_pagan"
+	culture = ashurian
+	#father = 32974
+	221.1.1 = {
+		birth = "221.1.1"
+	}
+	258.4.4 = {
+		add_pressed_claim = title:c_dursharrukin
+	}
+	258.4.4 = {
+		add_character_flag = do_not_generate_starting_family
+	}
+	268.1.1 = {
+		death = "268.1.1"
+	}
+}
+
+2000953 = {
+	name = "Bazaya"
+	dynasty = assyrian_durid
+	religion = "ashurism_pagan"
+	culture = ashurian
+	#father = 32974
+	405.1.1 = {
+		birth = "405.1.1"
+	}
+	437.4.21 = {
+		add_pressed_claim = title:c_dursharrukin
+	}
+	437.4.21 = {
+		add_character_flag = do_not_generate_starting_family
+	}
+	469.1.1 = {
+		death = "469.1.1"
+	}
+}
+
+2000954 = {
+	name = "Anbu"
+	dynasty = assyrian_turshid
+	religion = "ashurism_pagan"
+	culture = ashurian
+	#father = 32974
+	221.1.1 = {
+		birth = "221.1.1"
+	}
+	258.4.4 = {
+		add_pressed_claim = title:c_turshan
+	}
+	258.4.4 = {
+		add_character_flag = do_not_generate_starting_family
+	}
+	268.1.1 = {
+		death = "268.1.1"
+	}
+}
+
+2000955 = {
+	name = "Arik-den-ili"
+	dynasty = assyrian_turshid
+	religion = "ashurism_pagan"
+	culture = ashurian
+	#father = 32974
+	405.1.1 = {
+		birth = "405.1.1"
+	}
+	437.4.21 = {
+		add_pressed_claim = title:c_turshan
+	}
+	437.4.21 = {
+		add_character_flag = do_not_generate_starting_family
+	}
+	469.1.1 = {
+		death = "469.1.1"
+	}
+}
+
+2000957 = {
+	name = "Yangi"
+	dynasty = assyrian_hatrid
+	religion = "ashurism_pagan"
+	culture = ashurian
+	#father = 32974
+	221.1.1 = {
+		birth = "221.1.1"
+	}
+	258.4.4 = {
+		add_pressed_claim = title:c_hatra
+	}
+	258.4.4 = {
+		add_character_flag = do_not_generate_starting_family
+	}
+	268.1.1 = {
+		death = "268.1.1"
+	}
+}
+
+2000958 = {
+	name = "Erishum"
+	dynasty = assyrian_hatrid
+	religion = "ashurism_pagan"
+	culture = ashurian
+	#father = 32974
+	405.1.1 = {
+		birth = "405.1.1"
+	}
+	437.4.21 = {
+		add_pressed_claim = title:c_hatra
+	}
+	437.4.21 = {
+		add_character_flag = do_not_generate_starting_family
+	}
+	469.1.1 = {
+		death = "469.1.1"
 	}
 }
 

@@ -3268,6 +3268,15 @@ name_list_akkadian = {
 		Babum-Geshtinanna 
 		Suhlamu-Inzak 
 		Samani
+		Belbanid
+		Erishumid
+		Shamadid
+		Ashurdanid
+		Adadnarid
+		Tukultid
+		Tiglathid
+		Ashurnasirid
+		Sargonid
 	}
 	
 	dynasty_names = {
@@ -3290,6 +3299,15 @@ name_list_akkadian = {
 		Babum-Geshtinanna 
 		Suhlamu-Inzak 
 		Samani
+		Belbanid
+		Erishumid
+		Shamadid
+		Ashurdanid
+		Adadnarid
+		Tukultid
+		Tiglathid
+		Ashurnasirid
+		Sargonid
 	}
 	
 	male_names = {

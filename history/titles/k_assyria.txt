@@ -62,10 +62,12 @@ c_dursharrukin = {
 	437.4.21 = { change_development_level = 30 }
 	
 	258.4.4 = {
-		holder = 2000294
+		liege="k_assyria"
+		holder = 2000952
 	}
 	437.4.21 = {
-		holder = 2000295
+		liege="k_assyria"
+		holder = 2000953
 	}
 }
 
@@ -74,10 +76,11 @@ c_arrapha = {
 	437.4.21 = { change_development_level = 30 }
 	
 	258.4.4 = {
-		holder = 2000294
+		holder = 2000948
 	}
 	437.4.21 = {
-		holder = 2000295
+		liege="k_assyria"
+		holder = 2000949
 	}
 }
 
@@ -86,10 +89,12 @@ c_arbail = {
 	437.4.21 = { change_development_level = 30 }
 	
 	258.4.4 = {
-		holder = 2000294
+		liege="k_assyria"
+		holder = 2000950
 	}
 	437.4.21 = {
-		holder = 2000295
+		liege="k_assyria"
+		holder = 2000951
 	}
 }
 
@@ -122,10 +127,12 @@ c_turshan = {
 	437.4.21 = { change_development_level = 30 }
 	
 	258.4.4 = {
-		holder = 2000294
+		liege="k_assyria"
+		holder = 2000954
 	}
 	437.4.21 = {
-		holder = 2000295
+		liege="k_assyria"
+		holder = 2000955
 	}
 }
 
@@ -146,10 +153,12 @@ c_hatra = {
 	437.4.21 = { change_development_level = 30 }
 	
 	258.4.4 = {
-		holder = 2000294
+		liege="k_assyria"
+		holder = 2000957
 	}
 	437.4.21 = {
-		holder = 2000295
+		liege="k_assyria"
+		holder = 2000958
 	}
 }
 

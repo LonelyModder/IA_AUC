@@ -927,6 +927,36 @@ assyrian_adaside = {
 	culture = "ashurian"
 }
 
+assyrian_erishumid = {
+	name = "dynn_Erishumid"
+	culture = "ashurian"
+}
+
+assyrian_hayanid = {
+	name = "dynn_Hayanid"
+	culture = "ashurian"
+}
+
+assyrian_arbalid = {
+	name = "dynn_Arbalid"
+	culture = "ashurian"
+}
+
+assyrian_durid = {
+	name = "dynn_Durid"
+	culture = "ashurian"
+}
+
+assyrian_turshid = {
+	name = "dynn_Turshid"
+	culture = "ashurian"
+}
+
+assyrian_hatrid = {
+	name = "dynn_Hatrid"
+	culture = "ashurian"
+}
+
 #Lahirian
 
 lahiri_ilulusin = {
