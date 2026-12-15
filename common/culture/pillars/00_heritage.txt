@@ -576,6 +576,26 @@ heritage_canaanite = {
 	audio_parameter = mena
 }
 
+heritage_punic = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_punic
+		}
+	}
+	audio_parameter = european
+}
+
+heritage_philistine = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_philistine
+		}
+	}
+	audio_parameter = european
+}
+
 heritage_caucasic = {
 	type = heritage
 	is_shown = {

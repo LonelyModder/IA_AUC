@@ -1,0 +1,39 @@
+﻿2000969 = {
+	name = "Patalla"
+	dynasty = kadmukhite_gerbalid
+	religion = "hurrian_pagan"
+	culture = kadmukhite
+	#father = 32974
+	221.1.1 = {
+		birth = "221.1.1"
+	}
+	258.4.4 = {
+		add_pressed_claim = title:c_tushka
+	}
+	258.4.4 = {
+		add_character_flag = do_not_generate_starting_family
+	}
+	268.1.1 = {
+		death = "268.1.1"
+	}
+}
+
+2000970 = {
+	name = "Nanip-sawri"
+	dynasty = kadmukhite_gerbalid
+	religion = "hurrian_pagan"
+	culture = kadmukhite
+	#father = 32974
+	405.1.1 = {
+		birth = "405.1.1"
+	}
+	437.4.21 = {
+		add_pressed_claim = title:c_tushka
+	}
+	437.4.21 = {
+		add_character_flag = do_not_generate_starting_family
+	}
+	469.1.1 = {
+		death = "469.1.1"
+	}
+}

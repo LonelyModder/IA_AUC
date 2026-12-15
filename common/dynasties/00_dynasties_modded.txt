@@ -925,6 +925,7 @@ hijawan_muksid = {
 assyrian_adaside = {
 	name = "dynn_Adaside"
 	culture = "ashurian"
+	motto = "dynn_Adaside_motto"
 }
 
 assyrian_erishumid = {
@@ -955,6 +956,47 @@ assyrian_turshid = {
 assyrian_hatrid = {
 	name = "dynn_Hatrid"
 	culture = "ashurian"
+}
+
+assyrian_zamugid = {
+	name = "dynn_Zamugid"
+	culture = "ashurian"
+}
+
+assyrian_katlimmu = {
+	name = "dynn_Katlimmu"
+	culture = "ashurian"
+}
+
+assyrian_sidqanid = {
+	name = "dynn_Sidqanid"
+	culture = "ashurian"
+}
+
+#Mannean
+
+mannean_tudiya = {
+	name = "dynn_Tudiya"
+	culture = "mannean"
+}
+
+mannean_ummashid = {
+	name = "dynn_Ummashid"
+	culture = "mannean"
+}
+
+#Mannean
+
+qurkhan_mashhid = {
+	name = "dynn_Mashhid"
+	culture = "qurkhan"
+}
+
+#Kadmukhite
+
+kadmukhite_gerbalid = {
+	name = "dynn_Gerbalid"
+	culture = "kadmukhite"
 }
 
 #Lahirian

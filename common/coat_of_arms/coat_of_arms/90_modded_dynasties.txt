@@ -1,0 +1,20 @@
+﻿@smErmine = 0.27
+@smLysX = 0.23
+@smLysY = 0.26
+
+assyrian_adaside ={ # Adasides
+	pattern="pattern_solid.dds"
+	color1=white
+	color2=white
+	color3=white
+	
+	colored_emblem={
+		color1=red
+		texture="ce_ashur.dds"
+		instance={
+			position={ 0.500000 0.450000 }
+			scale={ 0.8 0.8 }
+			depth=1.010000
+		}
+	}
+}

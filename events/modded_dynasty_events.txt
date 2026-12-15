@@ -1,0 +1,19 @@
+namespace = modded_dynasty_event
+
+modded_dynasty_event.0001 = { #Adasides
+    type = character_event
+
+    title = modded_dynasty_event.0001.title
+    desc = modded_dynasty_event.0001.desc
+
+	override_background = { reference = ancient_library }
+
+    right_portrait = {
+		character = root
+		animation = anger
+	}
+
+    option = {
+        name = modded_dynasty_event.0001.a
+    }
+}

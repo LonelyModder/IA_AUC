@@ -215,6 +215,7 @@
 	}
 	258.4.4 = {
 		add_pressed_claim = title:c_hatra
+		add_pressed_claim = title:c_elulu
 	}
 	258.4.4 = {
 		add_character_flag = do_not_generate_starting_family
@@ -235,6 +236,127 @@
 	}
 	437.4.21 = {
 		add_pressed_claim = title:c_hatra
+		add_pressed_claim = title:c_elulu
+	}
+	437.4.21 = {
+		add_character_flag = do_not_generate_starting_family
+	}
+	469.1.1 = {
+		death = "469.1.1"
+	}
+}
+
+2000961 = {
+	name = "Zamug"
+	dynasty = assyrian_zamugid
+	religion = "ashurism_pagan"
+	culture = ashurian
+	#father = 32974
+	221.1.1 = {
+		birth = "221.1.1"
+	}
+	258.4.4 = {
+		add_pressed_claim = title:c_tabete
+	}
+	258.4.4 = {
+		add_character_flag = do_not_generate_starting_family
+	}
+	268.1.1 = {
+		death = "268.1.1"
+	}
+}
+
+2000962 = {
+	name = "Limer"
+	dynasty = assyrian_zamugid
+	religion = "ashurism_pagan"
+	culture = ashurian
+	#father = 32974
+	405.1.1 = {
+		birth = "405.1.1"
+	}
+	437.4.21 = {
+		add_pressed_claim = title:c_tabete
+	}
+	437.4.21 = {
+		add_character_flag = do_not_generate_starting_family
+	}
+	469.1.1 = {
+		death = "469.1.1"
+	}
+}
+
+2000963 = {
+	name = "Apiashal"
+	dynasty = assyrian_katlimmu
+	religion = "ashurism_pagan"
+	culture = ashurian
+	#father = 32974
+	221.1.1 = {
+		birth = "221.1.1"
+	}
+	258.4.4 = {
+		add_pressed_claim = title:c_durkatlimmu
+	}
+	258.4.4 = {
+		add_character_flag = do_not_generate_starting_family
+	}
+	268.1.1 = {
+		death = "268.1.1"
+	}
+}
+
+2000964 = {
+	name = "Hale"
+	dynasty = assyrian_katlimmu
+	religion = "ashurism_pagan"
+	culture = ashurian
+	#father = 32974
+	405.1.1 = {
+		birth = "405.1.1"
+	}
+	437.4.21 = {
+		add_pressed_claim = title:c_durkatlimmu
+	}
+	437.4.21 = {
+		add_character_flag = do_not_generate_starting_family
+	}
+	469.1.1 = {
+		death = "469.1.1"
+	}
+}
+
+2000971 = {
+	name = "Ila-kabkabu"
+	dynasty = assyrian_sidqanid
+	religion = "ashurism_pagan"
+	culture = ashurian
+	#father = 32974
+	221.1.1 = {
+		birth = "221.1.1"
+	}
+	258.4.4 = {
+		add_pressed_claim = title:c_sidqum
+	}
+	258.4.4 = {
+		add_character_flag = do_not_generate_starting_family
+	}
+	268.1.1 = {
+		death = "268.1.1"
+	}
+}
+
+2000972 = {
+	name = "Ninurta-apal-Ekur"
+	dynasty = assyrian_sidqanid
+	religion = "ashurism_pagan"
+	culture = ashurian
+	#father = 32974
+	405.1.1 = {
+		birth = "405.1.1"
+	}
+	437.4.21 = {
+		add_pressed_claim = title:c_sidqum
 	}
 	437.4.21 = {
 		add_character_flag = do_not_generate_starting_family

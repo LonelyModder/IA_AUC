@@ -293,18 +293,6 @@ c_anatha = {
 	}
 }
 
-c_kurda = {
-	258.4.4 = {	change_development_level = 15 }
-	437.4.21 = { change_development_level = 20 }
-	
-	258.4.4 = {
-		holder = 2000294
-	}
-	437.4.21 = {
-		holder = 2000295
-	}
-}
-
 c_talima = {
 	258.4.4 = {	change_development_level = 15 }
 	437.4.21 = { change_development_level = 20 }
@@ -334,10 +322,12 @@ c_lahisab = {
 	437.4.21 = { change_development_level = 20 }
 	
 	258.4.4 = {
-		holder = 2000294
+		liege="k_assyria"
+		holder = 2000969
 	}
 	437.4.21 = {
-		holder = 2000295
+		liege="k_assyria"
+		holder = 2000970
 	}
 }
 
@@ -346,10 +336,12 @@ c_tushka = {
 	437.4.21 = { change_development_level = 20 }
 	
 	258.4.4 = {
-		holder = 2000294
+		liege="k_assyria"
+		holder = 2000967
 	}
 	437.4.21 = {
-		holder = 2000295
+		liege="k_assyria"
+		holder = 2000968
 	}
 }
 
@@ -358,10 +350,12 @@ c_tabete = {
 	437.4.21 = { change_development_level = 20 }
 	
 	258.4.4 = {
-		holder = 2000294
+		liege="k_assyria"
+		holder = 2000961
 	}
 	437.4.21 = {
-		holder = 2000295
+		liege="k_assyria"
+		holder = 2000962
 	}
 }
 
@@ -382,10 +376,12 @@ c_durkatlimmu = {
 	437.4.21 = { change_development_level = 20 }
 	
 	258.4.4 = {
-		holder = 2000294
+		liege="k_assyria"
+		holder = 2000963
 	}
 	437.4.21 = {
-		holder = 2000295
+		liege="k_assyria"
+		holder = 2000964
 	}
 }
 

@@ -214,12 +214,23 @@
  dynn_Muksid:0 "Muksid"
  #Assyrian
  dynn_Adaside:0 "Adaside"
+ dynn_Adaside_motto:0 "Life for Ashur!"
  dynn_Erishumid:0 "Erishumid"
  dynn_Hayanid:0 "Hayanid"
  dynn_Arbalid:0 "Arbalid"
  dynn_Durid:0 "Durid"
  dynn_Turshid:0 "Turshid"
  dynn_Hatrid:0 "Hatrid"
+ dynn_Zamugid:0 "Zamugid"
+ dynn_Katlimmu:0 "Katlimmu"
+ dynn_Sidqanid:0 "Sidqanid"
+ #Mannean
+ dynn_Ummashid:0 "Ummashid"
+ dynn_Tudiya:0 "Tudiya"
+ #Qurkhan
+ dynn_Mashhid:0 "Mashhid"
+ #Kadmukhite
+ dynn_Gerbalid:0 "Gerbalid"
  #Lahirian
  dynn_IluluSin:0 "Ilulu-Sin"
  #Naharaim

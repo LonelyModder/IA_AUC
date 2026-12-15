@@ -217,7 +217,9 @@
 			color = { 0.93 0.9 0.0 }
 			icon = kemetic
 			reformed_icon = kemetic_reformed
-
+			
+			set_religious_head_title = title:d_hpamun
+			
 			holy_site = modded_amun_thebes
 			holy_site = modded_ptah_memphis
 			holy_site = modded_coreamun_tanis

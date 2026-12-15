@@ -1,0 +1,37 @@
+﻿@smCastleX = 0.27
+@smCastleY = 0.23
+@smLysX = 0.23
+@smLysY = 0.26
+@smCross = 0.22
+
+c_ashur = {
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_ashur.dds"
+		color1 = "red"
+		color2 = "red"
+		instance={
+			position={ 0.500000 0.450000 }
+			scale={ 0.8 0.8 }
+			depth=1.010000
+		}
+	}
+}
+
+k_assyria = {
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_ashur.dds"
+		color1 = "red"
+		color2 = "red"
+		instance={
+			position={ 0.500000 0.450000 }
+			scale={ 0.8 0.8 }
+			depth=1.010000
+		}
+	}
+}
