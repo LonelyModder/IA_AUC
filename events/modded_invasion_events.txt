@@ -1,0 +1,103 @@
+namespace = modded_invasion_event
+
+modded_invasion_event.0001 = { #Scythian Invasion of Anatolia
+    type = character_event
+
+    title = modded_invasion_event.0001.title
+    desc = modded_invasion_event.0001.desc
+	theme = war
+	
+	override_background = { reference = nomads_attack }
+
+    immediate = {
+        # Find Hattusa's current ruler
+        title:c_hattusa = {
+            save_scope_as = target_county
+            holder = {
+                top_liege = {
+					save_scope_as = hittite_ruler
+				}
+            }
+			capital_province = {
+                save_scope_as = invasion_location
+            }
+        }
+
+        # Create Cimmerian leader
+        create_character = {
+            age = 25
+            gender = male
+            culture = culture:cymmerian
+            faith = faith:northiranian_pagan
+			dynasty = none
+            name = Argan
+            trait = brave
+            trait = military_commander
+			location = scope:invasion_location
+            save_scope_as = cimmerian_leader
+        }
+		
+		# Start the Cymmerian Invasion
+        scope:cimmerian_leader = {
+            start_war = {
+				casus_belli = claim_cb
+				target = scope:hittite_ruler
+				claimant = scope:cimmerian_leader
+				target_title = title:c_hattusa
+            }
+        }
+		
+		#Spawning Army
+		scope:cimmerian_leader = {
+            spawn_army = {
+                levies = 5000
+
+                men_at_arms = {
+					type = nomadic_lancers
+					stacks = 4
+				}
+
+                men_at_arms = {
+					type = nomadic_horse_archers
+					stacks = 4
+				}
+
+                location = scope:invasion_location
+                name = cimmerian_invasion_army
+            }
+        }
+		
+		set_global_flag = cimmerian_invasion_started
+    }
+
+    right_portrait = {
+		character = scope:cimmerian_leader
+		animation = anger
+	}
+
+    option = {
+        name = modded_invasion_event.0001.a
+
+		trigger_event = {
+            id = modded_invasion_event.0002
+        }
+    }
+}
+
+modded_invasion_event.0002 = { #Invasion News 1
+    type = character_event
+
+    title = modded_invasion_event.0002.title
+    desc = modded_invasion_event.0002.desc
+
+	override_background = { reference = nomads_attack }
+
+    right_portrait = {
+		character = scope:cimmerian_leader
+		animation = anger
+	}
+
+    option = {
+        name = modded_invasion_event.0002.a
+    }
+}

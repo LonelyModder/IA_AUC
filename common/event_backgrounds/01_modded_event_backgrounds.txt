@@ -5,3 +5,11 @@ ancient_library = {
 		ambience = "event:/SFX/Events/Backgrounds/physicians_office_western"
 	}
 }
+
+nomads_attack = {
+	background = { #Nomad Attack the City
+		reference = "gfx/interface/illustrations/event_scenes/nomads_attack.dds"
+		environment = "environment_event_study_physician"
+		ambience = "event:/SFX/Events/Backgrounds/physicians_office_western"
+	}
+}

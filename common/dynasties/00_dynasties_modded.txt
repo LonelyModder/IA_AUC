@@ -973,6 +973,11 @@ assyrian_sidqanid = {
 	culture = "ashurian"
 }
 
+assyrian_ibalid = {
+	name = "dynn_Ibalid"
+	culture = "ashurian"
+}
+
 #Mannean
 
 mannean_tudiya = {
