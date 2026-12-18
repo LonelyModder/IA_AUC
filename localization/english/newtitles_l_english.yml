@@ -203,6 +203,8 @@
  d_moshoi:0 "Moshoi"
  d_sapinuwa:0 "Sapinuwa"
  d_adrasti:0 "Adrasti"
+ #Event Titles
+ k_gamiri_1:0 "Apa-Gamiria"
  # Empires
  e_westernrome:0 "Italia"
  e_africa:0 "Africa"

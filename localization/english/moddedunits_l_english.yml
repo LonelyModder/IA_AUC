@@ -105,3 +105,11 @@
  peleset_infantry_flavor:0 "Acording to their neighbours Peleset came from Caphtor or Crete how it was later called. Their army's core were heavily armoured citizen soldiers acompanied by archers and unusual amount of chariots."
  punic_marines:0 "Punic Marines"
  punic_marines_flavor:0 "The original phoenicians in their canaanite homeland did not have military traditions comparable to their hittite, egyptian or assyrian neighbours. They relied mostly on mercenaries, militias and their impressive navies."
+ #Special Units
+ special_nomadic_lancers:0 "Horde Lancers"
+ special_nomadic_lancers_flavor:0 "Steppe lancers were heavily armoured shock cavalry. Their main wepon was a long spear called lance (kontos). Their main task was to charge at the enemy formation and break it."
+ special_nomadic_horse_archers:0 "Horde Horse Archers"
+ special_nomadic_horse_archers_flavor:0 "Horse Archery changed the battlefield forever. Before you needed a platform and driver to be able to shoot and move at once which mean you needed a chariot. People from the northern steppe invented new breeding methods and finally achived breakthrou. New warhorses bigger than bronze age ponies could carry warriors with additional equipment such as arrows, bows and armour. This quickly changed the balance of power in favor of the nomads. Also since archery demands more precision than strength wemen also fought in nomadic armies."
+ special_steppe_spearmen:0 "Horde Footmen"
+ special_steppe_spearmen_flavor:0 "Armed with leather armours spears and bows mainly served as camp guardians. Thou thy consisted of weterans and women one shouldn't treat them lightly. Girls in steppe society were tought to shoot from bow since they were able to hold it and old people in society where men die young should be taken seriously."
+ 

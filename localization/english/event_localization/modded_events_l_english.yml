@@ -10,3 +10,7 @@
  modded_invasion_event.0002.title:0 "Cymmerians Invade Anatolia!"
  modded_invasion_event.0002.desc:0 "News reached us that on the caspian steppe the Cymmerian Confederation was defeated by the Scythians. After the lost battle the old leadership decided to commit suicide and new leaders chose to flee. Unluckly for us they now move south and one of the groups reached Anatolia. Local inhabitants are terrified and talk about the cruelty of the newcomers. They are the migratory nation on the move with nothing to lose."
  modded_invasion_event.0002.a:0 "We need to be ready!"
+ cimmerian_invasion_army:0 "Cymmerian Horde"
+ modded_invasion_event.0003.title:0 "New Homeland!"
+ modded_invasion_event.0003.desc:0 "For most our loss to the scythian hordes was the end of our people but not for Aryottame. When our weak kings failed us our brave leader gathered as many warriors as he could and decided to look for better lands. We heard about the fall of Khatte and the barbarian kings fighting on it's ruins. We grasped the opportunity and took it! The scattered cymmerian khans now have refuge they can go to."
+ modded_invasion_event.0003.a:0 "Khatte is ours and Gordion will be next!"

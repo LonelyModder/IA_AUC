@@ -34,33 +34,62 @@ modded_adaside_game_start = {
 
 #Invasion Events
 
-quarterly_playable_pulse = {
+yearly_global_pulse = {
+    on_actions = {
+        cimmerian_invasion_check
+    }
+}
+
+cimmerian_invasion_check = {
+    trigger = {
+        current_date >= 487.4.21
+
+        title:c_hattusa = {
+            exists = holder
+        }
+    }
+
     effect = {
-        if = {
-            limit = {
-                current_date >= 437.4.21
-                NOT = {
-                    has_global_flag = cimmerian_invasion_started
-                }
-            }
-
-            set_global_flag = cimmerian_invasion_started
-
-            title:c_hattusa = {
-                if = {
-                    limit = {
-                        exists = holder
-                    }
-
-                    holder = {
-                        top_liege = {
-                            trigger_event = {
-                                id = modded_invasion_event.0001
-                            }
-                        }
+        title:c_hattusa = {
+            holder = {
+                top_liege = {
+                    trigger_event = {
+                        id = modded_invasion_event.0001
                     }
                 }
             }
         }
     }
+}
+
+#Reward for Western Gammiri
+
+yearly_global_pulse = {
+    on_actions = {
+        cimmerian_hattusa_gain
+    }
+}
+
+cimmerian_hattusa_gain = {
+    trigger = {
+		title:c_hattusa = {
+			holder = {
+				top_liege = {
+					culture = culture:cymmerian
+				}
+			}
+		}
+    }
+
+    effect = {
+		title:c_hattusa = {
+			holder = {
+				top_liege = {
+					trigger_event = {
+						id = modded_invasion_event.0003
+					}
+				}
+			}
+		}
+	}
 }

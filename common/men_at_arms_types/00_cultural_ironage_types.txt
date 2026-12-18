@@ -1949,6 +1949,122 @@ steppe_spearmen = {
 	icon = steppe_spearmen
 }
 
+#Cymmerian Special
+
+special_nomadic_lancers = {
+	type = heavy_cavalry
+
+	damage = 100
+	toughness = 20
+	pursuit = 30
+	screen = 20
+	
+	terrain_bonus = {
+		steppe = { damage = 45 }
+		plains = { damage = 25 }
+		drylands = { damage = 25 }
+		hills = { damage = -15 }
+		mountains = { damage = -20 pursuit = -30 }
+		desert_mountains = { damage = -25 pursuit = -40 }
+		wetlands = { damage = -35 toughness = -40 pursuit = -30 screen = -30 }
+	}
+	
+	counters = {
+		
+	}
+	
+	can_recruit = {
+        always = no
+    }
+
+	winter_bonus = {
+		normal_winter = { toughness = -4 screen = -4 }
+		harsh_winter = { toughness = -6 screen = -6 }
+	}
+	
+	buy_cost = { gold = 0 }
+	low_maintenance_cost = { gold = 0 }
+	high_maintenance_cost = { gold = 0 }
+	provision_cost = 7
+	
+	stack = 50
+	ai_quality = { value = @cultural_maa_extra_ai_score }
+	icon = nomadic_lancers
+}
+
+special_nomadic_horse_archers = {
+	type = archer_cavalry
+	
+	damage = 75
+	toughness = 20
+	pursuit = 40
+	screen = 30
+	
+	terrain_bonus = {
+		steppe = { damage = 45 }
+		plains = { damage = 20 }
+		drylands = { damage = 20 }
+		jungle = { damage = -20 pursuit = -20 }
+		wetlands = { damage = -30 pursuit = -30 }
+		mountains = { damage = -30 pursuit = -30 }
+		desert_mountains = { damage = -30 pursuit = -30 }
+	}
+
+	counters = {
+		
+	}
+
+	can_recruit = {
+        always = no
+    }
+
+	buy_cost = { gold = 0 }
+	low_maintenance_cost = { gold = 0 }
+	high_maintenance_cost = { gold = 0 }
+	provision_cost = 7
+	
+	stack = 100
+	ai_quality = { value = @cultural_maa_extra_ai_score }
+	icon = nomadic_horse_archers
+}
+
+special_steppe_spearmen = {
+	type = scirmishers
+
+	damage = 15
+	toughness = 10
+	pursuit = 10
+	screen = 16
+	
+	terrain_bonus = {
+		steppe = { damage = 15 }
+		desert = { damage = 10 }
+		plains = { damage = 10 }
+	}
+	
+	counters = {
+		
+	}
+	
+	can_recruit = {
+        always = no
+    }
+
+	winter_bonus = {
+		normal_winter = { toughness = -4 screen = -4 }
+		harsh_winter = { toughness = -6 screen = -6 }
+	}
+	
+	buy_cost = { gold = 0 }
+	low_maintenance_cost = { gold = 0 }
+	high_maintenance_cost = { gold = 0 }
+	provision_cost = 3
+	
+	stack = 100
+	ai_quality = { value = @cultural_maa_extra_ai_score }
+	icon = steppe_spearmen
+}
+
 #Luwian
 
 luwian_archers = {

@@ -22802,3 +22802,8 @@ d_adrasti = {
 	color = { 28 196 226 }
 	landless = yes 
 }
+
+k_gamiri_1 = {
+	color = { 186 86 19 }
+	landless = yes 
+}

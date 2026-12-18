@@ -9,19 +9,31 @@ modded_invasion_event.0001 = { #Scythian Invasion of Anatolia
 	
 	override_background = { reference = nomads_attack }
 
-    immediate = {
-        # Find Hattusa's current ruler
-        title:c_hattusa = {
-            save_scope_as = target_county
-            holder = {
-                top_liege = {
-					save_scope_as = hittite_ruler
-				}
-            }
-			capital_province = {
-                save_scope_as = invasion_location
-            }
+	trigger = {
+		NOT = {
+            has_global_variable = cimmerian_invasion_started
         }
+	}
+
+    immediate = {
+		set_global_variable = {
+			name = cimmerian_invasion_started
+			value = yes
+		}
+		
+        # Save Hattusa's capital province
+		title:b_hattusa_3264 = {
+			title_province = {
+				save_scope_as = invasion_location
+			}
+		}
+
+		# Save Hittite ruler
+		title:c_hattusa.holder = {
+			top_liege = {
+				save_scope_as = hittite_ruler
+			}
+		}
 
         # Create Cimmerian leader
         create_character = {
@@ -30,13 +42,36 @@ modded_invasion_event.0001 = { #Scythian Invasion of Anatolia
             culture = culture:cymmerian
             faith = faith:northiranian_pagan
 			dynasty = none
-            name = Argan
-            trait = brave
+            name = Aryottame
             trait = military_commander
+			trait = brave
+			trait = ambitious
 			location = scope:invasion_location
             save_scope_as = cimmerian_leader
         }
 		
+    }
+
+    right_portrait = {
+		character = scope:cimmerian_leader
+		animation = anger
+	}
+
+    option = {
+        name = modded_invasion_event.0001.a
+
+		scope:cimmerian_leader = {
+			set_location = {
+				location = scope:invasion_location
+				stick_to_location = yes
+			}
+		
+			create_landless_adventurer_title_effect = {
+				REASON = flag:voluntary
+				FLAVOR_CHAR = root
+			}
+		}
+
 		# Start the Cymmerian Invasion
         scope:cimmerian_leader = {
             start_war = {
@@ -50,33 +85,25 @@ modded_invasion_event.0001 = { #Scythian Invasion of Anatolia
 		#Spawning Army
 		scope:cimmerian_leader = {
             spawn_army = {
-                levies = 5000
-
                 men_at_arms = {
 					type = nomadic_lancers
-					stacks = 4
+					stacks = 12
 				}
 
                 men_at_arms = {
 					type = nomadic_horse_archers
-					stacks = 4
+					stacks = 12
+				}
+				
+				men_at_arms = {
+					type = steppe_spearmen
+					stacks = 12
 				}
 
                 location = scope:invasion_location
                 name = cimmerian_invasion_army
             }
         }
-		
-		set_global_flag = cimmerian_invasion_started
-    }
-
-    right_portrait = {
-		character = scope:cimmerian_leader
-		animation = anger
-	}
-
-    option = {
-        name = modded_invasion_event.0001.a
 
 		trigger_event = {
             id = modded_invasion_event.0002
@@ -92,6 +119,16 @@ modded_invasion_event.0002 = { #Invasion News 1
 
 	override_background = { reference = nomads_attack }
 
+	trigger = {
+		NOT = {
+			title:c_hattusa = {
+				holder = {
+					top_liege = root
+				}
+			}
+		}
+	}
+
     right_portrait = {
 		character = scope:cimmerian_leader
 		animation = anger
@@ -99,5 +136,174 @@ modded_invasion_event.0002 = { #Invasion News 1
 
     option = {
         name = modded_invasion_event.0002.a
+    }
+}
+
+modded_invasion_event.0003 = {
+    type = character_event
+    title = modded_invasion_event.0003.title
+    desc = modded_invasion_event.0003.desc
+    theme = war
+	
+	override_background = { reference = victorious_khan }
+	
+    trigger = {
+        title:c_hattusa = {
+            holder = root
+        }
+        NOT = {
+            has_global_variable = cimmerian_victory_rewarded
+        }
+    }
+
+    immediate = {
+		set_global_variable = {
+			name = cimmerian_victory_rewarded
+			value = yes
+		}
+
+        # Reward for conquering Hattusa
+        add_prestige = 500
+        add_prestige_level = 1
+		add_trait = conqueror
+		
+		create_title_and_vassal_change = {
+			type = conquest
+			save_scope_as = change
+			add_claim_on_loss = no
+		}
+
+		title:k_gamiri_1 = {
+			change_title_holder = {
+				holder = root
+				change = scope:change
+			}
+		}
+
+		resolve_title_and_vassal_change = scope:change
+		
+        # Cimmerian Companions
+        create_character = {
+            #age = 30
+            gender = male
+            culture = culture:cymmerian
+            faith = faith:northiranian_pagan
+            #name = Cimmerian_Warrior
+            trait = skilled_tactician
+            location = title:b_hattusa_3264.title_province
+            save_scope_as = cimmerian_warrior1
+        }
+
+        add_courtier = scope:cimmerian_warrior1
+
+        create_character = {
+            #age = 27
+            gender = male
+            culture = culture:cymmerian
+            faith = faith:northiranian_pagan
+            #name = Cimmerian_Noble
+            location = title:b_hattusa_3264.title_province
+            save_scope_as = cimmerian_warrior2
+        }
+
+        add_courtier = scope:cimmerian_warrior2
+		
+		create_character = {
+            #age = 27
+            gender = male
+            culture = culture:cymmerian
+            faith = faith:northiranian_pagan
+            #name = Cimmerian_Noble
+            location = title:b_hattusa_3264.title_province
+            save_scope_as = cimmerian_warrior3
+        }
+
+        add_courtier = scope:cimmerian_warrior3
+		
+		create_character = {
+            #age = 27
+            gender = male
+            culture = culture:cymmerian
+            faith = faith:northiranian_pagan
+            #name = Cimmerian_Noble
+            location = title:b_hattusa_3264.title_province
+            save_scope_as = cimmerian_warrior4
+        }
+
+        add_courtier = scope:cimmerian_warrior4
+		
+		create_character = {
+            #age = 27
+            gender = male
+            culture = culture:cymmerian
+            faith = faith:northiranian_pagan
+            #name = Cimmerian_Noble
+            location = title:b_hattusa_3264.title_province
+            save_scope_as = cimmerian_warrior5
+        }
+
+        add_courtier = scope:cimmerian_warrior5
+		
+		create_character = {
+            #age = 27
+            gender = female
+            culture = culture:cymmerian
+            faith = faith:northiranian_pagan
+            #name = Cimmerian_Noble
+            location = title:b_hattusa_3264.title_province
+            save_scope_as = cimmerian_female1
+        }
+
+        add_courtier = scope:cimmerian_female1
+		
+		create_character = {
+            #age = 27
+            gender = female
+            culture = culture:cymmerian
+            faith = faith:northiranian_pagan
+            #name = Cimmerian_Noble
+            location = title:b_hattusa_3264.title_province
+            save_scope_as = cimmerian_female2
+        }
+
+        add_courtier = scope:cimmerian_female2
+		
+		create_character = {
+            #age = 27
+            gender = female
+            culture = culture:cymmerian
+            faith = faith:northiranian_pagan
+            #name = Cimmerian_Noble
+            location = title:b_hattusa_3264.title_province
+            save_scope_as = cimmerian_female3
+        }
+
+        add_courtier = scope:cimmerian_female3
+		
+		root = {
+            spawn_army = {
+                men_at_arms = {
+					type = nomadic_lancers
+					stacks = 12
+				}
+
+                men_at_arms = {
+					type = nomadic_horse_archers
+					stacks = 12
+				}
+				
+				men_at_arms = {
+					type = steppe_spearmen
+					stacks = 12
+				}
+
+                location = title:b_hattusa_3264.title_province
+                name = cimmerian_invasion_army
+            }
+        }
+    }
+
+    option = {
+        name = modded_invasion_event.0003.a
     }
 }
