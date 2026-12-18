@@ -978,6 +978,26 @@ assyrian_ibalid = {
 	culture = "ashurian"
 }
 
+assyrian_turnatu = {
+	name = "dynn_Turnatu"
+	culture = "ashurian"
+}
+
+assyrian_surmurratu = {
+	name = "dynn_Surmurratu"
+	culture = "ashurian"
+}
+
+assyrian_tagritid = {
+	name = "dynn_Tagritid"
+	culture = "ashurian"
+}
+
+assyrian_ugurid = {
+	name = "dynn_Ugurid"
+	culture = "ashurian"
+}
+
 #Mannean
 
 mannean_tudiya = {

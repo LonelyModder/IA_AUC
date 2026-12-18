@@ -1,5 +1,5 @@
 ﻿kemetic_group = {
-	color = { 0.93 0.9 0.0 }
+	color = { 1.0 0.49 0.0 }
 
 	ethos = ethos_spiritual
 	heritage = heritage_kemetic
@@ -26,7 +26,7 @@
 }
 
 sahidic = {
-	color = { 0.93 0.9 0.0 }
+	color = { 1.0 0.49 0.0 }
 	
 	parents = { kemetic_group }
 	
@@ -55,7 +55,7 @@ sahidic = {
 }
 
 fayumic = {
-	color = { 0.93 0.9 0.0 }
+	color = { 1.0 0.49 0.0 }
 	
 	parents = { kemetic_group }
 	
@@ -84,7 +84,7 @@ fayumic = {
 }
 
 bohairic = {
-	color = { 0.93 0.9 0.0 }
+	color = { 1.0 0.49 0.0 }
 	
 	parents = { kemetic_group }
 	

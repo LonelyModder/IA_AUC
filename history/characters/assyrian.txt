@@ -406,6 +406,126 @@
 	}
 }
 
+2000975 = {
+	name = "Arwium"
+	dynasty = assyrian_turnatu
+	religion = "ashurism_pagan"
+	culture = ashurian
+	#father = 32974
+	405.1.1 = {
+		birth = "405.1.1"
+	}
+	437.4.21 = {
+		add_pressed_claim = title:c_meturnat
+	}
+	437.4.21 = {
+		add_character_flag = do_not_generate_starting_family
+	}
+	469.1.1 = {
+		death = "469.1.1"
+	}
+}
+
+2000976 = {
+	name = "Ipqi"
+	dynasty = assyrian_surmurratu
+	religion = "ashurism_pagan"
+	culture = ashurian
+	#father = 32974
+	405.1.1 = {
+		birth = "405.1.1"
+	}
+	437.4.21 = {
+		add_pressed_claim = title:c_surmarrati
+	}
+	437.4.21 = {
+		add_character_flag = do_not_generate_starting_family
+	}
+	469.1.1 = {
+		death = "469.1.1"
+	}
+}
+
+2000977 = {
+	name = "Barsal-nuna"
+	dynasty = assyrian_tagritid
+	religion = "ashurism_pagan"
+	culture = ashurian
+	#father = 32974
+	221.1.1 = {
+		birth = "221.1.1"
+	}
+	258.4.4 = {
+		add_pressed_claim = title:c_tagritianu
+	}
+	258.4.4 = {
+		add_character_flag = do_not_generate_starting_family
+	}
+	268.1.1 = {
+		death = "268.1.1"
+	}
+}
+
+2000978 = {
+	name = "Iltasadum"
+	dynasty = assyrian_tagritid
+	religion = "ashurism_pagan"
+	culture = ashurian
+	#father = 32974
+	405.1.1 = {
+		birth = "405.1.1"
+	}
+	437.4.21 = {
+		add_pressed_claim = title:c_tagritianu
+	}
+	437.4.21 = {
+		add_character_flag = do_not_generate_starting_family
+	}
+	469.1.1 = {
+		death = "469.1.1"
+	}
+}
+
+2000979 = {
+	name = "Mutakkil-nusku"
+	dynasty = assyrian_ugurid
+	religion = "ashurism_pagan"
+	culture = ashurian
+	#father = 32974
+	221.1.1 = {
+		birth = "221.1.1"
+	}
+	258.4.4 = {
+		add_pressed_claim = title:c_ugurnashir
+	}
+	258.4.4 = {
+		add_character_flag = do_not_generate_starting_family
+	}
+	268.1.1 = {
+		death = "268.1.1"
+	}
+}
+
+2000980 = {
+	name = "Sinharishkun"
+	dynasty = assyrian_ugurid
+	religion = "ashurism_pagan"
+	culture = ashurian
+	#father = 32974
+	405.1.1 = {
+		birth = "405.1.1"
+	}
+	437.4.21 = {
+		add_pressed_claim = title:c_ugurnashir
+	}
+	437.4.21 = {
+		add_character_flag = do_not_generate_starting_family
+	}
+	469.1.1 = {
+		death = "469.1.1"
+	}
+}
+
 2000295 = {
 	name = "Ashur-Nirari"
 	dynasty = assyrian_adaside

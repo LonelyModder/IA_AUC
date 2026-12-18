@@ -38,10 +38,12 @@ c_tagritianu = {
 	437.4.21 = { change_development_level = 30 }
 	
 	258.4.4 = {
-		holder = 2000294
+		liege="k_assyria"
+		holder = 2000977
 	}
 	437.4.21 = {
-		holder = 2000295
+		liege="k_assyria"
+		holder = 2000978
 	}
 }
 
@@ -50,10 +52,12 @@ c_ugurnashir = {
 	437.4.21 = { change_development_level = 30 }
 	
 	258.4.4 = {
-		holder = 2000294
+		liege="k_assyria"
+		holder = 2000979
 	}
 	437.4.21 = {
-		holder = 2000295
+		liege="k_assyria"
+		holder = 2000980
 	}
 }
 
@@ -262,7 +266,8 @@ c_meturnat = {
 		holder = 2000316
 	}
 	437.4.21 = {
-		holder = 2000295
+		liege="k_assyria"
+		holder = 2000975
 	}
 }
 
@@ -274,7 +279,8 @@ c_surmarrati = {
 		holder = 2000316
 	}
 	437.4.21 = {
-		holder = 2000295
+		liege="k_assyria"
+		holder = 2000976
 	}
 }
 
