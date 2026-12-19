@@ -13,6 +13,11 @@ modded_invasion_event.0001 = { #Scythian Invasion of Anatolia
 		NOT = {
             has_global_variable = cimmerian_invasion_started
         }
+		title:c_hattusa = {
+			holder = {
+				top_liege = root
+			}
+		}
 	}
 
     immediate = {

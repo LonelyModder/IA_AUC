@@ -3,7 +3,10 @@ d_bitzamani = {
 	258.4.4 = {
 		holder = 2000296
 	}
-	
+	437.4.21 = {
+		liege="k_assyria"
+		holder = 2000996
+	}
 }
 
 c_amedi = {
@@ -14,7 +17,7 @@ c_amedi = {
 		holder = 2000296
 	}
 	437.4.21 = {
-		holder = 2000295
+		holder = 2000996
 	}
 }
 
@@ -26,7 +29,7 @@ c_faran = {
 		holder = 2000296
 	}
 	437.4.21 = {
-		holder = 2000295
+		holder = 2000996
 	}
 }
 
@@ -46,7 +49,8 @@ c_guzana = {
 		holder = 2000297
 	}
 	437.4.21 = {
-		holder = 2000295
+		liege="k_assyria"
+		holder = 2000995
 	}
 }
 
@@ -58,7 +62,8 @@ c_talksab = {
 		holder = 2000297
 	}
 	437.4.21 = {
-		holder = 2000295
+		liege="k_assyria"
+		holder = 2000995
 	}
 }
 
@@ -90,7 +95,8 @@ c_raqqa = {
 		holder = 2000293
 	}
 	437.4.21 = {
-		holder = 2000295
+		liege="k_assyria"
+		holder = 2000992
 	}
 }
 
@@ -126,7 +132,8 @@ c_abni = {
 		holder = 2000301
 	}
 	437.4.21 = {
-		holder = 2000295
+		liege="k_assyria"
+		holder = 2000994
 	}
 }
 
@@ -298,10 +305,12 @@ c_talima = {
 	437.4.21 = { change_development_level = 20 }
 	
 	258.4.4 = {
-		holder = 2000294
+		liege="k_assyria"
+		holder = 2000985
 	}
 	437.4.21 = {
-		holder = 2000295
+		liege="k_assyria"
+		holder = 2000986
 	}
 }
 
@@ -310,10 +319,12 @@ c_kurda = {
 	437.4.21 = { change_development_level = 20 }
 	
 	258.4.4 = {
-		holder = 2000294
+		liege="k_assyria"
+		holder = 2000987
 	}
 	437.4.21 = {
-		holder = 2000295
+		liege="k_assyria"
+		holder = 2000988
 	}
 }
 
@@ -364,10 +375,12 @@ c_sidiklani = {
 	437.4.21 = { change_development_level = 20 }
 	
 	258.4.4 = {
-		holder = 2000294
+		liege="k_assyria"
+		holder = 2000989
 	}
 	437.4.21 = {
-		holder = 2000295
+		liege="k_assyria"
+		holder = 2000990
 	}
 }
 

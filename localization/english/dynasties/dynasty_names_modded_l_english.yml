@@ -182,6 +182,7 @@
  dynn_BitYahanu:0 "Bit-Yahanu"
  dynn_BitAgusi:0 "Bit-Agusi"
  dynn_BitAdini:0 "Bit-Adini"
+ dynn_Samsiel:0 "Bet-Ilu"
  #Sahidic
  dynn_Wahibre:0 "Wahibre"
  dynn_Sheshi:0 "Sheshi"
@@ -215,6 +216,10 @@
  #Assyrian
  dynn_Adaside:0 "Adaside"
  dynn_Adaside_motto:0 "Life for Ashur!"
+ dynn_Dugul:0 "Dugul"
+ dynn_Saggile:0 "Saggile"
+ dynn_Belu:0 "Belu"
+ dynn_Beluusur:0 "Belu-Usur"
  dynn_Erishumid:0 "Erishumid"
  dynn_Hayanid:0 "Hayanid"
  dynn_Arbalid:0 "Arbalid"
@@ -229,6 +234,12 @@
  dynn_Surmurratu:0 "Surmurratu"
  dynn_Tagritid:0 "Tagritid"
  dynn_Ugurid:0 "Ugurid"
+ dynn_Ninsarid:0 "Ninsarid"
+ dynn_Liwwirid:0 "Liwwirid"
+ dynn_Talimid:0 "Talimid"
+ dynn_Kurdu:0 "Kurdu"
+ dynn_Sidikid:0 "Sidikid"
+ dynn_Belukain:0 "Belukain"
  #Mannean
  dynn_Ummashid:0 "Ummashid"
  dynn_Tudiya:0 "Tudiya"

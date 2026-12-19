@@ -198,3 +198,31 @@
 		death = "268.1.1"
 	}
 }
+
+2000992 = {
+	name = "Samsi-ilu"
+	dynasty = gusian_samsiel
+	religion = "ashurism_pagan"
+	culture = gusian
+	martial = 12
+	diplomacy = 4
+	intrigue = 8
+	stewardship = 6
+	#father = 32974
+	405.1.1 = {
+		birth = "405.1.1"
+	}
+	437.4.21 = {
+		give_council_position = councillor_marshal
+		add_pressed_claim = title:d_bitadini
+		add_pressed_claim = title:c_barsip
+		add_pressed_claim = title:c_sura
+		add_pressed_claim = title:c_raqqa
+	}
+	437.4.21 = {
+		add_character_flag = do_not_generate_starting_family
+	}
+	469.1.1 = {
+		death = "469.1.1"
+	}
+}

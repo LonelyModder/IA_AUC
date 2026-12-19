@@ -764,6 +764,11 @@ tabali_kammanu = {
 
 #Syriac
 
+gusian_samsiel = {
+	name = "dynn_Samsiel"
+	culture = "gusian"
+}
+
 gusian_betzakkur = {
 	name = "dynn_BetZakkur"
 	culture = "gusian"
@@ -928,6 +933,26 @@ assyrian_adaside = {
 	motto = "dynn_Adaside_motto"
 }
 
+assyrian_dugul = {
+	name = "dynn_Dugul"
+	culture = "ashurian"
+}
+
+assyrian_beluusur = {
+	name = "dynn_Beluusur"
+	culture = "ashurian"
+}
+
+assyrian_saggile = {
+	name = "dynn_Saggile"
+	culture = "ashurian"
+}
+
+assyrian_belu = {
+	name = "dynn_Belu"
+	culture = "ashurian"
+}
+
 assyrian_erishumid = {
 	name = "dynn_Erishumid"
 	culture = "ashurian"
@@ -995,6 +1020,36 @@ assyrian_tagritid = {
 
 assyrian_ugurid = {
 	name = "dynn_Ugurid"
+	culture = "ashurian"
+}
+
+assyrian_ninsarid = {
+	name = "dynn_Ninsarid"
+	culture = "ashurian"
+}
+
+assyrian_liwwirid = {
+	name = "dynn_Liwwirid"
+	culture = "ashurian"
+}
+
+assyrian_talimid = {
+	name = "dynn_Talimid"
+	culture = "ashurian"
+}
+
+assyrian_kurdu = {
+	name = "dynn_Kurdu"
+	culture = "ashurian"
+}
+
+assyrian_sidikid = {
+	name = "dynn_Sidikid"
+	culture = "ashurian"
+}
+
+assyrian_belukain = {
+	name = "dynn_Belukain"
 	culture = "ashurian"
 }
 

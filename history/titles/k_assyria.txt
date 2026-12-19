@@ -17,7 +17,8 @@ c_ashur = {
 		holder = 2000294
 	}
 	437.4.21 = {
-		holder = 2000295
+		liege="k_assyria"
+		holder = 2000991
 	}
 }
 
@@ -107,10 +108,12 @@ c_ninsar = {
 	437.4.21 = { change_development_level = 30 }
 	
 	258.4.4 = {
-		holder = 2000294
+		liege="k_assyria"
+		holder = 2000981
 	}
 	437.4.21 = {
-		holder = 2000295
+		liege="k_assyria"
+		holder = 2000982
 	}
 }
 
@@ -147,10 +150,12 @@ c_liwwir = {
 	437.4.21 = { change_development_level = 30 }
 	
 	258.4.4 = {
-		holder = 2000294
+		liege="k_assyria"
+		holder = 2000983
 	}
 	437.4.21 = {
-		holder = 2000295
+		liege="k_assyria"
+		holder = 2000984
 	}
 }
 

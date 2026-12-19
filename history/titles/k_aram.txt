@@ -499,6 +499,10 @@ d_bitadini = {
 	258.4.4 = {
 		holder = 2000293
 	}
+	437.4.21 = {
+		liege="k_assyria"
+		holder = 2000992
+	}
 }
 
 c_sura = {
@@ -509,7 +513,8 @@ c_sura = {
 		holder = 2000293
 	}
 	437.4.21 = {
-		holder = 2000295
+		liege="k_assyria"
+		holder = 2000992
 	}
 }
 
@@ -521,7 +526,8 @@ c_barsip = {
 		holder = 2000293
 	}
 	437.4.21 = {
-		holder = 2000295
+		liege="k_assyria"
+		holder = 2000992
 	}
 }
 

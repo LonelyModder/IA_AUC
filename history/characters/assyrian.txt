@@ -526,6 +526,206 @@
 	}
 }
 
+2000981 = {
+	name = "Nur-ili"
+	dynasty = assyrian_ninsarid
+	religion = "ashurism_pagan"
+	culture = ashurian
+	#father = 32974
+	221.1.1 = {
+		birth = "221.1.1"
+	}
+	258.4.4 = {
+		add_pressed_claim = title:c_ninsar
+	}
+	258.4.4 = {
+		add_character_flag = do_not_generate_starting_family
+	}
+	268.1.1 = {
+		death = "268.1.1"
+	}
+}
+
+2000982 = {
+	name = "Kikkla"
+	dynasty = assyrian_ninsarid
+	religion = "ashurism_pagan"
+	culture = ashurian
+	#father = 32974
+	405.1.1 = {
+		birth = "405.1.1"
+	}
+	437.4.21 = {
+		add_pressed_claim = title:c_ninsar
+	}
+	437.4.21 = {
+		add_character_flag = do_not_generate_starting_family
+	}
+	469.1.1 = {
+		death = "469.1.1"
+	}
+}
+
+2000983 = {
+	name = "Samani"
+	dynasty = assyrian_liwwirid
+	religion = "ashurism_pagan"
+	culture = ashurian
+	#father = 32974
+	221.1.1 = {
+		birth = "221.1.1"
+	}
+	258.4.4 = {
+		add_pressed_claim = title:c_liwwir
+	}
+	258.4.4 = {
+		add_character_flag = do_not_generate_starting_family
+	}
+	268.1.1 = {
+		death = "268.1.1"
+	}
+}
+
+2000984 = {
+	name = "Sharma-Adad"
+	dynasty = assyrian_liwwirid
+	religion = "ashurism_pagan"
+	culture = ashurian
+	#father = 32974
+	405.1.1 = {
+		birth = "405.1.1"
+	}
+	437.4.21 = {
+		add_pressed_claim = title:c_liwwir
+	}
+	437.4.21 = {
+		add_character_flag = do_not_generate_starting_family
+	}
+	469.1.1 = {
+		death = "469.1.1"
+	}
+}
+
+2000985 = {
+	name = "Zizi"
+	dynasty = assyrian_talimid
+	religion = "ashurism_pagan"
+	culture = ashurian
+	#father = 32974
+	221.1.1 = {
+		birth = "221.1.1"
+	}
+	258.4.4 = {
+		add_pressed_claim = title:c_talima
+	}
+	258.4.4 = {
+		add_character_flag = do_not_generate_starting_family
+	}
+	268.1.1 = {
+		death = "268.1.1"
+	}
+}
+
+2000986 = {
+	name = "Bazaya"
+	dynasty = assyrian_talimid
+	religion = "ashurism_pagan"
+	culture = ashurian
+	#father = 32974
+	405.1.1 = {
+		birth = "405.1.1"
+	}
+	437.4.21 = {
+		add_pressed_claim = title:c_talima
+	}
+	437.4.21 = {
+		add_character_flag = do_not_generate_starting_family
+	}
+	469.1.1 = {
+		death = "469.1.1"
+	}
+}
+
+2000987 = {
+	name = "Imi"
+	dynasty = assyrian_kurdu
+	religion = "ashurism_pagan"
+	culture = ashurian
+	#father = 32974
+	221.1.1 = {
+		birth = "221.1.1"
+	}
+	258.4.4 = {
+		add_pressed_claim = title:c_kurda
+	}
+	258.4.4 = {
+		add_character_flag = do_not_generate_starting_family
+	}
+	268.1.1 = {
+		death = "268.1.1"
+	}
+}
+
+2000988 = {
+	name = "Iptar-Sin"
+	dynasty = assyrian_kurdu
+	religion = "ashurism_pagan"
+	culture = ashurian
+	#father = 32974
+	405.1.1 = {
+		birth = "405.1.1"
+	}
+	437.4.21 = {
+		add_pressed_claim = title:c_kurda
+	}
+	437.4.21 = {
+		add_character_flag = do_not_generate_starting_family
+	}
+	469.1.1 = {
+		death = "469.1.1"
+	}
+}
+
+2000989 = {
+	name = "Adad-salulu"
+	dynasty = assyrian_sidikid
+	religion = "ashurism_pagan"
+	culture = ashurian
+	#father = 32974
+	221.1.1 = {
+		birth = "221.1.1"
+	}
+	258.4.4 = {
+		add_pressed_claim = title:c_sidiklani
+	}
+	258.4.4 = {
+		add_character_flag = do_not_generate_starting_family
+	}
+	268.1.1 = {
+		death = "268.1.1"
+	}
+}
+
+2000990 = {
+	name = "Adasi"
+	dynasty = assyrian_sidikid
+	religion = "ashurism_pagan"
+	culture = ashurian
+	#father = 32974
+	405.1.1 = {
+		birth = "405.1.1"
+	}
+	437.4.21 = {
+		add_pressed_claim = title:c_sidiklani
+	}
+	437.4.21 = {
+		add_character_flag = do_not_generate_starting_family
+	}
+	469.1.1 = {
+		death = "469.1.1"
+	}
+}
+
 2000295 = {
 	name = "Ashur-Nirari"
 	dynasty = assyrian_adaside
@@ -538,7 +738,6 @@
 	437.4.21 = {
 		add_pressed_claim = title:k_assyria
 		add_pressed_claim = title:c_kalhu
-		add_pressed_claim = title:c_ashur
 		set_realm_capital = title:c_kalhu
 	}
 	437.4.21 = {
@@ -577,15 +776,130 @@
 	religion = "ashurism_pagan"
 	culture = ashurian
 	father = 2000314
+	martial = 15
+	diplomacy = 8
+	intrigue = 6
+	stewardship = 5
+	trait = military_commander
+	trait = brave
+	trait = ambitious
 	401.1.1 = {
 		birth = "401.1.1"
 	}
 	437.4.21 = {
+		add_pressed_claim = title:k_assyria
 		add_pressed_claim = title:c_niniveh
 	}
 	437.4.21 = {
 		add_character_flag = do_not_generate_starting_family
 	}
+	469.1.1 = {
+		death = "469.1.1"
+	}
+}
+
+2000991 = {
+	name = "Adad-bēlu-kaʾʾin"
+	dynasty = assyrian_belukain
+	religion = "ashurism_pagan"
+	culture = ashurian
+	#father = 32974
+	405.1.1 = {
+		birth = "405.1.1"
+	}
+	437.4.21 = {
+		add_pressed_claim = title:c_ashur
+	}
+	#437.4.21 = {
+	#	add_character_flag = do_not_generate_starting_family
+	#}
+	469.1.1 = {
+		death = "469.1.1"
+	}
+}
+
+2000993 = {
+	name = "Šamaš-kēnu-dugul"
+	dynasty = assyrian_dugul
+	religion = "ashurism_pagan"
+	culture = ashurian
+	martial = 4
+	diplomacy = 7
+	intrigue = 7
+	stewardship = 8
+	#father = 32974
+	405.1.1 = {
+		birth = "405.1.1"
+	}
+	437.4.21 = {
+		give_council_position = councillor_steward
+	}
+	#437.4.21 = {
+	#	add_character_flag = do_not_generate_starting_family
+	#}
+	469.1.1 = {
+		death = "469.1.1"
+	}
+}
+
+2000994 = {
+	name = "Inurta-belu-usur"
+	dynasty = assyrian_beluusur
+	religion = "ashurism_pagan"
+	culture = ashurian
+	#father = 32974
+	405.1.1 = {
+		birth = "405.1.1"
+	}
+	437.4.21 = {
+		add_pressed_claim = title:c_abni
+	}
+	#437.4.21 = {
+	#	add_character_flag = do_not_generate_starting_family
+	#}
+	469.1.1 = {
+		death = "469.1.1"
+	}
+}
+
+2000995 = {
+	name = "Bur-Saggile"
+	dynasty = assyrian_saggile
+	religion = "ashurism_pagan"
+	culture = ashurian
+	#father = 32974
+	405.1.1 = {
+		birth = "405.1.1"
+	}
+	437.4.21 = {
+		add_pressed_claim = title:c_guzana
+		add_pressed_claim = title:c_talksab
+	}
+	#437.4.21 = {
+	#	add_character_flag = do_not_generate_starting_family
+	#}
+	469.1.1 = {
+		death = "469.1.1"
+	}
+}
+
+2000996 = {
+	name = "Tab-belu"
+	dynasty = assyrian_belu
+	religion = "ashurism_pagan"
+	culture = ashurian
+	#father = 32974
+	405.1.1 = {
+		birth = "405.1.1"
+	}
+	437.4.21 = {
+		add_pressed_claim = title:d_bitzamani
+		add_pressed_claim = title:c_amedi
+		add_pressed_claim = title:c_faran
+	}
+	#437.4.21 = {
+	#	add_character_flag = do_not_generate_starting_family
+	#}
 	469.1.1 = {
 		death = "469.1.1"
 	}
