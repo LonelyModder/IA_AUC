@@ -17,3 +17,42 @@ modded_dynasty_event.0001 = { #Adasides
         name = modded_dynasty_event.0001.a
     }
 }
+
+modded_dynasty_event.0002 = { #Kashites
+    type = character_event
+
+    title = modded_dynasty_event.0002.title
+    desc = modded_dynasty_event.0002.desc
+
+	override_background = { reference = ancient_library }
+
+    right_portrait = {
+		character = root
+		animation = anger
+	}
+
+    option = {
+        name = modded_dynasty_event.0002.a
+		
+		title:k_kush.holder.dynasty = {
+			add_dynasty_perk = warfare_legacy_1
+		}
+		
+		title:k_kush.holder = {
+            spawn_army = {
+                men_at_arms = {
+					type = special_nubian_archers
+					stacks = 12
+				}
+
+                men_at_arms = {
+					type = special_nubian_light_chariot
+					stacks = 6
+				}
+				
+                location = title:c_philae
+                name = kushite_invasion_army
+            }
+        }
+    }
+}

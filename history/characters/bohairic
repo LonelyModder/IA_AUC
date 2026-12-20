@@ -1,0 +1,36 @@
+﻿2000997 = {
+	name = "Gemnefsutkapu"
+	dynasty = bohairic_saite
+	religion = "kemetic_pagan"
+	culture = bohairic
+	#father = 32974
+	400.1.1 = {
+		birth = "400.1.1"
+	}
+	437.4.21 = {
+		add_pressed_claim = title:c_thonis
+	}
+	#437.4.21 = {
+	#	add_character_flag = do_not_generate_starting_family
+	#}
+	469.1.1 = {
+		death = "469.1.1"
+	}
+}
+
+2000998 = {
+	name = "Tefnakht"
+	dynasty = bohairic_saite
+	religion = "kemetic_pagan"
+	culture = bohairic
+	father = 2000997
+	434.1.1 = {
+		birth = "434.1.1"
+	}
+	#437.4.21 = {
+	#	add_character_flag = do_not_generate_starting_family
+	#}
+	469.1.1 = {
+		death = "469.1.1"
+	}
+}

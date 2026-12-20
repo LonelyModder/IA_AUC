@@ -744,8 +744,8 @@ c_thonis = {
 		holder = 2000194
 	}
 	437.4.21 = {
-		liege = none
-		holder = 2000195
+		liege = "d_sais"
+		holder = 2000997
 	}	
 }
 

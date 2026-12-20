@@ -3277,6 +3277,36 @@ name_list_akkadian = {
 		Tiglathid
 		Ashurnasirid
 		Sargonid
+		Ashur-nasir
+		Nabu-shuma
+		Sin-iddin
+		Adad-bel
+		Marduk-zer
+		Ninurta-apla
+		Shamash-resh
+		Bel-ibni
+		Ashur-etir
+		Nabu-ukin
+		Sin-muballit
+		Adad-nadin
+		Marduk-balassu
+		Nergal-eshir
+		Shamash-iddin
+		Ishtar-shuma
+		Ashur-bani
+		Nabu-tukulti
+		Sin-ahhe
+		Adad-zer
+		Ninurta-ukin
+		Marduk-apla
+		Bel-shum
+		Nabu-resh
+		Ashur-danin
+		Sin-nasir
+		Shamash-bel
+		Nergal-iddin
+		Ishtar-uballit
+		Adad-muballit
 	}
 	
 	dynasty_names = {
@@ -3298,16 +3328,36 @@ name_list_akkadian = {
 		Ilulu-Sin 
 		Babum-Geshtinanna 
 		Suhlamu-Inzak 
-		Samani
-		Belbanid
-		Erishumid
-		Shamadid
-		Ashurdanid
-		Adadnarid
-		Tukultid
-		Tiglathid
-		Ashurnasirid
-		Sargonid
+		Ashur-nasir
+		Nabu-shuma
+		Sin-iddin
+		Adad-bel
+		Marduk-zer
+		Ninurta-apla
+		Shamash-resh
+		Bel-ibni
+		Ashur-etir
+		Nabu-ukin
+		Sin-muballit
+		Adad-nadin
+		Marduk-balassu
+		Nergal-eshir
+		Shamash-iddin
+		Ishtar-shuma
+		Ashur-bani
+		Nabu-tukulti
+		Sin-ahhe
+		Adad-zer
+		Ninurta-ukin
+		Marduk-apla
+		Bel-shum
+		Nabu-resh
+		Ashur-danin
+		Sin-nasir
+		Shamash-bel
+		Nergal-iddin
+		Ishtar-uballit
+		Adad-muballit
 	}
 	
 	male_names = {

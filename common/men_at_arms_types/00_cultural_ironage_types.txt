@@ -979,6 +979,86 @@ medjay = {
 	icon = medjay
 }
 
+#Nubian Special
+
+special_nubian_archers = {
+	type = archers
+
+	damage = 100
+	toughness = 10
+	pursuit = 0
+	screen = 0
+	
+	terrain_bonus = {
+		desert = { damage = 8 }
+		drylands = { damage = 8 }
+		desert_mountains = { damage = 8 }
+		plains = { damage = 10 }
+	}
+	
+	counters = {
+		
+	}
+	
+	can_recruit = {
+        always = no
+    }
+
+	winter_bonus = {
+		normal_winter = { toughness = -6 screen = -6 }
+		harsh_winter = { toughness = -8 screen = -8 }
+	}
+	
+	buy_cost = { gold = 0 }
+	low_maintenance_cost = { gold = 0 }
+	high_maintenance_cost = { gold = 0 }
+	provision_cost = 3
+	
+	stack = 100
+	ai_quality = { value = @cultural_maa_extra_ai_score }
+	icon = nubian_archers
+}
+
+special_nubian_light_chariot = {
+	type = light_cavalry
+
+	damage = 25
+	toughness = 10
+	pursuit = 20
+	screen = 10
+	
+	terrain_bonus = {
+		plains = { damage = 10 }
+		drylands = { damage = 10 }
+		hills = { damage = -8 }
+		mountains = { damage = -10 pursuit = -20 }
+		desert_mountains = { damage = -15 pursuit = -20 }
+		wetlands = { damage = -15 toughness = -10 pursuit = -30 screen = -30 }
+	}
+	
+	counters = {
+		
+	}
+	
+	can_recruit = {
+		always = no
+	}
+
+	winter_bonus = {
+		normal_winter = { toughness = -10 screen = -10 }
+		harsh_winter = { toughness = -15 screen = -15 }
+	}
+	
+	buy_cost = { gold = 0 }
+	low_maintenance_cost = { gold = 0 }
+	high_maintenance_cost = { gold = 0 }
+	provision_cost = 7
+	
+	stack = 50
+	ai_quality = { value = @cultural_maa_extra_ai_score }
+	icon = light_chariot
+}
+
 #Chariots
 
 light_chariot = {

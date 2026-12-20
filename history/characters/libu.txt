@@ -79,7 +79,6 @@
 		add_pressed_claim = title:d_sais
 		add_pressed_claim = title:c_sais
 		add_pressed_claim = title:c_djetu
-		add_pressed_claim = title:c_thonis
 		add_pressed_claim = title:c_naukratis
 	}
 	437.4.21 = {

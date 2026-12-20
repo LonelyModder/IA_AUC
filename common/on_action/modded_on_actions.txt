@@ -2,11 +2,12 @@ on_game_start_after_lobby = {
     on_actions = {
 		#Dynasty Events
         modded_adaside_game_start
+		modded_kashid_game_start
     }
 }
 
 #Dynasty Events
-
+#Adasides
 modded_adaside_game_start = {
     effect = {
         dynasty:assyrian_adaside = {
@@ -25,6 +26,29 @@ modded_adaside_game_start = {
                     }
                     trigger_event = {
                         id = modded_dynasty_event.0001
+                    }
+                }
+            }
+        }
+    }
+}
+#Kashites
+modded_kashid_game_start = {
+    effect = {
+        dynasty:napatan_kashid = {
+            if = {
+                limit = {
+                    any_dynasty_member = {
+                        is_alive = yes
+                    }
+                }
+                
+                title:k_kush.holder = {
+                    limit = {
+                        is_alive = yes
+                    }
+                    trigger_event = {
+                        id = modded_dynasty_event.0002
                     }
                 }
             }
