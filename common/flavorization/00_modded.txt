@@ -1,0 +1,136 @@
+title_akkadian_emperor = {
+    type = character
+    gender = male
+    special = holder
+    tier = empire
+    priority = 200
+
+    cultures = {
+        akkadian
+    }
+
+    only_independent = yes
+    top_liege = no
+}
+
+title_akkadian_empress = {
+    type = character
+    gender = female
+    special = holder
+    tier = empire
+    priority = 200
+
+    cultures = {
+        akkadian
+    }
+
+    only_independent = yes
+    top_liege = no
+}
+
+title_akkadian_king = {
+    type = character
+    gender = male
+    special = holder
+    tier = kingdom
+    priority = 200
+
+    cultures = {
+        akkadian
+    }
+
+    only_independent = yes
+    top_liege = no
+}
+
+title_akkadian_queen = {
+    type = character
+    gender = female
+    special = holder
+    tier = kingdom
+    priority = 200
+
+    cultures = {
+        akkadian
+    }
+
+    only_independent = yes
+    top_liege = no
+}
+
+title_akkadian_duke = {
+    type = character
+    gender = male
+    special = holder
+    tier = duchy
+    priority = 200
+
+    cultures = {
+        akkadian
+    }
+
+    only_independent = yes
+    top_liege = no
+}
+
+#Non landed Heir
+
+prince_male_akkadian = {
+    type = character
+    gender = male
+    special = ruler_child
+    tier = kingdom
+    priority = 100
+    cultures = { akkadian }
+    top_liege = no
+}
+
+prince_female_akkadian = {
+    type = character
+    gender = female
+    special = ruler_child
+    tier = kingdom
+    priority = 100
+    cultures = { akkadian }
+    top_liege = no
+}
+
+prince_male_akkadian_empire = {
+    type = character
+    gender = male
+    special = ruler_child
+    tier = empire
+    priority = 100
+    cultures = { akkadian }
+    top_liege = no
+}
+
+prince_female_akkadian_empire = {
+    type = character
+    gender = female
+    special = ruler_child
+    tier = empire
+    priority = 100
+    cultures = { akkadian }
+    top_liege = no
+}
+
+consort_female_akkadian = {
+    type = character
+    gender = female
+    special = spouse
+    tier = kingdom
+    priority = 100
+    cultures = { akkadian }
+    top_liege = no
+}
+
+consort_male_akkadian = {
+    type = character
+    gender = male
+    special = spouse
+    tier = kingdom
+    priority = 100
+    cultures = { akkadian }
+    top_liege = no
+}

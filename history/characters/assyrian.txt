@@ -735,7 +735,7 @@
 	401.1.1 = {
 		birth = "401.1.1"
 	}
-	437.4.21 = {
+	437.4.20 = {
 		add_pressed_claim = title:k_assyria
 		add_pressed_claim = title:c_kalhu
 		set_realm_capital = title:c_kalhu
@@ -832,6 +832,7 @@
 		birth = "405.1.1"
 	}
 	437.4.21 = {
+		employer = 2000295
 		give_council_position = councillor_steward
 	}
 	#437.4.21 = {
@@ -853,6 +854,7 @@
 	}
 	437.4.21 = {
 		add_pressed_claim = title:c_abni
+		add_pressed_claim = title:c_shugab
 	}
 	#437.4.21 = {
 	#	add_character_flag = do_not_generate_starting_family
@@ -896,6 +898,27 @@
 		add_pressed_claim = title:d_bitzamani
 		add_pressed_claim = title:c_amedi
 		add_pressed_claim = title:c_faran
+	}
+	#437.4.21 = {
+	#	add_character_flag = do_not_generate_starting_family
+	#}
+	469.1.1 = {
+		death = "469.1.1"
+	}
+}
+
+2001000 = {
+	name = "Jushur"
+	dynasty = assyrian_laqe
+	religion = "ashurism_pagan"
+	culture = ashurian
+	#father = 32974
+	405.1.1 = {
+		birth = "405.1.1"
+	}
+	437.4.21 = {
+		add_pressed_claim = title:c_laqi
+		add_pressed_claim = title:c_nibarti
 	}
 	#437.4.21 = {
 	#	add_character_flag = do_not_generate_starting_family

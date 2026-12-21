@@ -12,32 +12,32 @@ kushite_holy_war_cb = {
 
 	allowed_for_character = {
 		can_use_conquest_cbs_trigger = yes
+
 		NOT = {
 			government_has_flag = government_is_landless_adventurer
 		}
-		title:k_kush.holder = {
-			exists = yes
-			OR={
-				culture=culture:napatan
-				culture=culture:kerman
-			}
-			religion=religion:kemetic_pagan
+
+		OR = {
+			culture = culture:napatan
+			culture = culture:kerman
 		}
+
+		faith = faith:kemetic_pagan
 	}
 
 	allowed_for_character_display_regardless = {
 		can_use_conquest_cbs_trigger = yes
+
 		NOT = {
 			government_has_flag = government_is_landless_adventurer
 		}
-		title:k_kush.holder = {
-			exists = yes
-			OR={
-				culture=culture:napatan
-				culture=culture:kerman
-			}
-			religion=religion:kemetic_pagan
+
+		OR = {
+			culture = culture:napatan
+			culture = culture:kerman
 		}
+
+		faith = faith:kemetic_pagan
 	}
 
 	allowed_against_character = {
@@ -54,7 +54,7 @@ kushite_holy_war_cb = {
 	ignore_effect = change_title_holder
 
 	ai_can_target_all_titles = {
-		can_use_viking_invasion_cbs_trigger = yes
+		always = yes
 	}
 	ai_score_mult = {
 		value = viking_conquest_ai_score_value
@@ -123,21 +123,6 @@ kushite_holy_war_cb = {
 	cost = {
 		piety = {
 			add = common_cb_impious_piety_cost
-			if = {
-				limit = {
-					scope:defender.faith = scope:attacker.faith
-				}
-				add = {
-					value = 100
-					desc = CB_SAME_FAITH_COST
-				}
-				add = {
-					value = 10
-					multiply = scope:attacker.realm_size
-					desc = CB_REALM_SIZE_COST
-					max = 800
-				}
-			}
 			multiply = common_cb_piety_cost_multiplier
 		}
 		prestige = {

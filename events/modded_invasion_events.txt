@@ -132,6 +132,15 @@ modded_invasion_event.0002 = { #Invasion News 1
 				}
 			}
 		}
+		OR = {
+			location.county = {
+				target_is_de_jure_liege_or_above = title:e_epersia
+			}
+
+			location.county = {
+				target_is_de_jure_liege_or_above = title:e_anatolia
+			}
+		}
 	}
 
     right_portrait = {

@@ -604,7 +604,7 @@
 2043 = {		
 	culture = sahidic
 	religion = kemetic_pagan
-	holding = none
+	holding = church_holding
 }
 
 2044 = {		

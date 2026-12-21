@@ -1,0 +1,15 @@
+﻿l_english:
+ #Male
+ title_akkadian_emperor:0 "Šar Šarrāni"
+ title_akkadian_king:0 "Šarru"
+ title_akkadian_duke:0 "Išši'akum"
+ #Female
+ title_akkadian_queen:0 "Šarratum"
+ title_akkadian_empress:0 "Šarratum"
+ #Non Landed Heir
+ prince_male_akkadian:0 "Mār Šarri"
+ prince_female_akkadian:0 "Mār Šarrati"
+ prince_male_akkadian_empire:0 "Mār Šarri"
+ prince_female_akkadian_empire:0 "Mār Šarrati"
+ consort_female_akkadian:0 "Šarratum"
+ consort_male_akkadian:0 "Royal Consort"

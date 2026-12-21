@@ -3,7 +3,7 @@ k_assyria = {
 	258.4.4 = {
 		holder = 2000294
 	}
-	437.4.21 = {
+	437.4.20 = {	#For Council in Assyria
 		holder = 2000295
 	}
 	

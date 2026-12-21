@@ -1053,6 +1053,11 @@ assyrian_belukain = {
 	culture = "ashurian"
 }
 
+assyrian_laqe = {
+	name = "dynn_Laqe"
+	culture = "ashurian"
+}
+
 #Bohairic
 
 bohairic_saite = {

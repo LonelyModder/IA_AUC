@@ -30,6 +30,14 @@ modded_dynasty_event.0002 = { #Kashites
 		character = root
 		animation = anger
 	}
+	
+	immediate = {
+		title:c_philae = {
+			title_province = {
+				save_scope_as = army_location
+			}
+		}
+	}
 
     option = {
         name = modded_dynasty_event.0002.a
@@ -50,7 +58,7 @@ modded_dynasty_event.0002 = { #Kashites
 					stacks = 6
 				}
 				
-                location = title:c_philae
+                location = scope:army_location
                 name = kushite_invasion_army
             }
         }

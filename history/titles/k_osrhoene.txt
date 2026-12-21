@@ -95,8 +95,8 @@ c_raqqa = {
 		holder = 2000293
 	}
 	437.4.21 = {
-		liege="k_assyria"
-		holder = 2000992
+		liege="d_bitadini"
+		holder = 2000999
 	}
 }
 
@@ -120,7 +120,8 @@ c_shugab = {
 		holder = 2000300
 	}
 	437.4.21 = {
-		holder = 2000295
+		liege="d_bitadini"
+		holder = 2000994
 	}
 }
 
@@ -132,7 +133,7 @@ c_abni = {
 		holder = 2000301
 	}
 	437.4.21 = {
-		liege="k_assyria"
+		liege="d_bitadini"
 		holder = 2000994
 	}
 }
@@ -250,7 +251,8 @@ c_nibarti = {
 		holder = 2000307
 	}
 	437.4.21 = {
-		holder = 2000295
+		liege="k_assyria"
+		holder = 2001000
 	}
 }
 

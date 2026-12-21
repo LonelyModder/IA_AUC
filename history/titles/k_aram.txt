@@ -513,8 +513,8 @@ c_sura = {
 		holder = 2000293
 	}
 	437.4.21 = {
-		liege="k_assyria"
-		holder = 2000992
+		liege="d_bitadini"
+		holder = 2000999
 	}
 }
 
@@ -539,7 +539,8 @@ c_laqi = {
 		holder = 2000307
 	}
 	437.4.21 = {
-		holder = 2000295
+		liege="k_assyria"
+		holder = 2001000
 	}
 }
 
