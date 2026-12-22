@@ -22,7 +22,7 @@ kushite_holy_war_cb = {
 			culture = culture:kerman
 		}
 
-		faith = faith:kemetic_pagan
+		faith.religion = religion:kemetic_religion
 	}
 
 	allowed_for_character_display_regardless = {
@@ -37,7 +37,7 @@ kushite_holy_war_cb = {
 			culture = culture:kerman
 		}
 
-		faith = faith:kemetic_pagan
+		faith.religion = religion:kemetic_religion
 	}
 
 	allowed_against_character = {

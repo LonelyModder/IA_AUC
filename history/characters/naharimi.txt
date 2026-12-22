@@ -268,3 +268,63 @@
 		death = "268.1.1"
 	}
 }
+
+2001005 = {
+	name = "Ilu-shuma"
+	dynasty = naharimi_bitsurug
+	religion = "ashurism_pagan"
+	culture = naharimi
+	#father = 32974
+	405.1.1 = {
+		birth = "405.1.1"
+	}
+	437.4.21 = {
+		add_pressed_claim = title:c_surug
+	}
+	#437.4.21 = {
+	#	add_character_flag = do_not_generate_starting_family
+	#}
+	469.1.1 = {
+		death = "469.1.1"
+	}
+}
+
+2001006 = {
+	name = "Yakmesi"
+	dynasty = naharimi_bitmamblu
+	religion = "ashurism_pagan"
+	culture = naharimi
+	#father = 32974
+	405.1.1 = {
+		birth = "405.1.1"
+	}
+	437.4.21 = {
+		add_pressed_claim = title:c_mamblu
+	}
+	#437.4.21 = {
+	#	add_character_flag = do_not_generate_starting_family
+	#}
+	469.1.1 = {
+		death = "469.1.1"
+	}
+}
+
+2001007 = {
+	name = "Eriba-Adad"
+	dynasty = naharimi_bityahiri
+	religion = "ashurism_pagan"
+	culture = naharimi
+	#father = 32974
+	405.1.1 = {
+		birth = "405.1.1"
+	}
+	437.4.21 = {
+		add_pressed_claim = title:c_izalla
+	}
+	#437.4.21 = {
+	#	add_character_flag = do_not_generate_starting_family
+	#}
+	469.1.1 = {
+		death = "469.1.1"
+	}
+}

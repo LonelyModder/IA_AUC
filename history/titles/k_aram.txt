@@ -552,7 +552,8 @@ c_terqa = {
 		holder = 2000308
 	}
 	437.4.21 = {
-		holder = 2000295
+		liege="k_assyria"
+		holder = 2001001
 	}
 }
 
@@ -564,7 +565,8 @@ c_khindanu = {
 		holder = 2000309
 	}
 	437.4.21 = {
-		holder = 2000295
+		liege="k_assyria"
+		holder = 2001002
 	}
 }
 

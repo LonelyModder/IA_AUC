@@ -126,7 +126,7 @@ c_ibal = {
 		holder = 2000973
 	}
 	437.4.21 = {
-		liege="k_assyria"
+		liege="d_niniveh"
 		holder = 2000974
 	}
 }
@@ -154,7 +154,7 @@ c_liwwir = {
 		holder = 2000983
 	}
 	437.4.21 = {
-		liege="k_assyria"
+		liege="d_niniveh"
 		holder = 2000984
 	}
 }
@@ -224,8 +224,16 @@ c_sidqum = {
 		holder = 2000971
 	}
 	437.4.21 = {
-		liege="k_assyria"
+		liege="d_niniveh"
 		holder = 2000972
+	}
+}
+
+d_niniveh = {
+	
+	437.4.21 = {
+		liege="k_assyria"
+		holder = 2000315
 	}
 }
 

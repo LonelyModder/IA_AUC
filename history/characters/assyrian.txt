@@ -317,6 +317,7 @@
 	}
 	437.4.21 = {
 		add_pressed_claim = title:c_durkatlimmu
+		add_pressed_claim = title:c_surur
 	}
 	437.4.21 = {
 		add_character_flag = do_not_generate_starting_family
@@ -788,6 +789,7 @@
 	}
 	437.4.21 = {
 		add_pressed_claim = title:k_assyria
+		add_pressed_claim = title:d_niniveh
 		add_pressed_claim = title:c_niniveh
 	}
 	437.4.21 = {
@@ -833,7 +835,9 @@
 	}
 	437.4.21 = {
 		employer = 2000295
-		give_council_position = councillor_steward
+		effect = {
+			give_council_position = councillor_steward
+		}
 	}
 	#437.4.21 = {
 	#	add_character_flag = do_not_generate_starting_family
@@ -919,6 +923,92 @@
 	437.4.21 = {
 		add_pressed_claim = title:c_laqi
 		add_pressed_claim = title:c_nibarti
+	}
+	#437.4.21 = {
+	#	add_character_flag = do_not_generate_starting_family
+	#}
+	469.1.1 = {
+		death = "469.1.1"
+	}
+}
+
+2001001 = {
+	name = "Ipqi-Ishtar"
+	dynasty = assyrian_terqid
+	religion = "ashurism_pagan"
+	culture = ashurian
+	#father = 32974
+	405.1.1 = {
+		birth = "405.1.1"
+	}
+	437.4.21 = {
+		add_pressed_claim = title:c_terqa
+		add_pressed_claim = title:c_hennasayr
+	}
+	#437.4.21 = {
+	#	add_character_flag = do_not_generate_starting_family
+	#}
+	469.1.1 = {
+		death = "469.1.1"
+	}
+}
+
+2001002 = {
+	name = "Apiashal"
+	dynasty = assyrian_khindanid
+	religion = "ashurism_pagan"
+	culture = ashurian
+	#father = 32974
+	405.1.1 = {
+		birth = "405.1.1"
+	}
+	437.4.21 = {
+		add_pressed_claim = title:c_khindanu
+		add_pressed_claim = title:c_qila
+	}
+	#437.4.21 = {
+	#	add_character_flag = do_not_generate_starting_family
+	#}
+	469.1.1 = {
+		death = "469.1.1"
+	}
+}
+
+2001003 = {
+	name = "Nangishlishma"
+	dynasty = assyrian_nisabid
+	religion = "ashurism_pagan"
+	culture = ashurian
+	#father = 32974
+	405.1.1 = {
+		birth = "405.1.1"
+	}
+	437.4.21 = {
+		add_pressed_claim = title:d_nisibina
+		add_pressed_claim = title:c_nisibin
+		add_pressed_claim = title:c_garnikannu
+		add_pressed_claim = title:c_raqamatu
+	}
+	#437.4.21 = {
+	#	add_character_flag = do_not_generate_starting_family
+	#}
+	469.1.1 = {
+		death = "469.1.1"
+	}
+}
+
+2001004 = {
+	name = "Libaya"
+	dynasty = assyrian_kharranid
+	religion = "ashurism_pagan"
+	culture = ashurian
+	#father = 32974
+	405.1.1 = {
+		birth = "405.1.1"
+	}
+	437.4.21 = {
+		add_pressed_claim = title:c_harran
+		add_pressed_claim = title:c_resaina
 	}
 	#437.4.21 = {
 	#	add_character_flag = do_not_generate_starting_family

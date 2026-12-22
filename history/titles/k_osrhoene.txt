@@ -83,7 +83,8 @@ c_surur = {
 		holder = 2000298
 	}
 	437.4.21 = {
-		holder = 2000295
+		liege="k_assyria"
+		holder = 2000964
 	}
 }
 
@@ -108,7 +109,8 @@ c_immerinu = {
 		holder = 2000299
 	}
 	437.4.21 = {
-		holder = 2000295
+		liege="d_bitadini"
+		holder = 2000999
 	}
 }
 
@@ -146,7 +148,8 @@ c_harran = {
 		holder = 2000302
 	}
 	437.4.21 = {
-		holder = 2000295
+		liege="k_assyria"
+		holder = 2001004
 	}
 }
 
@@ -158,7 +161,8 @@ c_resaina = {
 		holder = 2000302
 	}
 	437.4.21 = {
-		holder = 2000295
+		liege="k_assyria"
+		holder = 2001004
 	}
 }
 
@@ -167,7 +171,10 @@ d_nisibina = {
 	258.4.4 = {
 		holder = 2000303
 	}
-	
+	437.4.21 = {
+		liege="k_assyria"
+		holder = 2001003
+	}
 }
 
 c_nisibin = {
@@ -178,7 +185,7 @@ c_nisibin = {
 		holder = 2000303
 	}
 	437.4.21 = {
-		holder = 2000295
+		holder = 2001003
 	}
 }
 
@@ -190,7 +197,7 @@ c_garnikannu = {
 		holder = 2000303
 	}
 	437.4.21 = {
-		holder = 2000295
+		holder = 2001003
 	}
 }
 
@@ -203,7 +210,7 @@ c_raqamatu = {
 		holder = 2000310
 	}
 	437.4.21 = {
-		holder = 2000295
+		holder = 2001003
 	}
 }
 
@@ -215,7 +222,8 @@ c_izalla = {
 		holder = 2000304
 	}
 	437.4.21 = {
-		holder = 2000295
+		liege="k_assyria"
+		holder = 2001007
 	}
 }
 
@@ -227,7 +235,8 @@ c_piratlu = {
 		holder = 2000305
 	}
 	437.4.21 = {
-		holder = 2000295
+		liege="d_bitadini"
+		holder = 2000999
 	}
 }
 
@@ -239,7 +248,8 @@ c_mamblu = {
 		holder = 2000306
 	}
 	437.4.21 = {
-		holder = 2000295
+		liege="k_assyria"
+		holder = 2001006
 	}
 }
 
@@ -264,7 +274,8 @@ c_hennasayr = {
 		holder = 2000308
 	}
 	437.4.21 = {
-		holder = 2000295
+		liege="k_assyria"
+		holder = 2001001
 	}
 }
 
@@ -276,7 +287,8 @@ c_qila = {
 		holder = 2000309
 	}
 	437.4.21 = {
-		holder = 2000295
+		liege="k_assyria"
+		holder = 2001002
 	}
 }
 
@@ -408,6 +420,7 @@ c_surug = {
 		holder = 2000312
 	}
 	437.4.21 = {
-		holder = 2000295
+		liege="k_assyria"
+		holder = 2001005
 	}
 }

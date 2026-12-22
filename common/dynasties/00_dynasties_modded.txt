@@ -1058,6 +1058,26 @@ assyrian_laqe = {
 	culture = "ashurian"
 }
 
+assyrian_terqid = {
+	name = "dynn_Terqid"
+	culture = "ashurian"
+}
+
+assyrian_khindanid = {
+	name = "dynn_Khindanid"
+	culture = "ashurian"
+}
+
+assyrian_nisabid = {
+	name = "dynn_Nisabid"
+	culture = "ashurian"
+}
+
+assyrian_kharranid = {
+	name = "dynn_Kharranid"
+	culture = "ashurian"
+}
+
 #Bohairic
 
 bohairic_saite = {

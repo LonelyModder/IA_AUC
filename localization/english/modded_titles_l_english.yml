@@ -1,4 +1,5 @@
 ﻿l_english:
+ #Akkadian
  #Male
  title_akkadian_emperor:0 "Šar Šarrāni"
  title_akkadian_king:0 "Šarru"
@@ -13,3 +14,6 @@
  prince_female_akkadian_empire:0 "Mār Šarrati"
  consort_female_akkadian:0 "Šarratum"
  consort_male_akkadian:0 "Royal Consort"
+ #Egyptian
+ duke_theocracy_male_kemetic_pagan:0 "High Priest"
+ duke_theocracy_female_kemetic_pagan:0 "High Priestess"

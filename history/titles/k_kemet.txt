@@ -386,9 +386,11 @@ c_waset = {
 	258.4.4 = {
 		liege="k_22nddynasty"
 		holder = 2000156
+		government = theocracy_government
 	}
 	437.4.21 = {
 		holder = 2000161
+		government = theocracy_government
 	}	
 }
 
