@@ -3,11 +3,11 @@
 	dynasty = babylonian_marbitid
 	religion = "ashurism_pagan"
 	culture = babylonian
-	#father = 32974
+	father = 2001009
 	221.1.1 = {
 		birth = "221.1.1"
 	}
-	258.4.4 = {
+	251.4.4 = {
 		add_pressed_claim = title:k_babylonia
 		add_pressed_claim = title:c_babylon
 	}
@@ -16,6 +16,70 @@
 	}
 	268.1.1 = {
 		death = "268.1.1"
+	}
+}
+
+2001008 = {
+	name = "Rimut-ili"
+	dynasty = babylonian_marbitid
+	religion = "ashurism_pagan"
+	culture = babylonian
+	father = 2001009
+	221.1.1 = {
+		birth = "221.1.1"
+	}
+	251.4.4 = {
+		add_pressed_claim = title:k_babylonia
+		employer = 2000318
+		effect = {
+			give_council_position = councillor_court_chaplain
+		}
+	}
+	258.4.4 = {
+		add_character_flag = do_not_generate_starting_family
+	}
+	268.1.1 = {
+		death = "268.1.1"
+	}
+}
+
+2001009 = {
+	name = "Nabu-mukin-apli"
+	dynasty = babylonian_marbitid
+	religion = "ashurism_pagan"
+	culture = babylonian
+	#father = 32974
+	190.1.1 = {
+		birth = "190.1.1"
+	}
+	190.1.1 = {
+		add_pressed_claim = title:k_babylonia
+	}
+	190.1.1 = {
+		add_character_flag = do_not_generate_starting_family
+	}
+	251.4.4 = {
+		death = "251.4.4"
+	}
+}
+
+2001010 = {
+	name = "Ninurta-kudurri-usur"
+	dynasty = babylonian_marbitid
+	religion = "ashurism_pagan"
+	culture = babylonian
+	father = 2001009
+	225.1.1 = {
+		birth = "225.1.1"
+	}
+	251.1.1 = {
+		add_pressed_claim = title:k_babylonia
+	}
+	258.4.4 = {
+		add_character_flag = do_not_generate_starting_family
+	}
+	251.4.4 = {
+		death = "251.4.4"
 	}
 }
 
@@ -187,5 +251,28 @@
 	}
 	469.1.1 = {
 		death = "469.1.1"
+	}
+}
+
+2001011 = {
+	name = "Nanum"
+	dynasty = babylonian_girsid
+	religion = "ashurism_pagan"
+	culture = babylonian
+	father = 2001009
+	225.1.1 = {
+		birth = "225.1.1"
+	}
+	251.1.1 = {
+		add_pressed_claim = title:d_lagash
+		add_pressed_claim = title:c_girsu
+		add_pressed_claim = title:c_lagash
+		add_pressed_claim = title:c_durathara
+	}
+	258.4.4 = {
+		add_character_flag = do_not_generate_starting_family
+	}
+	261.4.4 = {
+		death = "261.4.4"
 	}
 }

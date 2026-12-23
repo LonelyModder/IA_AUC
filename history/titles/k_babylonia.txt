@@ -53,6 +53,10 @@ c_kish = {
 
 d_lagash = {
 	
+	258.4.4 = {
+		liege="k_babylonia"
+		holder = 2001011
+	}
 	437.4.21 = {
 		holder = 2000340
 	}
@@ -63,7 +67,8 @@ c_girsu = {
 	437.4.21 = { change_development_level = 25 }
 	
 	258.4.4 = {
-		holder = 2000318
+		liege="k_babylonia"
+		holder = 2001011
 	}
 	437.4.21 = {
 		holder = 2000340
@@ -75,7 +80,8 @@ c_lagash = {
 	437.4.21 = { change_development_level = 25 }
 	
 	258.4.4 = {
-		holder = 2000318
+		liege="k_babylonia"
+		holder = 2001011
 	}
 	437.4.21 = {
 		holder = 2000340
@@ -87,7 +93,8 @@ c_durathara = {
 	437.4.21 = { change_development_level = 25 }
 	
 	258.4.4 = {
-		holder = 2000318
+		liege="k_babylonia"
+		holder = 2001011
 	}
 	437.4.21 = {
 		holder = 2000340

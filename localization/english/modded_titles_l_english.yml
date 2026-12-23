@@ -15,5 +15,9 @@
  consort_female_akkadian:0 "Šarratum"
  consort_male_akkadian:0 "Royal Consort"
  #Egyptian
+ title_kemetic_emperor:0 "Pharoh"
+ title_kemetic_king:0 "Pharoh"
+ title_kemetic_duke:0 "Nomarch"
+ #Religious
  duke_theocracy_male_kemetic_pagan:0 "High Priest"
  duke_theocracy_female_kemetic_pagan:0 "High Priestess"

@@ -5,9 +5,7 @@ title_akkadian_emperor = {
     tier = empire
     priority = 200
 
-    cultures = {
-        akkadian
-    }
+    name_lists = { name_list_akkadian }
 
     only_independent = yes
     top_liege = no
@@ -20,9 +18,7 @@ title_akkadian_empress = {
     tier = empire
     priority = 200
 
-    cultures = {
-        akkadian
-    }
+    name_lists = { name_list_akkadian }
 
     only_independent = yes
     top_liege = no
@@ -35,9 +31,7 @@ title_akkadian_king = {
     tier = kingdom
     priority = 200
 
-    cultures = {
-        akkadian
-    }
+    name_lists = { name_list_akkadian }
 
     only_independent = yes
     top_liege = no
@@ -50,9 +44,7 @@ title_akkadian_queen = {
     tier = kingdom
     priority = 200
 
-    cultures = {
-        akkadian
-    }
+    name_lists = { name_list_akkadian }
 
     only_independent = yes
     top_liege = no
@@ -65,11 +57,9 @@ title_akkadian_duke = {
     tier = duchy
     priority = 200
 
-    cultures = {
-        akkadian
-    }
+    name_lists = { name_list_akkadian }
 
-    only_independent = yes
+    only_independent = no
     top_liege = no
 }
 
@@ -81,7 +71,7 @@ prince_male_akkadian = {
     special = ruler_child
     tier = kingdom
     priority = 100
-    cultures = { akkadian }
+    cultures = { name_list_akkadian }
     top_liege = no
 }
 
@@ -91,7 +81,7 @@ prince_female_akkadian = {
     special = ruler_child
     tier = kingdom
     priority = 100
-    cultures = { akkadian }
+    cultures = { name_list_akkadian }
     top_liege = no
 }
 
@@ -101,7 +91,7 @@ prince_male_akkadian_empire = {
     special = ruler_child
     tier = empire
     priority = 100
-    cultures = { akkadian }
+    cultures = { name_list_akkadian }
     top_liege = no
 }
 
@@ -111,7 +101,7 @@ prince_female_akkadian_empire = {
     special = ruler_child
     tier = empire
     priority = 100
-    cultures = { akkadian }
+    cultures = { name_list_akkadian }
     top_liege = no
 }
 
@@ -121,7 +111,7 @@ consort_female_akkadian = {
     special = spouse
     tier = kingdom
     priority = 100
-    cultures = { akkadian }
+    cultures = { name_list_akkadian }
     top_liege = no
 }
 
@@ -131,6 +121,47 @@ consort_male_akkadian = {
     special = spouse
     tier = kingdom
     priority = 100
-    cultures = { akkadian }
+    cultures = { name_list_akkadian }
+    top_liege = no
+}
+
+#Kemetic
+
+title_kemetic_emperor = {
+    type = character
+    gender = male
+    special = holder
+    tier = empire
+    priority = 200
+
+    name_lists = { name_list_kemetic }
+
+    only_independent = yes
+    top_liege = no
+}
+
+title_kemetic_king = {
+    type = character
+    gender = male
+    special = holder
+    tier = kingdom
+    priority = 200
+
+    name_lists = { name_list_kemetic }
+
+    only_independent = yes
+    top_liege = no
+}
+
+title_kemetic_duke = {
+    type = character
+    gender = male
+    special = holder
+    tier = duchy
+    priority = 200
+
+    name_lists = { name_list_kemetic }
+
+    only_independent = no
     top_liege = no
 }

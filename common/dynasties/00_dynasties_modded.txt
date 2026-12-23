@@ -1256,6 +1256,11 @@ babylonian_eribasin = {
 	culture = "babylonian"
 }
 
+babylonian_girsid = {
+	name = "dynn_Girsid"
+	culture = "babylonian"
+}
+
 #Chaldean
 
 chaldean_bitdakkuri = {
