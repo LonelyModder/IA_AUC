@@ -18,11 +18,11 @@ kushite_holy_war_cb = {
 		}
 
 		OR = {
-			culture = culture:napatan
-			culture = culture:kerman
+			scope:attacker.culture = culture:napatan
+			scope:attacker.culture = culture:kerman
 		}
-
-		faith.religion = religion:kemetic_religion
+		
+		scope:attacker.faith = faith:kemetic_pagan
 	}
 
 	allowed_for_character_display_regardless = {
@@ -33,11 +33,11 @@ kushite_holy_war_cb = {
 		}
 
 		OR = {
-			culture = culture:napatan
-			culture = culture:kerman
+			scope:attacker.culture = culture:napatan
+			scope:attacker.culture = culture:kerman
 		}
 
-		faith.religion = religion:kemetic_religion
+		scope:attacker.faith = faith:kemetic_pagan
 	}
 
 	allowed_against_character = {

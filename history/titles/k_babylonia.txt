@@ -118,7 +118,8 @@ c_eshnunna = {
 	437.4.21 = { change_development_level = 20 }
 	
 	258.4.4 = {
-		holder = 2000318
+		liege="k_babylonia"
+		holder = 2001012
 	}
 	437.4.21 = {
 		holder = 2000342

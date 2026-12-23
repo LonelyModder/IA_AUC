@@ -276,3 +276,24 @@
 		death = "261.4.4"
 	}
 }
+
+2001012 = {
+	name = "Enlil-nsir"
+	dynasty = babylonian_eshnid
+	religion = "ashurism_pagan"
+	culture = babylonian
+	father = 2001009
+	225.1.1 = {
+		birth = "225.1.1"
+	}
+	251.1.1 = {
+		add_pressed_claim = title:c_eshnunna
+		add_pressed_claim = title:c_halman
+	}
+	258.4.4 = {
+		add_character_flag = do_not_generate_starting_family
+	}
+	261.4.4 = {
+		death = "261.4.4"
+	}
+}
