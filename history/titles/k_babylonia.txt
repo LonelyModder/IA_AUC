@@ -143,7 +143,8 @@ c_uruk = {
 	437.4.21 = { change_development_level = 25 }
 	
 	258.4.4 = {
-		holder = 2000318
+		liege="k_babylonia"
+		holder = 2001013
 	}
 	437.4.21 = {
 		holder = 2000341
@@ -167,7 +168,8 @@ c_isin = {
 	437.4.21 = { change_development_level = 25 }
 	
 	258.4.4 = {
-		holder = 2000318
+		liege="k_babylonia"
+		holder = 2001014
 	}
 	437.4.21 = {
 		holder = 2000350

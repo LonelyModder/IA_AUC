@@ -1266,6 +1266,16 @@ babylonian_eshnid = {
 	culture = "babylonian"
 }
 
+babylonian_nabuahhe = {
+	name = "dynn_Nabuahhe"
+	culture = "babylonian"
+}
+
+babylonian_isinid = {
+	name = "dynn_Isinid"
+	culture = "babylonian"
+}
+
 #Chaldean
 
 chaldean_bitdakkuri = {

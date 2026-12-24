@@ -35,3 +35,19 @@ k_assyria = {
 		}
 	}
 }
+
+k_kush = {
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_horus.dds"
+		color1 = "gold"
+		color2 = "gold"
+		instance={
+			position={ 0.500000 0.450000 }
+			scale={ 0.8 0.8 }
+			depth=1.010000
+		}
+	}
+}
