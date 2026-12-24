@@ -21,3 +21,6 @@
  #Religious
  duke_theocracy_male_kemetic_pagan:0 "High Priest"
  duke_theocracy_female_kemetic_pagan:0 "High Priestess"
+ #Greek
+ title_greek_emperor:0 "Basileus"
+ title_greek_king:0 "Basileus"

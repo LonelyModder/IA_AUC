@@ -12,7 +12,7 @@ c_chebbat = {
 
 k_babylonia = {
 	
-	258.4.4 = {
+	251.1.1 = {
 		holder = 2000318
 	}
 	437.4.21 = {
@@ -31,7 +31,7 @@ c_babylon = {
 	258.4.4 = {	change_development_level = 20 }
 	437.4.21 = { change_development_level = 25 }
 	
-	258.4.4 = {
+	251.1.1 = {
 		holder = 2000318
 	}
 	437.4.21 = {
@@ -58,6 +58,7 @@ d_lagash = {
 		holder = 2001011
 	}
 	437.4.21 = {
+		liege=none
 		holder = 2000340
 	}
 }
@@ -147,6 +148,7 @@ c_uruk = {
 		holder = 2001013
 	}
 	437.4.21 = {
+	liege=none
 		holder = 2000341
 	}
 }
@@ -172,6 +174,7 @@ c_isin = {
 		holder = 2001014
 	}
 	437.4.21 = {
+		liege=none
 		holder = 2000350
 	}
 }
@@ -277,9 +280,11 @@ c_larak = {
 	437.4.21 = { change_development_level = 25 }
 	
 	258.4.4 = {
-		holder = 2000318
+		liege="k_babylonia"
+		holder = 2001015
 	}
 	437.4.21 = {
+		liege=none
 		holder = 2000344
 	}
 }
@@ -289,9 +294,11 @@ c_umma = {
 	437.4.21 = { change_development_level = 25 }
 	
 	258.4.4 = {
-		holder = 2000318
+		liege="k_babylonia"
+		holder = 2001016
 	}
 	437.4.21 = {
+		liege=none
 		holder = 2000345
 	}
 }
@@ -301,9 +308,11 @@ c_larsa = {
 	437.4.21 = { change_development_level = 25 }
 	
 	258.4.4 = {
-		holder = 2000318
+		liege="k_babylonia"
+		holder = 2001017
 	}
 	437.4.21 = {
+		liege=none
 		holder = 2000345
 	}
 }

@@ -11,7 +11,7 @@ kushite_holy_war_cb = {
 	defender_score_from_battles_scale = 150
 
 	allowed_for_character = {
-		can_use_conquest_cbs_trigger = yes
+		#can_use_conquest_cbs_trigger = yes
 
 		NOT = {
 			government_has_flag = government_is_landless_adventurer
@@ -26,7 +26,7 @@ kushite_holy_war_cb = {
 	}
 
 	allowed_for_character_display_regardless = {
-		can_use_conquest_cbs_trigger = yes
+		#can_use_conquest_cbs_trigger = yes
 
 		NOT = {
 			government_has_flag = government_is_landless_adventurer
@@ -434,8 +434,8 @@ kushite_holy_war_cb = {
 	attacker_allies_inherit = yes
 	defender_allies_inherit = yes
 
-	#war_name = "CONQUEST_WAR_NAME"
-	#war_name_base = "CONQUEST_WAR_NAME_BASE"
+	war_name = "CONQUEST_WAR_NAME"
+	war_name_base = "CONQUEST_WAR_NAME_BASE"
 	#cb_name = "CONQUEST_DUCHY_CB_NAME"
 
 	interface_priority = 79

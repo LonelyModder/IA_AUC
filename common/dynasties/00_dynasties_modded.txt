@@ -1216,6 +1216,21 @@ babylonian_marbitid = {
 	culture = "babylonian"
 }
 
+babylonian_larkid = {
+	name = "dynn_Larkid"
+	culture = "babylonian"
+}
+
+babylonian_harsid = {
+	name = "dynn_Harsid"
+	culture = "babylonian"
+}
+
+babylonian_ekurid = {
+	name = "dynn_Ekurid"
+	culture = "babylonian"
+}
+
 babylonian_jushursin = {
 	name = "dynn_JushurSin"
 	culture = "babylonian"

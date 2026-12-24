@@ -7,7 +7,7 @@
 	221.1.1 = {
 		birth = "221.1.1"
 	}
-	251.4.4 = {
+	251.1.1 = {
 		add_pressed_claim = title:k_babylonia
 		add_pressed_claim = title:c_babylon
 	}
@@ -25,10 +25,15 @@
 	religion = "ashurism_pagan"
 	culture = babylonian
 	father = 2001009
+	martial = 4
+	diplomacy = 7
+	intrigue = 3
+	stewardship = 8
+	learning = 12
 	221.1.1 = {
 		birth = "221.1.1"
 	}
-	251.4.4 = {
+	258.4.4 = {
 		add_pressed_claim = title:k_babylonia
 		employer = 2000318
 		effect = {
@@ -75,7 +80,7 @@
 	251.1.1 = {
 		add_pressed_claim = title:k_babylonia
 	}
-	258.4.4 = {
+	250.4.4 = {
 		add_character_flag = do_not_generate_starting_family
 	}
 	251.4.4 = {
@@ -259,7 +264,7 @@
 	dynasty = babylonian_girsid
 	religion = "ashurism_pagan"
 	culture = babylonian
-	father = 2001009
+	#father = 2001009
 	225.1.1 = {
 		birth = "225.1.1"
 	}
@@ -282,7 +287,7 @@
 	dynasty = babylonian_eshnid
 	religion = "ashurism_pagan"
 	culture = babylonian
-	father = 2001009
+	#father = 2001009
 	225.1.1 = {
 		birth = "225.1.1"
 	}
@@ -303,7 +308,7 @@
 	dynasty = babylonian_nabuahhe
 	religion = "ashurism_pagan"
 	culture = babylonian
-	father = 2001009
+	#father = 2001009
 	225.1.1 = {
 		birth = "225.1.1"
 	}
@@ -323,12 +328,72 @@
 	dynasty = babylonian_isinid
 	religion = "ashurism_pagan"
 	culture = babylonian
-	father = 2001009
+	#father = 2001009
 	225.1.1 = {
 		birth = "225.1.1"
 	}
 	251.1.1 = {
 		add_pressed_claim = title:c_isin
+	}
+	258.4.4 = {
+		add_character_flag = do_not_generate_starting_family
+	}
+	261.4.4 = {
+		death = "261.4.4"
+	}
+}
+
+2001015 = {
+	name = "Anba"
+	dynasty = babylonian_larkid
+	religion = "ashurism_pagan"
+	culture = babylonian
+	#father = 2001009
+	225.1.1 = {
+		birth = "225.1.1"
+	}
+	251.1.1 = {
+		add_pressed_claim = title:c_larak
+	}
+	258.4.4 = {
+		add_character_flag = do_not_generate_starting_family
+	}
+	261.4.4 = {
+		death = "261.4.4"
+	}
+}
+
+2001016 = {
+	name = "Harsu"
+	dynasty = babylonian_harsid
+	religion = "ashurism_pagan"
+	culture = babylonian
+	#father = 2001009
+	225.1.1 = {
+		birth = "225.1.1"
+	}
+	251.1.1 = {
+		add_pressed_claim = title:c_umma
+	}
+	258.4.4 = {
+		add_character_flag = do_not_generate_starting_family
+	}
+	261.4.4 = {
+		death = "261.4.4"
+	}
+}
+
+2001017 = {
+	name = "Asharid-apal-Ekur"
+	dynasty = babylonian_ekurid
+	religion = "ashurism_pagan"
+	culture = babylonian
+	#father = 2001009
+	225.1.1 = {
+		birth = "225.1.1"
+	}
+	251.1.1 = {
+		add_pressed_claim = title:c_larsa
 	}
 	258.4.4 = {
 		add_character_flag = do_not_generate_starting_family

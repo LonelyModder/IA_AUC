@@ -165,3 +165,31 @@ title_kemetic_duke = {
     only_independent = no
     top_liege = no
 }
+
+#Greek
+
+title_greek_emperor = {
+    type = character
+    gender = male
+    special = holder
+    tier = empire
+    priority = 200
+
+    name_lists = { name_list_greek }
+
+    only_independent = yes
+    top_liege = no
+}
+
+title_greek_king = {
+    type = character
+    gender = male
+    special = holder
+    tier = kingdom
+    priority = 200
+
+    name_lists = { name_list_greek }
+
+    only_independent = yes
+    top_liege = no
+}

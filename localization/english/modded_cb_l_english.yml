@@ -1,3 +1,4 @@
 ﻿l_english:
- kushite_holy_war_cb:0 "Kushite Holy War for the Duchy of [target.GetName]"
- kushite_holy_war_cb_desc:0 "We shall wage war to bring this land under the protection of our gods."
+ kushite_holy_war_cb:0 "Kushite Conquest"
+ CONQUEST_WAR_NAME:0 "Kushite Conquest for [TITLE.GetName]"
+ CONQUEST_WAR_NAME_BASE:0 "Kushite Conquest"
