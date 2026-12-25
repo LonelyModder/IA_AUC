@@ -36,9 +36,7 @@
 	258.4.4 = {
 		add_pressed_claim = title:k_babylonia
 		employer = 2000318
-		effect = {
-			give_council_position = councillor_court_chaplain
-		}
+		give_council_position = councillor_court_chaplain
 	}
 	258.4.4 = {
 		add_character_flag = do_not_generate_starting_family
@@ -398,6 +396,66 @@
 	258.4.4 = {
 		add_character_flag = do_not_generate_starting_family
 	}
+	261.4.4 = {
+		death = "261.4.4"
+	}
+}
+
+2001018 = {
+	name = "Sin-nami"
+	dynasty = babylonian_derdid
+	religion = "ashurism_pagan"
+	culture = babylonian
+	#father = 2001009
+	225.1.1 = {
+		birth = "225.1.1"
+	}
+	251.1.1 = {
+		add_pressed_claim = title:c_deru
+	}
+	#258.4.4 = {
+	#	add_character_flag = do_not_generate_starting_family
+	#}
+	261.4.4 = {
+		death = "261.4.4"
+	}
+}
+
+2001019 = {
+	name = "Balih"
+	dynasty = babylonian_duraddu
+	religion = "ashurism_pagan"
+	culture = babylonian
+	#father = 2001009
+	225.1.1 = {
+		birth = "225.1.1"
+	}
+	251.1.1 = {
+		add_pressed_claim = title:c_ur
+	}
+	#258.4.4 = {
+	#	add_character_flag = do_not_generate_starting_family
+	#}
+	261.4.4 = {
+		death = "261.4.4"
+	}
+}
+
+2001020 = {
+	name = "Ikunum"
+	dynasty = babylonian_ikunid
+	religion = "ashurism_pagan"
+	culture = babylonian
+	#father = 2001009
+	225.1.1 = {
+		birth = "225.1.1"
+	}
+	251.1.1 = {
+		add_pressed_claim = title:c_ur
+	}
+	#258.4.4 = {
+	#	add_character_flag = do_not_generate_starting_family
+	#}
 	261.4.4 = {
 		death = "261.4.4"
 	}

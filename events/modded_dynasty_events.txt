@@ -46,21 +46,5 @@ modded_dynasty_event.0002 = { #Kashites
 			add_dynasty_perk = warfare_legacy_1
 		}
 		
-		title:k_kush.holder = {
-            spawn_army = {
-                men_at_arms = {
-					type = special_nubian_archers
-					stacks = 12
-				}
-
-                men_at_arms = {
-					type = special_nubian_light_chariot
-					stacks = 6
-				}
-				
-                location = scope:army_location
-                name = kushite_invasion_army
-            }
-        }
     }
 }

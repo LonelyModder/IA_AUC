@@ -38,3 +38,63 @@
 		death = "469.1.1"
 	}
 }
+
+2001021 = {
+	name = "Hurbazum"
+	dynasty = kardunite_akiyamulliltu 
+	religion = "ashurism_pagan"
+	culture = kardunite
+	#father = 2000314
+	225.1.1 = {
+		birth = "225.1.1"
+	}
+	251.1.1 = {
+		add_pressed_claim = title:c_durkurigalzu
+	}
+	#258.4.4 = {
+	#	add_character_flag = do_not_generate_starting_family
+	#}
+	261.4.4 = {
+		death = "261.4.4"
+	}
+}
+
+2001022 = {
+	name = "Zababa-shuma-iddin"
+	dynasty = kardunite_suhlamubau
+	religion = "ashurism_pagan"
+	culture = kardunite
+	#father = 2000314
+	225.1.1 = {
+		birth = "225.1.1"
+	}
+	251.1.1 = {
+		add_pressed_claim = title:c_halman
+	}
+	#258.4.4 = {
+	#	add_character_flag = do_not_generate_starting_family
+	#}
+	261.4.4 = {
+		death = "261.4.4"
+	}
+}
+
+2001023 = {
+	name = "Kadashman-Harbe"
+	dynasty = kardunite_suhlamuinzak  
+	religion = "ashurism_pagan"
+	culture = kardunite
+	#father = 2000314
+	225.1.1 = {
+		birth = "225.1.1"
+	}
+	251.1.1 = {
+		add_pressed_claim = title:c_nippur
+	}
+	#258.4.4 = {
+	#	add_character_flag = do_not_generate_starting_family
+	#}
+	261.4.4 = {
+		death = "261.4.4"
+	}
+}

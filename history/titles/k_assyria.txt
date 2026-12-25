@@ -9,6 +9,17 @@ k_assyria = {
 	
 }
 
+d_bitadini = {
+	
+	258.4.4 = {
+		holder = 2000293
+	}
+	437.4.21 = {
+		liege="k_assyria"
+		holder = 2000992
+	}
+}
+
 c_ashur = {
 	258.4.4 = {	change_development_level = 30 }
 	437.4.21 = { change_development_level = 35 }

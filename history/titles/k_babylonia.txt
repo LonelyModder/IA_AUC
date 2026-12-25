@@ -132,9 +132,11 @@ c_halman = {
 	437.4.21 = { change_development_level = 20 }
 	
 	258.4.4 = {
-		holder = 2000318
+		liege="k_babylonia"
+		holder = 2001022
 	}
 	437.4.21 = {
+		liege=none
 		holder = 2000342
 	}
 }
@@ -196,9 +198,11 @@ c_deru = {
 	437.4.21 = { change_development_level = 25 }
 	
 	258.4.4 = {
-		holder = 2000318
+		liege="k_babylonia"
+		holder = 2001018
 	}
 	437.4.21 = {
+		liege=none
 		holder = 2000343
 	}
 }
@@ -220,9 +224,11 @@ c_nippur = {
 	437.4.21 = { change_development_level = 25 }
 	
 	258.4.4 = {
-		holder = 2000318
+		liege="k_babylonia"
+		holder = 2001023
 	}
 	437.4.21 = {
+		liege=none
 		holder = 2000351
 	}
 }
@@ -244,9 +250,11 @@ c_upi = {
 	437.4.21 = { change_development_level = 25 }
 	
 	258.4.4 = {
-		holder = 2000318
+		liege="k_babylonia"
+		holder = 2001020
 	}
 	437.4.21 = {
+		liege=none
 		holder = 2000342
 	}
 }
@@ -322,9 +330,11 @@ c_ur = {
 	437.4.21 = { change_development_level = 25 }
 	
 	258.4.4 = {
-		holder = 2000318
+		liege="k_babylonia"
+		holder = 2001019
 	}
 	437.4.21 = {
+		liege=none
 		holder = 2000346
 	}
 }
@@ -414,9 +424,11 @@ c_durkurigalzu = {
 	437.4.21 = { change_development_level = 20 }
 	
 	258.4.4 = {
-		holder = 2000318
+		liege="k_babylonia"
+		holder = 2001021
 	}
 	437.4.21 = {
+		liege=none
 		holder = 2000339
 	}
 }

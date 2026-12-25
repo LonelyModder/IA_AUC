@@ -9,6 +9,17 @@ d_bitzamani = {
 	}
 }
 
+d_bitadini = {
+	
+	258.4.4 = {
+		holder = 2000293
+	}
+	437.4.21 = {
+		liege="k_assyria"
+		holder = 2000992
+	}
+}
+
 c_amedi = {
 	258.4.4 = {	change_development_level = 10 }
 	437.4.21 = { change_development_level = 20 }
@@ -109,8 +120,8 @@ c_immerinu = {
 		holder = 2000299
 	}
 	437.4.21 = {
-		liege="d_bitadini"
-		holder = 2000999
+		liege="k_assyria"
+		holder = 2000992
 	}
 }
 
@@ -235,8 +246,8 @@ c_piratlu = {
 		holder = 2000305
 	}
 	437.4.21 = {
-		liege="d_bitadini"
-		holder = 2000999
+		liege="k_assyria"
+		holder = 2000992
 	}
 }
 

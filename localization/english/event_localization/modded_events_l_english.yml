@@ -8,6 +8,7 @@
  modded_dynasty_event.0002.a:0 "Call for Holy War!"
  kushite_invasion_army:0 "Kushite Army"
  #Invasion Events
+ #Cymmerians
  modded_invasion_event.0001.title:0 "Horde is Coming!"
  modded_invasion_event.0001.desc:0 "Cymmerians, people from the northern steppes crossed the Caucasus and arrived in Anatolia. They made their encampment near Hattusa and threaten to slaughter everyone unless we will open the gates. They already left the trail of corpses and looted villages on their way and we have no idea what they will do if city falls. Dark times are ahead of us."
  modded_invasion_event.0001.a:0 "Assemble the army!"
@@ -18,3 +19,10 @@
  modded_invasion_event.0003.title:0 "New Homeland!"
  modded_invasion_event.0003.desc:0 "For most our loss to the scythian hordes was the end of our people but not for Aryottame. When our weak kings failed us our brave leader gathered as many warriors as he could and decided to look for better lands. We heard about the fall of Khatte and the barbarian kings fighting on it's ruins. We grasped the opportunity and took it! The scattered cymmerian khans now have refuge they can go to."
  modded_invasion_event.0003.a:0 "Khatte is ours and Gordion will be next!"
+ #Kushites
+ modded_invasion_event.0004.title:0 "Kush Reunited!"
+ modded_invasion_event.0004.desc:0 "After the dethronement of Rameses IX Kush broke away from the empire. Viceroy of Kush seing that egypt was once again split into northern and southern kingdom with weak rulers saw his apportunity and took it. By that point he controlled only the Lower Nubia. Even that shell of a presence was in time ended by the Upper Nubian Clans in time. \n After years of egyptian occupation and internal satruggles new Kush emerged with cultural center in Upper Nubia. Throuthout centuries of presence within the Egyptian Empire kushites adopted many cultural and religious practices of their northern neighbours and saw themselves as part of the cosmic order of Amun-Ra. That order was shattered when Shoshenqid clan of libyans tonr  egypt into pieces. Now the kings of Kush are perhaps the only force capable of restoring order of Mat to the Kemet."
+ modded_invasion_event.0004.a:0 "Summon the Warriors!"
+ modded_invasion_event.0005.title:0 "Kushites Claim the Double-Crown!"
+ modded_invasion_event.0005.desc:0 "Kushite ruler sent demands throuthout Kemet demanding submission from all usurpers as he called them. Reunited Kush with it's gold mines pose enormous threat. What are we going to do?"
+ modded_invasion_event.0005.a:0 "They will never be Pharoh's!"

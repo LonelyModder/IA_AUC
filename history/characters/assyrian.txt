@@ -781,7 +781,6 @@
 	diplomacy = 8
 	intrigue = 6
 	stewardship = 5
-	trait = military_commander
 	trait = brave
 	trait = ambitious
 	401.1.1 = {
@@ -835,9 +834,7 @@
 	}
 	437.4.21 = {
 		employer = 2000295
-		effect = {
-			give_council_position = councillor_steward
-		}
+		give_council_position = councillor_steward
 	}
 	#437.4.21 = {
 	#	add_character_flag = do_not_generate_starting_family

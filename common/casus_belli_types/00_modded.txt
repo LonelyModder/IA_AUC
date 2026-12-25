@@ -23,6 +23,8 @@ kushite_holy_war_cb = {
 		}
 		
 		scope:attacker.faith = faith:kemetic_pagan
+		
+		has_global_variable = kushite_invasion
 	}
 
 	allowed_for_character_display_regardless = {
@@ -38,6 +40,8 @@ kushite_holy_war_cb = {
 		}
 
 		scope:attacker.faith = faith:kemetic_pagan
+		
+		has_global_variable = kushite_invasion
 	}
 
 	allowed_against_character = {

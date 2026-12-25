@@ -526,8 +526,8 @@ c_barsip = {
 		holder = 2000293
 	}
 	437.4.21 = {
-		liege="k_assyria"
-		holder = 2000992
+		liege="d_bitadini"
+		holder = 2000999
 	}
 }
 

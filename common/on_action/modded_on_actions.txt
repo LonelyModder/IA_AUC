@@ -61,8 +61,12 @@ modded_kashid_game_start = {
 yearly_global_pulse = {
     on_actions = {
         cimmerian_invasion_check
+		cimmerian_hattusa_gain
+		kushite_egyptian_invasion
     }
 }
+
+#Cimmerian Invasion Events
 
 cimmerian_invasion_check = {
     trigger = {
@@ -86,14 +90,6 @@ cimmerian_invasion_check = {
     }
 }
 
-#Reward for Western Gammiri
-
-yearly_global_pulse = {
-    on_actions = {
-        cimmerian_hattusa_gain
-    }
-}
-
 cimmerian_hattusa_gain = {
     trigger = {
 		title:c_hattusa = {
@@ -111,6 +107,26 @@ cimmerian_hattusa_gain = {
 				top_liege = {
 					trigger_event = {
 						id = modded_invasion_event.0003
+					}
+				}
+			}
+		}
+	}
+}
+
+kushite_egyptian_invasion = {
+    trigger = {
+		title:k_kush = {
+			exists = holder
+		}
+    }
+
+    effect = {
+		title:kush = {
+			holder = {
+				top_liege = {
+					trigger_event = {
+						id = modded_invasion_event.0004
 					}
 				}
 			}

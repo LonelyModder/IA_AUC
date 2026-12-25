@@ -1231,6 +1231,21 @@ babylonian_ekurid = {
 	culture = "babylonian"
 }
 
+babylonian_derdid = {
+	name = "dynn_Derdid"
+	culture = "babylonian"
+}
+
+babylonian_duraddu = {
+	name = "dynn_Duraddu"
+	culture = "babylonian"
+}
+
+babylonian_ikunid = {
+	name = "dynn_Ikunid"
+	culture = "babylonian"
+}
+
 babylonian_jushursin = {
 	name = "dynn_JushurSin"
 	culture = "babylonian"
@@ -1361,6 +1376,11 @@ kardunite_akiyamulliltu = {
 
 kardunite_suhlamuinzak = {
 	name = "dynn_SuhlamuInzak"
+	culture = "kardunite"
+}
+
+kardunite_suhlamubau = {
+	name = "dynn_Suhlamubau"
 	culture = "kardunite"
 }
 

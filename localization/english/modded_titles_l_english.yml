@@ -18,6 +18,10 @@
  title_kemetic_emperor:0 "Pharoh"
  title_kemetic_king:0 "Pharoh"
  title_kemetic_duke:0 "Nomarch"
+ #Kushite
+ title_kushite_emperor:0 "Pharoh"
+ title_kushite_king:0 "Pharoh"
+ title_kushite_duke:0 "Nomarch"
  #Religious
  duke_theocracy_male_kemetic_pagan:0 "High Priest"
  duke_theocracy_female_kemetic_pagan:0 "High Priestess"

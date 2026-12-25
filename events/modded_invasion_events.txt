@@ -321,3 +321,101 @@ modded_invasion_event.0003 = {
         name = modded_invasion_event.0003.a
     }
 }
+
+modded_invasion_event.0004 = { #Kush Reunites
+    type = character_event
+
+    title = modded_invasion_event.0004.title
+    desc = modded_invasion_event.0004.desc
+
+	override_background = { reference = kushite_invasion }
+
+	trigger = {
+		title:k_kush = {
+			exists = holder
+		}
+		NOT = {
+			has_global_variable = kushite_invasion
+		}
+	}
+
+    right_portrait = {
+		character = title:k_kush.holder
+		animation = anger
+	}
+	
+	immediate = {
+		title:k_kush.holder = {
+			location = {
+				save_scope_as = kush_capital_province
+			}
+		}
+	}
+
+    option = {
+        name = modded_invasion_event.0004.a
+		
+		set_global_variable = {
+			name = kushite_invasion
+			value = yes
+		}
+		
+		title:k_kush.holder = {
+            spawn_army = {
+                men_at_arms = {
+					type = special_nubian_archers
+					stacks = 12
+				}
+
+                men_at_arms = {
+					type = special_nubian_light_chariot
+					stacks = 6
+				}
+				
+                location = scope:kush_capital_province
+                name = kushite_invasion_army
+            }
+        }
+		
+		trigger_event = {
+            id = modded_invasion_event.0005
+        }
+    }
+}
+
+modded_invasion_event.0005 = { #Invasion News Kush
+    type = character_event
+
+    title = modded_invasion_event.0005.title
+    desc = modded_invasion_event.0005.desc
+
+	override_background = { reference = kushite_invasion }
+
+	trigger = {
+		NOT = {
+			title:k_kush = {
+				holder = {
+					top_liege = root
+				}
+			}
+		}
+		OR = {
+			location.county = {
+				target_is_de_jure_liege_or_above = title:e_epersia
+			}
+
+			location.county = {
+				target_is_de_jure_liege_or_above = title:e_egypt
+			}
+		}
+	}
+
+    right_portrait = {
+		character = title:k_kush.holder
+		animation = anger
+	}
+
+    option = {
+        name = modded_invasion_event.0005.a
+    }
+}

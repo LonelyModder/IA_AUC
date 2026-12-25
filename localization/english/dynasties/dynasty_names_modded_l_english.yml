@@ -293,6 +293,9 @@
  dynn_Larkid:0 "Larkid"
  dynn_Harsid:0 "Harsid"
  dynn_Ekurid:0 "Ekurid"
+ dynn_Derdid:0 "Derid"
+ dynn_Duraddu:0 "Dur-Addu"
+ dynn_Ikunid:0 "Ikunid"
  #Chaldean
  dynn_BitDakkuri:0 "Bit-Dakkuri"
  dynn_BitYakin:0 "Bit-Yakin"
@@ -310,6 +313,7 @@
  #Kardunite
  dynn_AkiyaMulliltu:0 "Akiya-Mulliltu"
  dynn_SuhlamuInzak:0 "Suhlamu-Inzak"
+ dynn_Suhlamubau:0 "Suhlamu-Bau"
  #Kaskan
  dynn_Kattaku:0 "Kattaku"
  dynn_Sapindid:0 "Sapindid"
