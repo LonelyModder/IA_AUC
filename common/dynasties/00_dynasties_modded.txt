@@ -1226,6 +1226,16 @@ babylonian_harsid = {
 	culture = "babylonian"
 }
 
+babylonian_nuradad = {
+	name = "dynn_Nuradad"
+	culture = "babylonian"
+}
+
+babylonian_nabuhamid = {
+	name = "dynn_Nabuhamid"
+	culture = "babylonian"
+}
+
 babylonian_ekurid = {
 	name = "dynn_Ekurid"
 	culture = "babylonian"

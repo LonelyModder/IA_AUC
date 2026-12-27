@@ -5,7 +5,7 @@
 e_epersia = {
 	color = { 116 214 36 }
 	
-	capital = c_memphis # Memphis
+	capital = c_babylon # Babylon
 	
 	k_alasiya = {
 		color = { 170 207 227 }
@@ -21966,6 +21966,7 @@ d_libu = {
 d_hpamun = {
 	color = { 179 153 23 }
 	landless = yes 
+	capital=c_waset
 }
 
 k_23rddynasty = {

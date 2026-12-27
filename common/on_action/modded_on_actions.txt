@@ -1,11 +1,28 @@
 on_game_start_after_lobby = {
     on_actions = {
+		#Starting Variables
+		egyptian_dynasty_var_function
 		#Dynasty Events
         modded_adaside_game_start
 		modded_kashid_game_start
     }
 }
-
+#Egyptian Dynasty Variable
+egyptian_dynasty_var_function = {
+	effect = {
+		if = {
+            limit = {
+                NOT = {
+                    has_global_variable = egyptian_dynasty_number
+                }
+            }
+            set_global_variable = {
+                name = egyptian_dynasty_number
+                value = 24
+            }
+        }
+	}
+}
 #Dynasty Events
 #Adasides
 modded_adaside_game_start = {

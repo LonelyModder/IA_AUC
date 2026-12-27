@@ -460,3 +460,43 @@
 		death = "261.4.4"
 	}
 }
+
+2001024 = {
+	name = "Sharma-Adad"
+	dynasty = babylonian_nuradad
+	religion = "ashurism_pagan"
+	culture = babylonian
+	#father = 2001009
+	225.1.1 = {
+		birth = "225.1.1"
+	}
+	251.1.1 = {
+		add_pressed_claim = title:c_marona
+	}
+	#258.4.4 = {
+	#	add_character_flag = do_not_generate_starting_family
+	#}
+	261.4.4 = {
+		death = "261.4.4"
+	}
+}
+
+2001025 = {
+	name = "Nangishlishma"
+	dynasty = babylonian_nabuhamid
+	religion = "ashurism_pagan"
+	culture = babylonian
+	#father = 2001009
+	225.1.1 = {
+		birth = "225.1.1"
+	}
+	251.1.1 = {
+		add_pressed_claim = title:c_gashur
+	}
+	#258.4.4 = {
+	#	add_character_flag = do_not_generate_starting_family
+	#}
+	261.4.4 = {
+		death = "261.4.4"
+	}
+}

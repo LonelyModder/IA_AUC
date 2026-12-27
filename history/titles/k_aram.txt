@@ -494,17 +494,6 @@ c_arpad = {
 	}
 }
 
-d_bitadini = {
-	
-	258.4.4 = {
-		holder = 2000293
-	}
-	437.4.21 = {
-		liege="k_assyria"
-		holder = 2000992
-	}
-}
-
 c_sura = {
 	258.4.4 = {	change_development_level = 10 }
 	437.4.21 = { change_development_level = 15 }

@@ -26,3 +26,9 @@
  modded_invasion_event.0005.title:0 "Kushites Claim the Double-Crown!"
  modded_invasion_event.0005.desc:0 "Kushite ruler sent demands throuthout Kemet demanding submission from all usurpers as he called them. Reunited Kush with it's gold mines pose enormous threat. What are we going to do?"
  modded_invasion_event.0005.a:0 "They will never be Pharoh's!"
+ #Egyptian Flavor
+ modded_egyptian_event.0001.title:0 "The Double-Crown"
+ modded_egyptian_event.0001.desc:0 "Double-Crown symbolizes the Lower (Red Crown - Wadjet) and Upper (White Crown - Nekhbet) Egypt united into one kingdom. The coronation ceremony also deifies the new ruler of Kemet making him a living incarnation of god Horus on earth. While his predecessor merges with Osiris in the Afterife. Thats why Pharoh is often called 'Son of Ra' by its subjects. The act legitimizes the rule of new dynasty in the eyes of the egyptians."
+ modded_egyptian_event.0001.a:0 "I'm Horus Reborn!"
+ egyptian_dynasty_title:0 "[ROOT.Var('egyptian_dynasty_number').GetValue|O] Dynasty"
+ egyptian_throne_claimed_modifier:0 "Egyptian Pharoh's"
