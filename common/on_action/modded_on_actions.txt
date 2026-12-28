@@ -10,6 +10,10 @@ on_game_start_after_lobby = {
 #Egyptian Dynasty Variable
 egyptian_dynasty_var_function = {
 	effect = {
+		dynasty:meshwesh_shoshenqid = {
+			add_dynasty_prestige = 250
+			add_dynasty_modifier = egyptian_throne_claimed_modifier
+		}
 		if = {
             limit = {
                 NOT = {
@@ -139,7 +143,7 @@ kushite_egyptian_invasion = {
     }
 
     effect = {
-		title:kush = {
+		title:k_kush = {
 			holder = {
 				top_liege = {
 					trigger_event = {

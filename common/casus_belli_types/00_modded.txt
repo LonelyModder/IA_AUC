@@ -98,7 +98,6 @@ kushite_holy_war_cb = {
 		OR = {
 			scope:target = title:d_upperegypt
 			scope:target = title:d_middleegypt
-			scope:target = title:d_pelusium
 			scope:target = title:d_westerndelta
 			scope:target = title:d_natrun
 			scope:target = title:d_easterndelta

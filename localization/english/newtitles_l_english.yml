@@ -203,6 +203,7 @@
  d_moshoi:0 "Moshoi"
  d_sapinuwa:0 "Sapinuwa"
  d_adrasti:0 "Adrasti"
+ d_geshur:0 "Geshur"
  #Event Titles
  k_gamiri_1:0 "Apa-Gamiria"
  # Empires
@@ -1208,7 +1209,7 @@
  c_moab:0 "Moab"
  c_ammon:0 "Ammon"
  c_gadara:0 "Gadara"
- c_bostra:0 "Bostra"
+ c_bostra:0 "Tob"
  c_dan:0 "Dan"
  c_jerash:0 "Jerash"
  c_dor:0 "Dor"

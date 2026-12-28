@@ -5,7 +5,7 @@
     }
 
     desc = claim_throne_of_egypt_decision_desc
-    selection_tooltip = claim_egyptian_throne_decision_tooltip
+    selection_tooltip = claim_throne_of_egypt_decision_tooltip
 
     major = yes
 
@@ -29,29 +29,13 @@
 
     is_valid = {
         gold >= 100
-		
-		title:c_mamphis = {
-			holder = {
-				is_liege_or_above_of = root
-			}
-		}
+
+		completely_controls = title:c_memphis
 
 		OR = {
-			title:c_tanis = {
-				holder = {
-					is_liege_or_above_of = root
-				}
-			}
-			title:c_waset = {
-				holder = {
-					is_liege_or_above_of = root
-				}
-			}
-			title:c_sais = {
-				holder = {
-					is_liege_or_above_of = root
-				}
-			}
+			completely_controls = title:c_tanis
+			completely_controls = title:c_waset
+			completely_controls = title:c_sais
 		}
     }
 
@@ -60,11 +44,7 @@
     }
 
     effect = {
-		dynasty = {
-			add_dynasty_modifier = egyptian_throne_claimed_modifier
-		}
-	
-        trigger_event = {
+		trigger_event = {
             id = modded_egyptian_event.0001
         }
     }

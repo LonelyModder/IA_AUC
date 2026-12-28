@@ -22808,3 +22808,8 @@ k_gamiri_1 = {
 	color = { 186 86 19 }
 	landless = yes 
 }
+
+d_geshur = {
+	color = { 128 72 19 }
+	landless = yes 
+}

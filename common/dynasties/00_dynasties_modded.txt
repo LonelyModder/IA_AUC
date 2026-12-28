@@ -673,6 +673,16 @@ damascan_barrehob = {
 	culture = "damascan"
 }
 
+damascan_betmaacah = {
+	name = "dynn_Betmaacah"
+	culture = "damascan"
+}
+
+damascan_bettobim = {
+	name = "dynn_Bettobim"
+	culture = "damascan"
+}
+
 #Syro-Hittite
 
 syrohittite_muwizid = {

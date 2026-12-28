@@ -1,5 +1,5 @@
 ﻿2000214 = {
-	name = "Rezon"
+	name = "Tab-Rimmon"
 	dynasty = damascan_rezonite
 	religion = "canaanite_pagan"
 	culture = damascan
@@ -24,7 +24,7 @@
 }
 
 2000215 = {
-	name = "Tabel"
+	name = "Rezin"
 	dynasty = damascan_rezonite
 	religion = "canaanite_pagan"
 	culture = damascan
@@ -39,8 +39,6 @@
 		add_pressed_claim = title:c_sumerra
 		add_pressed_claim = title:c_canatha
 		add_pressed_claim = title:c_bostra
-		add_pressed_claim = title:c_gadara
-		add_pressed_claim = title:c_ashtaroth
 	}
 	#437.4.21 = {
 	#	add_character_flag = do_not_generate_starting_family
@@ -84,6 +82,90 @@
 	437.4.21 = {
 		add_pressed_claim = title:d_aramzobah
 		add_pressed_claim = title:c_beqaavalley
+	}
+	#437.4.21 = {
+	#	add_character_flag = do_not_generate_starting_family
+	#}
+	469.1.1 = {
+		death = "469.1.1"
+	}
+}
+
+2001026 = {
+	name = "Hayya"
+	dynasty = damascan_betmaacah
+	religion = "canaanite_pagan"
+	culture = damascan
+	#father = 32974
+	221.1.1 = {
+		birth = "221.1.1"
+	}
+	258.4.4 = {
+		add_pressed_claim = title:d_geshur
+		add_pressed_claim = title:c_gadara
+		add_pressed_claim = title:c_ashtaroth
+	}
+	#258.4.4 = {
+	#	add_character_flag = do_not_generate_starting_family
+	#}
+	268.1.1 = {
+		death = "268.1.1"
+	}
+}
+
+2001027 = {
+	name = "Habini"
+	dynasty = damascan_betmaacah
+	religion = "canaanite_pagan"
+	culture = damascan
+	#father = 32974
+	401.1.1 = {
+		birth = "401.1.1"
+	}
+	437.4.21 = {
+		add_pressed_claim = title:d_geshur
+		add_pressed_claim = title:c_gadara
+		add_pressed_claim = title:c_ashtaroth
+	}
+	#437.4.21 = {
+	#	add_character_flag = do_not_generate_starting_family
+	#}
+	469.1.1 = {
+		death = "469.1.1"
+	}
+}
+
+2001028 = {
+	name = "Bir-Hadad"
+	dynasty = damascan_bettobim
+	religion = "canaanite_pagan"
+	culture = damascan
+	#father = 32974
+	221.1.1 = {
+		birth = "221.1.1"
+	}
+	258.4.4 = {
+		add_pressed_claim = title:c_bostra
+	}
+	#258.4.4 = {
+	#	add_character_flag = do_not_generate_starting_family
+	#}
+	268.1.1 = {
+		death = "268.1.1"
+	}
+}
+
+2001029 = {
+	name = "Yaʾqub"
+	dynasty = damascan_bettobim
+	religion = "canaanite_pagan"
+	culture = damascan
+	#father = 32974
+	401.1.1 = {
+		birth = "401.1.1"
+	}
+	437.4.21 = {
+		add_pressed_claim = title:c_bostra
 	}
 	#437.4.21 = {
 	#	add_character_flag = do_not_generate_starting_family

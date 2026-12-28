@@ -203,10 +203,22 @@ c_bostra = {
 	437.4.21 = { change_development_level = 5 }
 	
 	258.4.4 = {
-		holder = 2000214
+		holder = 2001028
 	}
 	437.4.21 = {
-		holder = 2000215
+		liege="k_aramdamascus"
+		holder = 2001029
+	}
+}
+
+d_geshur = {
+	
+	258.4.4 = {
+		holder = 2001026
+	}
+	437.4.21 = {
+		liege="k_aramdamascus"
+		holder = 2001027
 	}
 }
 
@@ -215,10 +227,10 @@ c_gadara = {
 	437.4.21 = { change_development_level = 10 }
 	
 	258.4.4 = {
-		holder = 2000182
+		holder = 2001026
 	}
 	437.4.21 = {
-		holder = 2000215
+		holder = 2001027
 	}
 }
 
@@ -227,9 +239,9 @@ c_ashtaroth = {
 	437.4.21 = { change_development_level = 10 }
 	
 	258.4.4 = {
-		holder = 2000182
+		holder = 2001026
 	}
 	437.4.21 = {
-		holder = 2000215
+		holder = 2001027
 	}
 }
