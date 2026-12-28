@@ -24,12 +24,16 @@
 	religion = "kemetic_pagan"
 	culture = bohairic
 	father = 2000997
-	434.1.1 = {
-		birth = "434.1.1"
+	420.1.1 = {
+		birth = "420.1.1"
 	}
-	#437.4.21 = {
-	#	add_character_flag = do_not_generate_starting_family
-	#}
+	437.4.21 = {
+		effect = {
+			set_landless_government_effect = yes
+			set_location = province:1968
+		}
+		add_character_flag = do_not_generate_starting_family
+	}
 	469.1.1 = {
 		death = "469.1.1"
 	}

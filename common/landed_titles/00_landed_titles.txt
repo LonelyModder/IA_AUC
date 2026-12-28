@@ -22219,6 +22219,20 @@ d_garnikannu = {  #Adventurer Title of Garni-Kannu Tribe
 	ai_primary_priority = { add = @never_primary_score }
 }
 
+d_saite = {  #Adventurer Title of Tefnakht
+	color = { 171 18 7 }
+	capital = c_sais
+
+	definite_form = yes
+	landless = yes
+	require_landless = yes
+	ruler_uses_title_name = no
+	no_automatic_claims = yes
+	destroy_if_invalid_heir = yes
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
 d_lagash = {
 	color = { 171 72 87 }
 	landless = yes 

@@ -108,6 +108,25 @@ modded_invasion_event.0001 = { #Scythian Invasion of Anatolia
                 location = scope:invasion_location
                 name = cimmerian_invasion_army
             }
+			spawn_army = {
+                men_at_arms = {
+					type = nomadic_lancers
+					stacks = 12
+				}
+
+                men_at_arms = {
+					type = nomadic_horse_archers
+					stacks = 12
+				}
+				
+				men_at_arms = {
+					type = steppe_spearmen
+					stacks = 12
+				}
+
+                location = scope:invasion_location
+                name = cimmerian_invasion_army
+            }
         }
 
 		trigger_event = {
@@ -314,6 +333,25 @@ modded_invasion_event.0003 = {
                 location = title:b_hattusa_3264.title_province
                 name = cimmerian_invasion_army
             }
+			spawn_army = {
+                men_at_arms = {
+					type = nomadic_lancers
+					stacks = 12
+				}
+
+                men_at_arms = {
+					type = nomadic_horse_archers
+					stacks = 12
+				}
+				
+				men_at_arms = {
+					type = steppe_spearmen
+					stacks = 12
+				}
+
+                location = title:b_hattusa_3264.title_province
+                name = cimmerian_invasion_army
+            }
         }
     }
 
@@ -362,6 +400,20 @@ modded_invasion_event.0004 = { #Kush Reunites
 		
 		title:k_kush.holder = {
             spawn_army = {
+                men_at_arms = {
+					type = special_nubian_archers
+					stacks = 12
+				}
+
+                men_at_arms = {
+					type = special_nubian_light_chariot
+					stacks = 6
+				}
+				
+                location = scope:kush_capital_province
+                name = kushite_invasion_army
+            }
+			spawn_army = {
                 men_at_arms = {
 					type = special_nubian_archers
 					stacks = 12

@@ -218,7 +218,7 @@
 			icon = kemetic
 			reformed_icon = kemetic_reformed
 			
-			set_religious_head_title = title:d_hpamun
+			religious_head = d_hpamun
 			
 			holy_site = modded_amun_thebes
 			holy_site = modded_ptah_memphis

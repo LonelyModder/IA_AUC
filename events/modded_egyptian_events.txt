@@ -40,10 +40,15 @@ modded_egyptian_event.0001 = { #Egyptian Coronation
 
 		resolve_title_and_vassal_change = scope:change
 
+		root = {
+			set_primary_title_to = scope:new_title
+		}
+
 		hidden_effect = {
 			scope:new_title = {
 				set_coa = scope:founder_dynasty
 				set_capital_county = title:c_mamphis
+				set_color_from_title = title:k_kush
 			}
 		}
 		
@@ -60,5 +65,147 @@ modded_egyptian_event.0001 = { #Egyptian Coronation
 			add_dynasty_prestige = 250
 			add_dynasty_modifier = egyptian_throne_claimed_modifier
 		}
+    }
+}
+
+modded_egyptian_event.0002 = { #The Tefnakht's Dilemma
+    type = character_event
+
+    title = modded_egyptian_event.0002.title
+    desc = modded_egyptian_event.0002.desc
+
+	override_background = { reference = tefnakhts_dilema }
+
+    right_portrait = {
+		character = root
+		animation = anger
+	}
+
+    option = {
+        name = modded_egyptian_event.0002.a
+		
+		title:c_sais.holder = {
+			trigger_event = {
+				id = modded_invasion_event.0003
+			}
+		}
+		
+		ai_chance = {
+			base = 90
+		}
+	}
+	
+	option = {
+        name = modded_egyptian_event.0002.b
+		
+		ai_chance = {
+			base = 10
+		}
+	}
+}
+
+modded_egyptian_event.0003 = { #The Tefnakht's Uprising
+    type = character_event
+
+    title = modded_egyptian_event.0003.title
+    desc = modded_egyptian_event.0003.desc
+
+	override_background = { reference = tefnakhts_rebelion }
+
+    right_portrait = {
+		character = character:2000998
+		animation = anger
+	}
+
+    option = {
+        name = modded_egyptian_event.0003.a
+		
+		title:b_sais_1968 = {
+			title_province = {
+				save_scope_as = uprising_location
+			}
+		}
+		
+		# Save Sais's ruler
+		title:c_sais.holder = {
+			top_liege = {
+				save_scope_as = saite_ruler
+			}
+		}
+		
+		character:2000998 = {
+			set_location = {
+				location = scope:uprising_location
+				stick_to_location = yes
+			}
+		
+		}
+		
+		# Tefnakht Attacks Sais
+        character:2000998 = {
+            start_war = {
+				casus_belli = claim_cb
+				target = scope:saite_ruler
+				claimant = character:2000998
+				target_title = title:d_sais
+            }
+        }
+		
+		#Tefnakht's Rebels
+		character:2000998 = {
+            spawn_army = {
+                levies = 3000
+
+                men_at_arms = {
+					type = special_egyptian_infantry
+					stacks = 4
+				}
+				
+				men_at_arms = {
+					type = special_libyan_warband
+					stacks = 10
+				}
+				
+				men_at_arms = {
+					type = special_nubian_light_chariot
+					stacks = 3
+				}
+
+                location = scope:uprising_location
+                name = tefnakhts_rebel_army
+            }
+		}
+		
+		trigger_event = {
+            id = modded_egyptian_event.0004
+        }
+	}
+}
+		
+modded_egyptian_event.0004 = { #Tefnakht's News
+    type = character_event
+
+    title = modded_egyptian_event.0004.title
+    desc = modded_egyptian_event.0004.desc
+
+	override_background = { reference = tefnakhts_rebelion }
+
+    right_portrait = {
+		character = character:2000998
+		animation = anger
+	}
+	
+	trigger = {
+		NOT = {
+			this = character:2000998
+		}
+	
+		location.county = {
+			target_is_de_jure_liege_or_above = title:k_kemet
+		}
+	}
+
+    option = {
+        name = modded_egyptian_event.0004.a
     }
 }

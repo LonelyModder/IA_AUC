@@ -84,6 +84,7 @@ yearly_global_pulse = {
         cimmerian_invasion_check
 		cimmerian_hattusa_gain
 		kushite_egyptian_invasion
+		tefnakht_in_the_delta
     }
 }
 
@@ -135,6 +136,8 @@ cimmerian_hattusa_gain = {
 	}
 }
 
+#Kushite Invasion of Egypt
+
 kushite_egyptian_invasion = {
     trigger = {
 		title:k_kush = {
@@ -150,6 +153,33 @@ kushite_egyptian_invasion = {
 						id = modded_invasion_event.0004
 					}
 				}
+			}
+		}
+	}
+}
+
+#Tefnakht
+
+tefnakht_in_the_delta = {
+    trigger = {
+		character:2000998 = {
+			is_alive = yes
+			is_adult = yes
+		}
+
+		title:c_waset = {
+			holder = {
+				top_liege = {
+					culture = { has_cultural_pillar = heritage_nubian } 
+				}
+			}
+		}
+    }
+
+    effect = {
+		character:2000998 = {
+			trigger_event = {
+				id = modded_egyptian_event.0002
 			}
 		}
 	}

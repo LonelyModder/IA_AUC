@@ -1059,6 +1059,95 @@ special_nubian_light_chariot = {
 	icon = light_chariot
 }
 
+special_egyptian_infantry = {
+	type = scirmishers
+
+	damage = 25
+	toughness = 30
+	pursuit = 0
+	screen = 10
+	
+	terrain_bonus = {
+		desert = { damage = 8 }
+		drylands = { damage = 8 }
+		desert_mountains = { damage = 6 pursuit = 6 }
+	}
+	
+	counters = {
+		
+	}
+	
+	can_recruit = {
+        OR = {
+            culture = {has_cultural_pillar = heritage_kemetic}
+            any_realm_county = {
+				culture = {has_cultural_pillar = heritage_kemetic}
+            }
+			any_subject = {
+				culture = {has_cultural_pillar = heritage_kemetic}
+			}
+        }
+    }
+
+	winter_bonus = {
+		normal_winter = { toughness = -4 screen = -4 }
+		harsh_winter = { toughness = -6 screen = -6 }
+	}
+	
+	buy_cost = { gold = 0 }
+	low_maintenance_cost = { gold = 0 }
+	high_maintenance_cost = { gold = 0 }
+	provision_cost = 3
+	
+	stack = 100
+	ai_quality = { value = @cultural_maa_extra_ai_score }
+	icon = egyptian_infantry
+}
+
+special_libyan_warband = {
+	type = scirmishers
+
+	damage = 25
+	toughness = 10
+	pursuit = 10
+	screen = 20
+	
+	terrain_bonus = {
+		desert = { damage = 15 }
+		plains = { damage = 10 }
+	}
+	
+	counters = {
+		
+	}
+	
+	can_recruit = {
+        OR = {
+            culture = {has_cultural_pillar = heritage_libyan}
+            any_realm_county = {
+				culture = {has_cultural_pillar = heritage_libyan}
+            }
+			any_subject = {
+				culture = {has_cultural_pillar = heritage_libyan}
+			}
+        }
+    }
+
+	winter_bonus = {
+		normal_winter = { toughness = -4 screen = -4 }
+		harsh_winter = { toughness = -6 screen = -6 }
+	}
+	
+	buy_cost = { gold = 0 }
+	low_maintenance_cost = { gold = 0 }
+	high_maintenance_cost = { gold = 0 }
+	provision_cost = 3
+	
+	stack = 100
+	ai_quality = { value = @cultural_maa_extra_ai_score }
+	icon = libyan_warband
+}
+
 #Chariots
 
 light_chariot = {
