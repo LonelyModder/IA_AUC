@@ -1078,15 +1078,7 @@ special_egyptian_infantry = {
 	}
 	
 	can_recruit = {
-        OR = {
-            culture = {has_cultural_pillar = heritage_kemetic}
-            any_realm_county = {
-				culture = {has_cultural_pillar = heritage_kemetic}
-            }
-			any_subject = {
-				culture = {has_cultural_pillar = heritage_kemetic}
-			}
-        }
+        always = no
     }
 
 	winter_bonus = {
@@ -1122,15 +1114,7 @@ special_libyan_warband = {
 	}
 	
 	can_recruit = {
-        OR = {
-            culture = {has_cultural_pillar = heritage_libyan}
-            any_realm_county = {
-				culture = {has_cultural_pillar = heritage_libyan}
-            }
-			any_subject = {
-				culture = {has_cultural_pillar = heritage_libyan}
-			}
-        }
+        always = no
     }
 
 	winter_bonus = {

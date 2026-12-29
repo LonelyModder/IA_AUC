@@ -207,6 +207,127 @@ title_kushite_duke = {
     top_liege = no
 }
 
+prince_male_kushite = {
+    type = character
+    gender = male
+    special = ruler_child
+    tier = kingdom
+    priority = 100
+    cultures = { name_list_nubian }
+    top_liege = no
+}
+
+prince_female_kushite = {
+    type = character
+    gender = female
+    special = ruler_child
+    tier = kingdom
+    priority = 100
+    cultures = { name_list_nubian }
+    top_liege = no
+}
+
+prince_male_kushite_empire = {
+    type = character
+    gender = male
+    special = ruler_child
+    tier = empire
+    priority = 100
+    cultures = { name_list_nubian }
+    top_liege = no
+}
+
+prince_female_kushite_empire = {
+    type = character
+    gender = female
+    special = ruler_child
+    tier = empire
+    priority = 100
+    cultures = { name_list_nubian }
+    top_liege = no
+}
+
+#Egyptian
+
+title_kemetic_emperor = {
+    type = character
+    gender = male
+    special = holder
+    tier = empire
+    priority = 200
+
+    name_lists = { name_list_kemetic }
+
+    only_independent = yes
+    top_liege = no
+}
+
+title_kemetic_king = {
+    type = character
+    gender = male
+    special = holder
+    tier = kingdom
+    priority = 200
+
+    name_lists = { name_list_kemetic }
+
+    only_independent = yes
+    top_liege = no
+}
+
+title_kemetic_duke = {
+    type = character
+    gender = male
+    special = holder
+    tier = duchy
+    priority = 200
+
+    name_lists = { name_list_kemetic }
+
+    only_independent = no
+    top_liege = no
+}
+
+prince_male_kemetic = {
+    type = character
+    gender = male
+    special = ruler_child
+    tier = kingdom
+    priority = 100
+    cultures = { name_list_kemetic }
+    top_liege = no
+}
+
+prince_female_kemetic = {
+    type = character
+    gender = female
+    special = ruler_child
+    tier = kingdom
+    priority = 100
+    cultures = { name_list_kemetic }
+    top_liege = no
+}
+
+prince_male_kemetic_empire = {
+    type = character
+    gender = male
+    special = ruler_child
+    tier = empire
+    priority = 100
+    cultures = { name_list_kemetic }
+    top_liege = no
+}
+
+prince_female_kemetic_empire = {
+    type = character
+    gender = female
+    special = ruler_child
+    tier = empire
+    priority = 100
+    cultures = { name_list_kemetic }
+    top_liege = no
+}
+
 #Greek
 
 title_greek_emperor = {

@@ -319,11 +319,12 @@ c_asyut = {
 	437.4.21 = { change_development_level = 25 }
 	
 	258.4.4 = {
-		liege="k_22nddynasty"
-		holder = 2000156
+		liege="d_hpamun"
+		holder = 2001032
 	}
 	437.4.21 = {
-		holder = 2000161
+		liege="d_hpamun"
+		holder = 2001033
 	}	
 }
 

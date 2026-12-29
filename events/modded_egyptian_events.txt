@@ -76,6 +76,19 @@ modded_egyptian_event.0002 = { #The Tefnakht's Dilemma
 
 	override_background = { reference = tefnakhts_dilema }
 
+	trigger = {
+		NOT = {
+            has_global_variable = tefnakht_dilemma
+        }
+	}
+	
+	immediate = {
+		set_global_variable = {
+			name = tefnakht_dilemma
+			value = yes
+		}
+	}
+
     right_portrait = {
 		character = root
 		animation = anger
@@ -115,6 +128,13 @@ modded_egyptian_event.0003 = { #The Tefnakht's Uprising
     right_portrait = {
 		character = character:2000998
 		animation = anger
+	}
+	
+	immediate = {
+		set_global_variable = {
+			name = tefnakht_revolt
+			value = yes
+		}
 	}
 
     option = {
@@ -174,6 +194,71 @@ modded_egyptian_event.0003 = { #The Tefnakht's Uprising
                 location = scope:uprising_location
                 name = tefnakhts_rebel_army
             }
+			
+			create_character = {
+				#age = 30
+				gender = male
+				culture = culture:bohairic
+				faith = faith:kemetic_pagan
+				#name = Cimmerian_Warrior
+				trait = skilled_tactician
+				location = scope:uprising_location
+				save_scope_as = egyptian_warrior1
+			}
+
+			add_courtier = scope:egyptian_warrior1
+			
+			create_character = {
+				#age = 30
+				gender = male
+				culture = culture:bohairic
+				faith = faith:kemetic_pagan
+				#name = Cimmerian_Warrior
+				trait = skilled_tactician
+				location = scope:uprising_location
+				save_scope_as = egyptian_warrior2
+			}
+
+			add_courtier = scope:egyptian_warrior2
+			
+			create_character = {
+				#age = 30
+				gender = male
+				culture = culture:bohairic
+				faith = faith:kemetic_pagan
+				#name = Cimmerian_Warrior
+				trait = skilled_tactician
+				location = scope:uprising_location
+				save_scope_as = egyptian_warrior3
+			}
+
+			add_courtier = scope:egyptian_warrior3
+			
+			create_character = {
+				#age = 30
+				gender = male
+				culture = culture:libu
+				faith = faith:kemetic_pagan
+				#name = Cimmerian_Warrior
+				trait = skilled_tactician
+				location = scope:uprising_location
+				save_scope_as = libu_warrior1
+			}
+
+			add_courtier = scope:libu_warrior1
+			
+			create_character = {
+				#age = 30
+				gender = male
+				culture = culture:libu
+				faith = faith:kemetic_pagan
+				#name = Cimmerian_Warrior
+				trait = skilled_tactician
+				location = scope:uprising_location
+				save_scope_as = libu_warrior2
+			}
+
+			add_courtier = scope:libu_warrior2
 		}
 		
 		trigger_event = {
