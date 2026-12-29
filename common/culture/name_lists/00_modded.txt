@@ -2859,7 +2859,7 @@ name_list_kemetic = {
 		Nebhepetre Meketre Merikare Meru Mentuhotep Minkhaf Merit-Ptah Mentuhotepi Mesehti Muthis Mesen-ka Minmose Maya Merysekhmet Merneptah Masaharta Meryatum Merenptah
 		Merymose Meryre Nakhthoreb Nakhtnebef Nebnuni Nebre Neby Nuya Nebwawy Nikare Nykara Narmer Nedjem Nehesy Nekauba Necho Neferkare Nakhtpaaten Nectanebo Neferhotep
 		Nefaarud Osorkon Qa_a Qakare Qareh Qar Qen Qenna Udjahorresenet Unas Useramen Userhet Userkaf Userkare Usermontu Yanhamu Yuny Yuya Yuyu Wadjmose Wadjitefni Ibiau
-		Wakhare Wakhare Khety Webensenu Wegaf Wegaf Khutawyre Khutawyre Wehemka Weneg Weni Wentawet Wetka Wazad Wenennefer Teti Tjahapimu Tutu Tefibi Teta Tefnakht Tutkheperre
+		Wakhare Wakhare Khety Webensenu Wegaf Khutawyre Khutawyre Wehemka Weneg Weni Wentawet Wetka Wazad Wenennefer Teti Tjahapimu Tutu Tefibi Teta Tefnakht Tutkheperre
 		Shosqenq Tutkheperre Teos Thutmose Talakhamani Seqenenre Seqenenre-Tao Tao Tantamani Taharqa Raemka Raherka Rahotep Menpehtyre Usimare Heqamaatre Sekhepenre Akhenamun
 		Khepermare Ramose Raneb Rashepses Rehuerdjersen Rawer Rekhmire Renseneb Rudamun Setepenamun Meryamun Usermaatre Sabef Sabni Sabu Ibebi Thety Saure Salitis Sebkay
 		Segerseni Sehebre Sehetepre Perenmaat Sekhemib Sobekhotep Seneb Senebhenaf Sennedjem Sennefer Senneferi Senusret Seti Seth-Peribsen Seth Peribsen Setepenre Setau

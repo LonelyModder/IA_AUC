@@ -831,6 +831,11 @@ sahidic_asuti = {
 	culture = "sahidic"
 }
 
+sahidic_quadu = {
+	name = "dynn_Quadu"
+	culture = "sahidic"
+}
+
 sahidic_sabu = {
 	name = "dynn_Sabu"
 	culture = "sahidic"

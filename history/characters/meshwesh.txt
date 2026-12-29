@@ -137,6 +137,7 @@
 		add_pressed_claim = title:c_leontopolis
 		add_pressed_claim = title:c_helioupolis
 		add_pressed_claim = title:c_memphis
+		set_realm_capital = title:c_leontopolis
 	}
 	437.4.21 = {
 		add_character_flag = do_not_generate_starting_family
