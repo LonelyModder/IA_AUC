@@ -1,4 +1,4 @@
-namespace = modded_egyptian_event
+﻿namespace = modded_egyptian_event
 
 modded_egyptian_event.0001 = { #Egyptian Coronation
     type = character_event
@@ -292,5 +292,177 @@ modded_egyptian_event.0004 = { #Tefnakht's News
 
     option = {
         name = modded_egyptian_event.0004.a
+    }
+}
+
+modded_egyptian_event.0005 = { #Wife of Amun
+    type = character_event
+
+    title = modded_egyptian_event.0005.title
+    desc = modded_egyptian_event.0005.desc
+
+	override_background = { reference = wife_of_amun }
+
+	trigger = {
+		any_child = {
+			is_female = yes
+			is_alive = yes
+		}
+	}
+    left_portrait = {
+		character = root
+		animation = personality_rational
+	}
+	right_portrait = {
+		character = scope:daughter_1
+		animation = idle
+	}
+	
+	immediate = {
+		ordered_child = {
+			limit = {
+				is_female = yes
+				is_alive = yes
+			}
+			order_by = age
+			position = 0
+			check_range_bounds = no
+			save_scope_as = daughter_1
+		}
+		ordered_child = {
+			limit = {
+				is_female = yes
+				is_alive = yes
+			}
+			order_by = age
+			position = 1
+			check_range_bounds = no
+			save_scope_as = daughter_2
+		}
+		ordered_child = {
+			limit = {
+				is_female = yes
+				is_alive = yes
+			}
+			order_by = age
+			position = 2
+			check_range_bounds = no
+			save_scope_as = daughter_3
+		}
+	}
+	
+    option = {
+        name = modded_egyptian_event.0005.a
+		trigger = {
+			exists = scope:daughter_1
+		}
+		scope:daughter_1 = {
+			add_prestige = 50
+			add_courtier = character:2000161
+		}
+		title:c_wife_of_amun = {
+			change_title_holder = {
+				holder = scope:daughter_1
+			}
+		}
+		character:2000161 = {
+			set_liege = root
+		}
+		every_playable_character = {
+			limit = {
+				NOT = {
+					this = root
+				}
+			}
+			trigger_event = {
+				id = modded_egyptian_event.0006
+			}
+		}
+    }
+	
+	option = {
+        name = modded_egyptian_event.0005.b
+		trigger = {
+			exists = scope:daughter_2
+		}
+		scope:daughter_2 = {
+			add_prestige = 50
+			add_courtier = character:2000161
+		}
+		title:c_wife_of_amun = {
+			change_title_holder = {
+				holder = scope:daughter_2
+			}
+		}
+		character:2000161 = {
+			set_liege = root
+		}
+		every_playable_character = {
+			limit = {
+				NOT = {
+					this = root
+				}
+			}
+			trigger_event = {
+				id = modded_egyptian_event.0006
+			}
+		}
+    }
+	
+	option = {
+        name = modded_egyptian_event.0005.c
+		trigger = {
+			exists = scope:daughter_3
+		}
+		scope:daughter_3 = {
+			add_prestige = 50
+			add_courtier = character:2000161
+		}
+		title:c_wife_of_amun = {
+			change_title_holder = {
+				holder = scope:daughter_3
+			}
+		}
+		character:2000161 = {
+			set_liege = root
+		}
+		every_playable_character = {
+			limit = {
+				NOT = {
+					this = root
+				}
+			}
+			trigger_event = {
+				id = modded_egyptian_event.0006
+			}
+		}
+    }
+	
+	option = {
+        name = modded_egyptian_event.0005.d
+    }
+}
+
+modded_egyptian_event.0006 = { #New Wife of Amun
+    type = character_event
+
+    title = modded_egyptian_event.0006.title
+    desc = modded_egyptian_event.0006.desc
+
+	override_background = { reference = wife_of_amun }
+
+    right_portrait = {
+		character = c_wife_of_amun.holder
+		animation = idle
+	}
+	
+	trigger = {
+		location.county = {
+			target_is_de_jure_liege_or_above = title:k_kemet
+		}
+	}
+
+    option = {
+        name = modded_egyptian_event.0006.a
     }
 }

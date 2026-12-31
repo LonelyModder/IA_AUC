@@ -34,3 +34,19 @@ napatan_kashid = {
 		}
 	}
 }
+
+bohairic_saite = {
+	pattern = "pattern_solid.dds"
+	color1 = white
+	color2 = white
+	colored_emblem = {
+		texture = "ce_horus.dds"
+		color1 = "black"
+		color2 = "black"
+		instance={
+			position={ 0.500000 0.450000 }
+			scale={ 0.8 0.8 }
+			depth=1.010000
+		}
+	}
+}

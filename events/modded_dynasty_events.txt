@@ -1,4 +1,4 @@
-namespace = modded_dynasty_event
+﻿namespace = modded_dynasty_event
 
 modded_dynasty_event.0001 = { #Adasides
     type = character_event

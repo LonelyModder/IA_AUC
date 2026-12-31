@@ -49,9 +49,66 @@
         }
     }
 
-    ai_check_interval = 0
+    ai_check_interval = 12
 
     ai_will_do = {
-        base = 0
+        base = 100
+    }
+}
+
+the_new_wife_of_amun = {
+
+    picture = {
+        reference = "gfx/interface/illustrations/decisions/decision_major_religion.dds"
+    }
+
+    desc = the_new_wife_of_amun_desc
+    selection_tooltip = the_new_wife_of_amun_tooltip
+
+    major = yes
+	
+	is_shown = {
+		is_adult = yes
+        is_independent_ruler = yes
+
+		any_child = {
+			is_female = yes
+			is_alive = yes
+			is_imprisoned = no
+		}
+
+        title:d_hpamun = {
+			holder = character:2000161
+		}
+		character:2000161 = {
+			is_independent_ruler = yes
+		}
+		
+		any_realm_county = {
+			any_neighboring_county = {
+				holder.top_liege = character:2000161
+			}
+		}
+    }
+
+    is_valid = {
+        gold >= 100
+		prestige >= 100
+    }
+	
+	cost = {
+        gold = 100
+    }
+
+    effect = {
+		trigger_event = {
+            id = modded_egyptian_event.0005
+        }
+    }
+
+    ai_check_interval = 12
+
+    ai_will_do = {
+        base = 100
     }
 }

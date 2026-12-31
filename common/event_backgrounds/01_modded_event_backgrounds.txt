@@ -1,4 +1,4 @@
-ancient_library = {
+﻿ancient_library = {
 	background = { #Ancient Library
 		reference = "gfx/interface/illustrations/event_scenes/ancient_library.dds"
 		environment = "environment_event_study_physician"
@@ -49,6 +49,14 @@ tefnakhts_dilema = {
 tefnakhts_rebelion = {
 	background = { #Tefnakht's Revolt
 		reference = "gfx/interface/illustrations/event_scenes/tefnakhts_rebelion.dds"
+		environment = "environment_event_battlefield"
+		ambience = "event:/SFX/Events/Backgrounds/battlefield_gloomy"
+	}
+}
+
+wife_of_amun = {
+	background = { #Wife of Amun
+		reference = "gfx/interface/illustrations/event_scenes/wife_of_amun.dds"
 		environment = "environment_event_battlefield"
 		ambience = "event:/SFX/Events/Backgrounds/battlefield_gloomy"
 	}

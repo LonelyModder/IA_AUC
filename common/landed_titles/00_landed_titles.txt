@@ -22827,3 +22827,8 @@ d_geshur = {
 	color = { 128 72 19 }
 	landless = yes 
 }
+
+c_wife_of_amun = {
+	color = { 128 72 19 }
+	landless = yes 
+}

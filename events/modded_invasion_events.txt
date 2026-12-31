@@ -1,4 +1,4 @@
-namespace = modded_invasion_event
+﻿namespace = modded_invasion_event
 
 modded_invasion_event.0001 = { #Scythian Invasion of Anatolia
     type = character_event
