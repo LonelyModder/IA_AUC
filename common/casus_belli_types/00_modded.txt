@@ -914,7 +914,7 @@ wrath_of_ashur_cb = {
 			# Any independent ruler of Ashurite culture
 			AND = {
 				is_independent_ruler = yes
-				culture = culture:ashurite
+				culture = culture:ashurian
 			}
 		}
 	}
@@ -929,7 +929,7 @@ wrath_of_ashur_cb = {
 
 			AND = {
 				is_independent_ruler = yes
-				culture = culture:ashurite
+				culture = culture:ashurian
 			}
 		}
 	}
