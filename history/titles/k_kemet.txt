@@ -360,11 +360,12 @@ c_dendera = {
 	437.4.21 = { change_development_level = 25 }
 	
 	258.4.4 = {
-		liege="k_22nddynasty"
-		holder = 2000156
+		liege="d_hpamun"
+		holder = 2001036
 	}
 	437.4.21 = {
-		holder = 2000161
+		liege="d_hpamun"
+		holder = 2001037
 	}	
 }
 
@@ -373,11 +374,12 @@ c_nadjurmeru = {
 	437.4.21 = { change_development_level = 25 }
 	
 	258.4.4 = {
-		liege="k_22nddynasty"
-		holder = 2000156
+		liege="d_hpamun"
+		holder = 2001042
 	}
 	437.4.21 = {
-		holder = 2000161
+		liege="d_hpamun"
+		holder = 2001043
 	}	
 }
 
@@ -401,11 +403,12 @@ c_hierakonpolis = {
 	437.4.21 = { change_development_level = 25 }
 	
 	258.4.4 = {
-		liege="k_22nddynasty"
-		holder = 2000156
+		liege="d_hpamun"
+		holder = 2001038
 	}
 	437.4.21 = {
-		holder = 2000161
+		liege="d_hpamun"
+		holder = 2001039
 	}	
 }
 
@@ -414,11 +417,12 @@ c_komombo = {
 	437.4.21 = { change_development_level = 25 }
 	
 	258.4.4 = {
-		liege="k_22nddynasty"
-		holder = 2000156
+		liege="d_hpamun"
+		holder = 2001040
 	}
 	437.4.21 = {
-		holder = 2000161
+		liege="d_hpamun"
+		holder = 2001041
 	}	
 }
 

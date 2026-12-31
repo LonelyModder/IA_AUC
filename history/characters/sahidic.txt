@@ -277,3 +277,163 @@
 		death = "469.1.1"
 	}
 }
+
+2001036 = {
+	name = "Nebwawy"
+	dynasty = sahidic_denderid
+	religion = "kemetic_pagan"
+	culture = sahidic
+	#father = 32974
+	221.1.1 = {
+		birth = "221.1.1"
+	}
+	258.4.4 = {
+		add_pressed_claim = title:c_dendera
+	}
+	#258.4.4 = {
+	#	add_character_flag = do_not_generate_starting_family
+	#}
+	268.1.1 = {
+		death = "268.1.1"
+	}
+}
+
+2001037 = {
+	name = "Sabef"
+	dynasty = sahidic_denderid
+	religion = "kemetic_pagan"
+	culture = sahidic
+	#father = 32974
+	401.1.1 = {
+		birth = "401.1.1"
+	}
+	437.4.21 = {
+		add_pressed_claim = title:c_dendera
+	}
+	#437.4.21 = {
+	#	add_character_flag = do_not_generate_starting_family
+	#}
+	469.1.1 = {
+		death = "469.1.1"
+	}
+}
+
+2001038 = {
+	name = "Nebnuni"
+	dynasty = sahidic_nebnunid
+	religion = "kemetic_pagan"
+	culture = sahidic
+	#father = 32974
+	221.1.1 = {
+		birth = "221.1.1"
+	}
+	258.4.4 = {
+		add_pressed_claim = title:c_hierakonpolis
+	}
+	#258.4.4 = {
+	#	add_character_flag = do_not_generate_starting_family
+	#}
+	268.1.1 = {
+		death = "268.1.1"
+	}
+}
+
+2001039 = {
+	name = "Sennefer"
+	dynasty = sahidic_nebnunid
+	religion = "kemetic_pagan"
+	culture = sahidic
+	#father = 32974
+	401.1.1 = {
+		birth = "401.1.1"
+	}
+	437.4.21 = {
+		add_pressed_claim = title:c_hierakonpolis
+	}
+	#437.4.21 = {
+	#	add_character_flag = do_not_generate_starting_family
+	#}
+	469.1.1 = {
+		death = "469.1.1"
+	}
+}
+
+2001040 = {
+	name = "Khui"
+	dynasty = sahidic_kombuni
+	religion = "kemetic_pagan"
+	culture = sahidic
+	#father = 32974
+	221.1.1 = {
+		birth = "221.1.1"
+	}
+	258.4.4 = {
+		add_pressed_claim = title:c_komombo
+	}
+	#258.4.4 = {
+	#	add_character_flag = do_not_generate_starting_family
+	#}
+	268.1.1 = {
+		death = "268.1.1"
+	}
+}
+
+2001041 = {
+	name = "Herihor"
+	dynasty = sahidic_kombuni
+	religion = "kemetic_pagan"
+	culture = sahidic
+	#father = 32974
+	401.1.1 = {
+		birth = "401.1.1"
+	}
+	437.4.21 = {
+		add_pressed_claim = title:c_komombo
+	}
+	#437.4.21 = {
+	#	add_character_flag = do_not_generate_starting_family
+	#}
+	469.1.1 = {
+		death = "469.1.1"
+	}
+}
+
+2001042 = {
+	name = "Inkaef"
+	dynasty = sahidic_nadjumeru
+	religion = "kemetic_pagan"
+	culture = sahidic
+	#father = 32974
+	221.1.1 = {
+		birth = "221.1.1"
+	}
+	258.4.4 = {
+		add_pressed_claim = title:c_nadjurmeru
+	}
+	#258.4.4 = {
+	#	add_character_flag = do_not_generate_starting_family
+	#}
+	268.1.1 = {
+		death = "268.1.1"
+	}
+}
+
+2001043 = {
+	name = "Raneb"
+	dynasty = sahidic_nadjumeru
+	religion = "kemetic_pagan"
+	culture = sahidic
+	#father = 32974
+	401.1.1 = {
+		birth = "401.1.1"
+	}
+	437.4.21 = {
+		add_pressed_claim = title:c_nadjurmeru
+	}
+	#437.4.21 = {
+	#	add_character_flag = do_not_generate_starting_family
+	#}
+	469.1.1 = {
+		death = "469.1.1"
+	}
+}

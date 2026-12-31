@@ -836,6 +836,26 @@ sahidic_quadu = {
 	culture = "sahidic"
 }
 
+sahidic_denderid = {
+	name = "dynn_Denderid"
+	culture = "sahidic"
+}
+
+sahidic_nebnunid = {
+	name = "dynn_Nebnunid"
+	culture = "sahidic"
+}
+
+sahidic_kombuni = {
+	name = "dynn_Kombuni"
+	culture = "sahidic"
+}
+
+sahidic_nadjumeru = {
+	name = "dynn_Nadjumeru"
+	culture = "sahidic"
+}
+
 sahidic_sabu = {
 	name = "dynn_Sabu"
 	culture = "sahidic"

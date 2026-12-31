@@ -95,12 +95,8 @@ kushite_holy_war_cb = {
 	}
 
 	valid_to_start = {
-		OR = {
-			scope:target = title:d_upperegypt
-			scope:target = title:d_middleegypt
-			scope:target = title:d_westerndelta
-			scope:target = title:d_natrun
-			scope:target = title:d_easterndelta
+		scope:target = {
+			target_is_de_jure_liege_or_above = title:k_kemet
 		}
 	}
 
@@ -542,12 +538,8 @@ tefnakhts_revolt_cb = {
 	}
 
 	valid_to_start = {
-		OR = {
-			scope:target = title:d_upperegypt
-			scope:target = title:d_middleegypt
-			scope:target = title:d_westerndelta
-			scope:target = title:d_natrun
-			scope:target = title:d_easterndelta
+		scope:target = {
+			target_is_de_jure_liege_or_above = title:k_kemet
 		}
 	}
 
