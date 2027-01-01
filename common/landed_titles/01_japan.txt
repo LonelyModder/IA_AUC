@@ -1,0 +1,2 @@
+﻿# East Asian content disabled — regions marked impassable
+# Original content preserved in git history

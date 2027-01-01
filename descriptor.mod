@@ -12,4 +12,11 @@ tags={
 	"Graphics"
 }
 name="Iron Age:Ab Urbae Condita"
+replace_path="common/culture/cultures"
+replace_path="common/culture/name_lists"
+replace_path="common/dynasties"
+replace_path="common/landed_titles"
+replace_path="history/characters"
+replace_path="history/provinces"
+replace_path="history/titles"
 supported_version="1.19.0.5"

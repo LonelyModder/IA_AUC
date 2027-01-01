@@ -1,0 +1,120 @@
+﻿@correct_culture_primary_score = 100
+@better_than_the_alternatives_score = 50
+@always_primary_score = 1000
+@never_primary_score = -1000
+
+e_suvarnabhumi = {
+	color = { 227 108 3 }
+k_dvaravati = { } # stubbed
+	k_pagan = {
+		color = { 166 40 224 }
+
+		capital = c_vaisali
+
+		ai_primary_priority = {
+			if = {
+				limit = {
+					culture = { has_cultural_pillar = heritage_burman }
+				}
+				add = @correct_culture_primary_score
+			}
+		}
+	}
+	k_siam = {
+		color = { 88 137 172 }
+
+		capital = c_sukhothai
+
+		can_create = {
+			trigger_if = {
+				limit = {
+					is_ai = yes
+				}
+				culture = { has_cultural_pillar = heritage_tai }
+			}
+		}
+
+		ai_primary_priority = {
+			if = {
+				limit = {
+					culture = culture:tai
+				}
+				add = @correct_culture_primary_score
+			}
+			if = {
+				limit = {
+					culture = { has_cultural_pillar = heritage_tai }
+				}
+				add = @better_than_the_alternatives_score
+			}
+		}
+	}
+}
+
+e_brunei = {
+	color = { 255 255 0 }
+
+	capital = c_BOR_brunei
+
+	can_create = {
+		trigger_if = {
+			limit = {
+				is_ai = yes
+			}
+			religion = religion:islam_religion
+			culture = { has_cultural_pillar = heritage_austronesian }
+		}
+	}
+
+	ai_primary_priority = {
+		if = {
+			limit = {
+				religion = religion:islam_religion
+				culture = { has_cultural_pillar = heritage_austronesian }
+			}
+			add = @correct_culture_primary_score
+		}
+		if = {
+			limit = {
+				religion = religion:islam_religion
+				culture = { has_cultural_pillar = heritage_austronesian }
+			}
+			add = @better_than_the_alternatives_score
+		}
+	}
+
+	k_brunei = {
+		color = { 255 255 0 }
+
+		capital = c_BOR_brunei
+
+		can_create = {
+			trigger_if = {
+				limit = {
+					is_ai = yes
+				}
+				religion = religion:islam_religion
+				culture = { has_cultural_pillar = heritage_austronesian }
+			}
+		}
+
+		ai_primary_priority = {
+			if = {
+				limit = {
+					religion = religion:islam_religion
+					culture = { has_cultural_pillar = heritage_austronesian }
+				}
+				add = @correct_culture_primary_score
+			}
+			if = {
+				limit = {
+					religion = religion:islam_religion
+					culture = { has_cultural_pillar = heritage_austronesian }
+				}
+				add = @better_than_the_alternatives_score
+			}
+		}
+	}
+}
+
+e_kambuja = { } # stubbed

@@ -1,0 +1,1 @@
+﻿# East Asian content disabled — FE override of vanilla bugis.txt
