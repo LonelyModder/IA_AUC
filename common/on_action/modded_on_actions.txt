@@ -55,26 +55,26 @@ modded_adaside_game_start = {
 }
 #Kashites
 modded_kashid_game_start = {
-    effect = {
-        dynasty:napatan_kashid = {
-            if = {
-                limit = {
-                    any_dynasty_member = {
-                        is_alive = yes
-                    }
-                }
-                
-                title:k_kush.holder = {
-                    limit = {
-                        is_alive = yes
-                    }
-                    trigger_event = {
-                        id = modded_dynasty_event.0002
-                    }
-                }
-            }
-        }
-    }
+	effect = {
+		dynasty:napatan_kashid = {
+			if = {
+				limit = {
+					any_dynasty_member = {
+						is_alive = yes
+					}
+					exists = title:k_kush.holder
+					title:k_kush.holder = {
+						is_alive = yes
+					}
+				}
+				title:k_kush.holder = {
+					trigger_event = {
+						id = modded_dynasty_event.0002
+					}
+				}
+			}
+		}
+	}
 }
 
 #Invasion Events

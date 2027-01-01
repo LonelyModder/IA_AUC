@@ -358,21 +358,37 @@ modded_egyptian_event.0005 = { #Wife of Amun
 		}
 		scope:daughter_1 = {
 			add_prestige = 50
-			add_courtier = character:2000161
+		}
+		character:2000161 = {
+			add_courtier = scope:daughter_1
 		}
 		title:c_wife_of_amun = {
 			change_title_holder = {
 				holder = scope:daughter_1
 			}
 		}
-		character:2000161 = {
-			set_liege = root
+		
+		create_title_and_vassal_change = {
+			type = swear_fealty
+			save_scope_as = change
+			add_claim_on_loss = no
 		}
-		every_playable_character = {
+
+		title:d_hpamun.holder = {
+			change_liege = {
+				liege = root
+				change = scope:change
+			}
+		}
+
+		resolve_title_and_vassal_change = scope:change
+		
+		every_ruler = {
 			limit = {
 				NOT = {
 					this = root
 				}
+				is_ai = no 
 			}
 			trigger_event = {
 				id = modded_egyptian_event.0006
@@ -387,21 +403,37 @@ modded_egyptian_event.0005 = { #Wife of Amun
 		}
 		scope:daughter_2 = {
 			add_prestige = 50
-			add_courtier = character:2000161
+		}
+		character:2000161 = {
+			add_courtier = scope:daughter_2
 		}
 		title:c_wife_of_amun = {
 			change_title_holder = {
 				holder = scope:daughter_2
 			}
 		}
-		character:2000161 = {
-			set_liege = root
+		
+		create_title_and_vassal_change = {
+			type = swear_fealty
+			save_scope_as = change
+			add_claim_on_loss = no
 		}
-		every_playable_character = {
+
+		title:d_hpamun.holder = {
+			change_liege = {
+				liege = root
+				change = scope:change
+			}
+		}
+
+		resolve_title_and_vassal_change = scope:change
+		
+		every_ruler = {
 			limit = {
 				NOT = {
 					this = root
 				}
+				is_ai = no
 			}
 			trigger_event = {
 				id = modded_egyptian_event.0006
@@ -416,21 +448,37 @@ modded_egyptian_event.0005 = { #Wife of Amun
 		}
 		scope:daughter_3 = {
 			add_prestige = 50
-			add_courtier = character:2000161
+		}
+		character:2000161 = {
+			add_courtier = scope:daughter_3
 		}
 		title:c_wife_of_amun = {
 			change_title_holder = {
 				holder = scope:daughter_3
 			}
 		}
-		character:2000161 = {
-			set_liege = root
+		
+		create_title_and_vassal_change = {
+			type = swear_fealty
+			save_scope_as = change
+			add_claim_on_loss = no
 		}
-		every_playable_character = {
+
+		title:d_hpamun.holder = {
+			change_liege = {
+				liege = root
+				change = scope:change
+			}
+		}
+
+		resolve_title_and_vassal_change = scope:change
+		
+		every_ruler = {
 			limit = {
 				NOT = {
 					this = root
 				}
+				is_ai = no 
 			}
 			trigger_event = {
 				id = modded_egyptian_event.0006
