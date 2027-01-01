@@ -37,6 +37,9 @@
 	# Funeral tradition
 	doctrine = doctrine_funeral_bewailment
 
+	#Coronation tradition
+	doctrine = doctrine_anointment_permitted
+
 	traits = {
 		virtues = { just diligent brave }
 		sins = { greedy deceitful arbitrary }

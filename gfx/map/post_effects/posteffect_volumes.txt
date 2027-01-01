@@ -43,9 +43,9 @@ posteffect_values = {
 	name = flatmap
 	inherit = zoom_step_01
 	saturation_scale = 1.0
-	exposure = 0.7
+	exposure = 0.6
 	fog_max = 0
-	colorbalance = { 1.08 1.02 0.90 }
+	colorbalance = { 1.0 1.0 1.0 }
 }
 
 #################################
