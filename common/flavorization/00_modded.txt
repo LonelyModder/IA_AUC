@@ -213,7 +213,7 @@ prince_male_kushite = {
     special = ruler_child
     tier = kingdom
     priority = 100
-    cultures = { name_list_nubian }
+    name_lists = { name_list_nubian }
     top_liege = no
 }
 
@@ -223,7 +223,7 @@ prince_female_kushite = {
     special = ruler_child
     tier = kingdom
     priority = 100
-    cultures = { name_list_nubian }
+    name_lists = { name_list_nubian }
     top_liege = no
 }
 
