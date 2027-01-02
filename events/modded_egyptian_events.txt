@@ -97,10 +97,8 @@ modded_egyptian_event.0002 = { #The Tefnakht's Dilemma
     option = {
         name = modded_egyptian_event.0002.a
 		
-		title:c_sais.holder = {
-			trigger_event = {
-				id = modded_invasion_event.0003
-			}
+		trigger_event = {
+			id = modded_egyptian_event.0003
 		}
 		
 		ai_chance = {
@@ -261,9 +259,27 @@ modded_egyptian_event.0003 = { #The Tefnakht's Uprising
 			add_courtier = scope:libu_warrior2
 		}
 		
-		trigger_event = {
-            id = modded_egyptian_event.0004
-        }
+		every_ruler = {
+			limit = {
+				NOR = {
+					this = root
+					this = d_sais.holder
+				}
+				is_ai = no 
+			}
+			trigger_event = {
+				id = modded_egyptian_event.0004
+			}
+		}
+		every_ruler = {
+			limit = {
+				this = d_sais.holder
+				is_ai = no 
+			}
+			trigger_event = {
+				id = modded_egyptian_event.0007
+			}
+		}
 	}
 }
 		
@@ -512,5 +528,29 @@ modded_egyptian_event.0006 = { #New Wife of Amun
 
     option = {
         name = modded_egyptian_event.0006.a
+    }
+}
+
+modded_egyptian_event.0007 = { #Sais gets revolt info
+    type = character_event
+
+    title = modded_egyptian_event.0007.title
+    desc = modded_egyptian_event.0007.desc
+
+	override_background = { reference = tefnakhts_rebelion }
+
+    right_portrait = {
+		character = d_sais.holder
+		animation = anger
+	}
+	
+	trigger = {
+		location.county = {
+			target_is_de_jure_liege_or_above = title:k_kemet
+		}
+	}
+
+    option = {
+        name = modded_egyptian_event.0007.a
     }
 }
